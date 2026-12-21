@@ -13,6 +13,180 @@ from .storage import identifier, now
 from .notifications import enqueue, flush
 
 
+def compare_page_inventory(before, after):
+    """Describe document cards without inferring file versions from page dates.
+
+    Match exact title/URL first, then an unambiguous unchanged title or URL. If
+    both identifiers change ambiguously, show additions/removals rather than
+    asserting that unrelated documents represent the same publication.
+    """
+    fields = [('title', '文档标题'), ('date', '发布日期'),
+              ('url', '下载链接'), ('description', '文档说明')]
+
+    def cards(values):
+        normalized = {}
+        for value in values:
+            card = {key: ' '.join(str(value.get(key) or '').split()) for key, _ in fields}
+            normalized[json.dumps(card, sort_keys=True, ensure_ascii=False)] = card
+        return sorted(normalized.values(), key=lambda c: (c['title'].casefold(), c['url'], c['date'], c['description']))
+
+    old, new = cards(before), cards(after)
+    remaining_old, remaining_new = set(range(len(old))), set(range(len(new)))
+    matched = []
+    # Each pass only matches unique keys on both sides. Exact content gets the
+    # first chance so duplicate-title cards with different release dates survive.
+    for keys in [('title', 'date', 'url', 'description'), ('title', 'url'), ('title',), ('url',)]:
+        old_groups, new_groups = {}, {}
+        for collection, indices, groups in [(old, remaining_old, old_groups), (new, remaining_new, new_groups)]:
+            for index in indices:
+                key = tuple(collection[index][name].casefold() if name == 'title' else collection[index][name] for name in keys)
+                if not any(key):
+                    continue
+                groups.setdefault(key, []).append(index)
+        for key in sorted(set(old_groups) & set(new_groups)):
+            if len(old_groups[key]) == len(new_groups[key]) == 1:
+                a, b = old_groups[key][0], new_groups[key][0]
+                matched.append((old[a], new[b]))
+                remaining_old.remove(a)
+                remaining_new.remove(b)
+
+    documents = []
+    for a, b in matched:
+        changed_fields = [key for key, _ in fields if a[key] != b[key]]
+        if changed_fields:
+            documents.append({'kind': 'modified', 'title': b['title'] or a['title'] or '未命名文档',
+                              'before': a, 'after': b, 'fields': changed_fields})
+    documents += [{'kind': 'removed', 'title': old[i]['title'] or '未命名文档', 'before': old[i], 'after': None, 'fields': []} for i in remaining_old]
+    documents += [{'kind': 'added', 'title': new[i]['title'] or '未命名文档', 'before': None, 'after': new[i], 'fields': []} for i in remaining_new]
+    documents.sort(key=lambda d: (d['title'].casefold(), d['kind'], (d['after'] or d['before'])['url'],
+                                  json.dumps(d, sort_keys=True, ensure_ascii=False)))
+    changes, summaries = [], []
+    impact = '这是官网目录元数据变化；附件内容与实际版本须单独核对。'
+    labels = dict(fields)
+    for doc in documents:
+        title, a, b = doc['title'], doc['before'], doc['after']
+        label = title[:150] + ('…' if len(title) > 150 else '')
+        if doc['kind'] in {'added', 'removed'}:
+            rule = '新增文档' if doc['kind'] == 'added' else '移除文档'
+            changes.append({'path': title + ' / 文档', 'rule': rule, 'old': a, 'new': b,
+                            'impact': impact, 'severity': 'info', 'document_title': title,
+                            'field': 'document', 'change_kind': doc['kind']})
+            date = (b or a)['date']
+            summaries.append(rule + '《' + label + '》' + ('（发布日期：' + date[:100] + '）' if date else '（页面未标注发布日期）'))
+            continue
+        details = []
+        for key, field_label in fields:
+            if key not in doc['fields']:
+                continue
+            changes.append({'path': title + ' / ' + field_label, 'rule': field_label + '变化',
+                            'old': a[key], 'new': b[key], 'impact': impact, 'severity': 'info',
+                            'document_title': title, 'field': key, 'change_kind': 'modified'})
+        if 'date' in doc['fields']:
+            details.append('发布日期：' + (a['date'] or '未标注')[:100] + ' → ' + (b['date'] or '未标注')[:100])
+        elif b['date']:
+            details.append('发布日期：' + b['date'][:100])
+        details += [labels[key] + '变化' for key in doc['fields'] if key != 'date']
+        summaries.append('《' + label + '》' + '，'.join(details))
+    counts = {'documents_changed': len(documents),
+              'documents_added': sum(d['kind'] == 'added' for d in documents),
+              'documents_removed': sum(d['kind'] == 'removed' for d in documents),
+              'documents_modified': sum(d['kind'] == 'modified' for d in documents),
+              'total_changes': len(changes)}
+    if documents:
+        # Keep a digest small enough for IM, while every source value and every
+        # document remains in the report's changes/document_changes records.
+        shown = []
+        for line in summaries[:6]:
+            if shown and sum(map(len, shown)) + len(line) > 1150:
+                break
+            shown.append(line)
+        remaining = len(summaries) - len(shown)
+        summary = '官网目录有 ' + str(len(documents)) + ' 份文档变化：' + '；'.join(shown)
+        if remaining:
+            summary += '；另有 ' + str(remaining) + ' 份文档变化，详见报告'
+        summary += '。附件内容另行核对。'
+    else:
+        summary = '官网文档目录未发现变化。'
+    return {'changed': bool(documents), 'summary': summary, 'changes': changes,
+            'documents': documents, 'counts': counts}
+
+
+def repository_spec(config):
+    spec = config.get('repository')
+    if not spec or not spec.get('enabled', True):
+        return None
+    return {'key': 'semantic_repository', 'title': '官方语义仓库',
+            'kind': 'repository_catalog', **spec}
+
+
+def source_states(store, config):
+    """Read persisted source health without initiating network activity."""
+    specs = [{'key': 'resource_page', 'title': '官网资源目录', 'source_url': config['source_page']}]
+    if repository_spec(config):
+        specs.append(repository_spec(config))
+    result = []
+    for spec in specs:
+        saved = store.get('meta', 'source:' + spec['key'])
+        result.append(saved or dict(key=spec['key'], title=spec['title'], source_url=spec['source_url'],
+                      status='pending', has_baseline=False, versions=[], document_count=0,
+                      last_checked_at=None, last_success_at=None, last_changed_at=None,
+                      error=None, summary='已配置，尚未完成独立检查。'))
+    return result
+
+
+def save_source(store, spec, status, **extra):
+    previous = store.get('meta', 'source:' + spec['key'], {})
+    value = {**previous, 'key': spec['key'], 'title': spec['title'],
+             'source_url': spec['source_url'], 'status': status, 'last_checked_at': now(), **extra}
+    if status != 'error':
+        value.update(last_success_at=now(), error=None, has_baseline=True)
+    else:
+        value.setdefault('has_baseline', False)
+    if status == 'changed':
+        value['last_changed_at'] = now()
+    store.put('meta', 'source:' + spec['key'], value)
+    return value
+
+
+def check_repository(store, spec, fetch, opts, events):
+    """Only a complete catalog traversal can replace the repository baseline."""
+    from .repository import inspect_repository, compare_repository
+    info = inspect_repository(fetch, spec, opts)
+    document_snapshots = []
+    for document in info['documents']:
+        digest = store.blob(document['body'])
+        extension = {'jsonld': 'json', 'json': 'json', 'turtle': 'ttl',
+                     'rdfxml': 'rdf', 'html': 'html'}.get(document.get('format'), 'json')
+        document_snapshots.append({'url': document['url'], 'format': document.get('format'),
+                                   'sha256': digest, 'snapshot_url': f'/snapshots/{digest}.{extension}'})
+    snapshot = dict(source_url=info['source_url'], inventory=info['inventory'],
+                    versions=info['versions'], documents=document_snapshots)
+    digest = store.blob(json.dumps(snapshot, ensure_ascii=False, sort_keys=True, indent=2).encode())
+    old = store.get('meta', 'repository:' + spec['key'])
+    status, summary = 'unchanged', '目录、版本及资源链接无变化。'
+    if old:
+        before = json.loads(store.read_blob(old['sha256']))
+        diff = compare_repository(before['inventory'], info['inventory'])
+        if diff['changed']:
+            status, summary = 'changed', diff['summary']
+            events.append(make_event(store, spec['title'] + ' 目录更新', summary, 'resource_changed',
+                diff['severity'], artifact_key=spec['key'], artifact_kind='repository_catalog',
+                source_url=info['source_url'], before_sha256=old['sha256'], after_sha256=digest,
+                changes=diff['changes'], versions_before=before.get('versions', []),
+                versions_after=info['versions'], counts=diff.get('counts', {})))
+    else:
+        status, summary = 'baseline', '首次完整读取仓库目录，已建立基线；不代表今天发布了新版。'
+        events.append(make_event(store, spec['title'] + ' 已建立基线', summary, 'new_resource',
+            artifact_key=spec['key'], artifact_kind='repository_catalog',
+            source_url=info['source_url'], after_sha256=digest))
+    store.put('meta', 'repository:' + spec['key'], dict(sha256=digest, signature=info['signature'],
+              source_url=info['source_url'], initialized_at=old.get('initialized_at') if old else now()))
+    return save_source(store, {**spec, 'source_url': info['source_url']}, status,
+                       summary=summary, versions=info['versions'],
+                       document_count=len(info['documents']), sha256=digest,
+                       snapshot_url=f'/snapshots/{digest}.json', documents=document_snapshots)
+
+
 def versions(info):
     return '、'.join(str(v) for v in info.get('versions', [])[:8]) or '未识别版本号，以文件校验值为准'
 
@@ -26,7 +200,10 @@ def render_report(store, event):
     downloads = []
     for label, key in [('变更前原文', 'before_sha256'), ('变更后原文', 'after_sha256')]:
         if event.get(key):
-            extension = '.zip' if event.get('artifact_kind', '').endswith('zip') else '.pdf'
+            kind = event.get('artifact_kind', '')
+            extension = '.json' if kind == 'repository_catalog' else '.zip' if kind.endswith('zip') else '.pdf'
+            if kind == 'repository_catalog':
+                label = label.replace('原文', '目录快照')
             downloads.append('<a href="/snapshots/' + event[key] + extension + '">' + label + '</a>')
     source = event.get('source_url')
     if source:
@@ -86,6 +263,7 @@ def seed(store, config, root, manifest_path=None):
             digest = store.blob(body)
             store.put('artifacts', spec['key'], {**spec, 'source_url': file['url'], 'sha256': digest,
                       'payload_sha256': info['payload_sha256'], 'version': versions(info),
+                      'document_date': info.get('document_date'), 'metadata_status': info.get('metadata_status'),
                       'last_changed_at': None, 'last_checked_at': None,
                       'baseline_date': data.get('publicationDate'), 'baseline_imported_at': now(),
                       'snapshot_url': '/snapshots/' + digest + ('.zip' if spec['kind'].endswith('zip') else '.pdf')})
@@ -100,10 +278,11 @@ def check(store, config, fetch=download):
             if previous.get('status') == 'running':
                 previous.update(status='error', finished_at=now(), error='上次检查进程中断；未完成的下载不作为新基线。', summary='上次检查中断')
                 store.put('checks', previous['id'], previous)
-        run = dict(id=identifier(), started_at=now(), finished_at=None, status='running', summary='正在检查官网与附件', artifacts=[], error=None)
+        run = dict(id=identifier(), started_at=now(), finished_at=None, status='running', summary='正在检查官网、附件与已配置仓库', artifacts=[], sources=[], error=None)
         store.put('checks', run['id'], run)
         events, errors = [], []
         opts = dict(timeout=config.get('timeout_seconds', 40), attempts=config.get('attempts', 2))
+        page_spec = dict(key='resource_page', title='官网资源目录', source_url=config['source_page'])
         try:
             page, headers, final_url = fetch(config['source_page'], limit=4 * 1024 * 1024, **opts)
             found, inventory, missing = discover(page, final_url, config['watch'])
@@ -112,10 +291,16 @@ def check(store, config, fetch=download):
             # Ignore navigation, cookies, analytics; compare only official document cards.
             if previous_page and previous_page['signature'] != signature:
                 old = previous_page['inventory']
-                events.append(make_event(store, '官网文档目录发生变化', '官方资源标题、下载入口、日期或说明有变化，请核对；附件内容另行检查。', 'page_changed',
-                    source_url=config['source_page'], changes=[{'path': '官网文档目录', 'rule': '下载目录变化', 'old': json.dumps(old, ensure_ascii=False, indent=2), 'new': json.dumps(inventory, ensure_ascii=False, indent=2), 'impact': '页面变化不等于模型已更新。', 'severity': 'info'}]))
+                page_diff = compare_page_inventory(old, inventory)
+                if page_diff['changed']:
+                    events.append(make_event(store, '官网文档目录发生变化', page_diff['summary'], 'page_changed',
+                        source_url=config['source_page'], changes=page_diff['changes'],
+                        document_changes=page_diff['documents'], counts=page_diff['counts']))
             store.blob(page)
             store.put('meta', 'inventory', dict(signature=signature, inventory=inventory, checked_at=now()))
+            page_status = 'baseline' if not previous_page else 'changed' if previous_page['signature'] != signature and page_diff['changed'] else 'unchanged'
+            run['sources'].append(save_source(store, page_spec, page_status,
+                                  summary='官网资源目录读取成功，附件另行检查。', document_count=len(inventory)))
             errors.extend('官网未找到资源：' + title + '；保留该资源旧基线。' for title in missing)
             for key, item in found.items():
                 try:
@@ -132,7 +317,7 @@ def check(store, config, fetch=download):
                         diff = compare_artifacts(store.read_blob(old['sha256']), body, item['kind'], item['title'])
                         if diff['changed']:
                             changed_at = now()
-                            event = make_event(store, item['title'] + ' 内容更新', diff['summary'], 'resource_changed', diff['severity'],
+                            event = make_event(store, item.get('display_title', item['title']) + ' 内容更新', diff['summary'], 'resource_changed', diff['severity'],
                                 artifact_key=key, artifact_kind=item['kind'], source_url=url,
                                 before_sha256=old['sha256'], after_sha256=digest, changes=diff.get('changes', []),
                                 versions_before=diff.get('versions_before', []), versions_after=diff.get('versions_after', []), counts=diff.get('counts', {}))
@@ -146,6 +331,7 @@ def check(store, config, fetch=download):
                         item_result.update(status='baseline', summary='首次成功下载，建立基线')
                     store.put('artifacts', key, {**item, 'source_url': url, 'sha256': digest, 'payload_sha256': info['payload_sha256'],
                         'version': versions(info), 'last_checked_at': now(), 'last_changed_at': changed_at,
+                        'document_date': info.get('document_date'), 'metadata_status': info.get('metadata_status'),
                         'baseline_date': old.get('baseline_date') if old else None,
                         'snapshot_url': '/snapshots/' + digest + ('.zip' if item['kind'].endswith('zip') else '.pdf')})
                     run['artifacts'].append(item_result)
@@ -154,17 +340,33 @@ def check(store, config, fetch=download):
                     run['artifacts'].append({'key': key, 'title': item['title'], 'status': 'error', 'error': str(e)})
         except Exception as e:
             errors.append(str(e))
+            run['sources'].append(save_source(store, page_spec, 'error', error=str(e),
+                                  summary='官网资源目录读取失败，保留旧基线。'))
+        # Repository checks are independent: a failed resource page must not skip them.
+        spec = repository_spec(config)
+        if spec:
+            try:
+                run['sources'].append(check_repository(store, spec, fetch, opts, events))
+            except Exception as e:
+                errors.append(spec['title'] + '（' + spec['source_url'] + '）：' + str(e))
+                run['sources'].append(save_source(store, spec, 'error', error=str(e),
+                    summary='监控主机未能完整读取仓库，无法判断是否更新；保留旧基线。'))
         if errors:
             message = '\n'.join(errors)
             if store.get('meta', 'last_failure') != message:
                 events.append(make_event(store, '官网更新检查未全部完成', message, 'check_failed', 'medium', source_url=config['source_page']))
             store.put('meta', 'last_failure', message)
-            run.update(status='partial' if any(a['status'] != 'error' for a in run['artifacts']) else 'error', error=message,
+            source_ok = any(s['status'] != 'error' for s in run['sources'])
+            run.update(status='partial' if source_ok or any(a['status'] != 'error' for a in run['artifacts']) else 'error', error=message,
                        summary='检查未全部成功；失败资源保留旧基线，请查看原因。')
         else:
             store.put('meta', 'last_failure', None)
             changed = any(e['kind'] in {'resource_changed', 'page_changed'} for e in events)
-            run.update(status='changed' if changed else 'unchanged', summary='发现更新，已生成待核对记录。' if changed else '检查完成，未发现文档目录或模型内容变化。')
+            baseline = any(e['kind'] == 'new_resource' for e in events)
+            run.update(status='changed' if changed else 'baseline' if baseline else 'unchanged',
+                       summary='发现更新，已生成待核对记录。' if changed else
+                       '检查完成，新来源已建立首次基线；首次读取不代表新发布。' if baseline else
+                       '检查完成，已配置来源未发现内容变化。')
         run.update(finished_at=now(), event_ids=[e['id'] for e in events])
         store.put('checks', run['id'], run)
         notify(events, config)

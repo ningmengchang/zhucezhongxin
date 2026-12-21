@@ -21,12 +21,15 @@ class OfficialRedirects(urllib.request.HTTPRedirectHandler):
         return super().redirect_request(req, fp, code, msg, headers, newurl)
 
 
-def download(url, timeout=40, attempts=2, limit=24 * 1024 * 1024):
+def download(url, timeout=40, attempts=2, limit=24 * 1024 * 1024, accept=None):
     checked_url(url)
     opener = urllib.request.build_opener(OfficialRedirects())
     for i in range(attempts):
         try:
-            request = urllib.request.Request(url, headers={'User-Agent': 'FutrisDPPWatch/1.0 (independent update monitor)', 'Cache-Control': 'no-cache', 'Accept-Encoding': 'identity'})
+            headers = {'User-Agent': 'FutrisDPPWatch/1.0 (independent update monitor)', 'Cache-Control': 'no-cache', 'Accept-Encoding': 'identity'}
+            if accept:
+                headers['Accept'] = accept
+            request = urllib.request.Request(url, headers=headers)
             with opener.open(request, timeout=timeout) as response:
                 checked_url(response.geturl())
                 declared = response.headers.get('Content-Length')

@@ -1,0 +1,18 @@
+{
+  "source": "37_模型4.0_PPT第17页定位_20261118/护照模型升级4.0详情说明及下一步安排-20261118(1).pptx",
+  "authorization": "用户逐项提供01数据录入内容，并明确允许table格式和自行酌情处理页样式。",
+  "content_mapping": {
+    "17": "本轮用户原文：接口5项",
+    "18": "本轮用户原文：平台及数据准备7项",
+    "19": "原第17页02–05四环节原文",
+    "20": "原第18页客户配合事项"
+  },
+  "modules": {
+    "notes": "preserve",
+    "narration": "off",
+    "transitions": "preserve",
+    "object_animation": "preserve",
+    "native_tables": "on"
+  },
+  "unchanged_pages": "原第1–16页、原第18页的内容及原生对象不改；Master/Layout保持原样。"
+}

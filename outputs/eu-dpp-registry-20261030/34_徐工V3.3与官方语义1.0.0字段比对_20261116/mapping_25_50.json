@@ -1,0 +1,348 @@
+[
+  {
+    "no": 25,
+    "official_paths": [],
+    "official_type": "未定义：当前官方语义1.0.0没有对应已发布属性",
+    "assessment": "无直接对应",
+    "conversion": "batteryCarbonFootprint是单位碳足迹字符串；当前官方1.0.0未定义carbonFootprint对象或总值字段，不能虚构PUB路径或直接写入其他性能字段。先保留为来源扩展数据，并明确数值、单位（如kg CO2e与每kWh功能单位不可混同）、产品型号/工厂、生命周期边界及计算方法；是否进入未来语义版本须按该版本另行映射。当前版本没有可供直接转换的目标类型。",
+    "evidence": [
+      "03_语义资源/product/batteries/1.0.0/vocabs/battery-vocabulary.ttl:26-42（当前产品字段清单，已全文检索词表与全部core/产品/EV/LMT/IND schemas）",
+      "03_语义资源/product/batteries/1.0.0/schemas/pub-batteries.schema.json:6-440（properties），schemas/res1-batteries.schema.json:6-30，schemas/res2-batteries.schema.json:6-12"
+    ]
+  },
+  {
+    "no": 26,
+    "official_paths": [],
+    "official_type": "未定义：当前官方语义1.0.0没有对应已发布属性",
+    "assessment": "无直接对应",
+    "conversion": "碳足迹标签为图像或文件链接，当前官方1.0.0未发布该标签属性。不能把图像URL当碳足迹数值，或复用euDeclarationOfConformity。保存来源URL及实际媒体类型用于企业扩展；空字符串不是已提供有效标签。不能自行构造carbonFootprint.label官方路径。",
+    "evidence": [
+      "03_语义资源/product/batteries/1.0.0/vocabs/battery-vocabulary.ttl:26-42（当前产品字段清单，已全文检索词表与全部core/产品/EV/LMT/IND schemas）",
+      "03_语义资源/product/batteries/1.0.0/schemas/pub-batteries.schema.json:6-440（properties），schemas/res1-batteries.schema.json:6-30，schemas/res2-batteries.schema.json:6-12"
+    ]
+  },
+  {
+    "no": 27,
+    "official_paths": [],
+    "official_type": "未定义：当前官方语义1.0.0没有对应已发布属性",
+    "assessment": "无直接对应",
+    "conversion": "当前官方1.0.0未定义原材料获取及预处理阶段碳足迹路径。若业务保留四阶段数据，须确认本项是绝对排放量还是占总量比例、单位和边界，与第25、28–30项采用同一口径；不可自动换算为比例或擅自嵌入不存在的官方carbonFootprint对象。",
+    "evidence": [
+      "03_语义资源/product/batteries/1.0.0/vocabs/battery-vocabulary.ttl:26-42（当前产品字段清单，已全文检索词表与全部core/产品/EV/LMT/IND schemas）",
+      "03_语义资源/product/batteries/1.0.0/schemas/pub-batteries.schema.json:6-440（properties），schemas/res1-batteries.schema.json:6-30，schemas/res2-batteries.schema.json:6-12"
+    ]
+  },
+  {
+    "no": 28,
+    "official_paths": [],
+    "official_type": "未定义：当前官方语义1.0.0没有对应已发布属性",
+    "assessment": "无直接对应",
+    "conversion": "当前官方1.0.0未定义生产制造阶段碳足迹路径。保留来源字符串并确认覆盖的电池生产环节、单位及功能单位，与其他阶段同口径；生产制造阶段数值不等于整包碳足迹总值，不可自行生成官方四阶段结构。",
+    "evidence": [
+      "03_语义资源/product/batteries/1.0.0/vocabs/battery-vocabulary.ttl:26-42（当前产品字段清单，已全文检索词表与全部core/产品/EV/LMT/IND schemas）",
+      "03_语义资源/product/batteries/1.0.0/schemas/pub-batteries.schema.json:6-440（properties），schemas/res1-batteries.schema.json:6-30，schemas/res2-batteries.schema.json:6-12"
+    ]
+  },
+  {
+    "no": 29,
+    "official_paths": [],
+    "official_type": "未定义：当前官方语义1.0.0没有对应已发布属性",
+    "assessment": "无直接对应",
+    "conversion": "当前官方1.0.0未定义分销阶段碳足迹路径。先明确仅产品分销运输还是还包含原材料运输，避免与原材料阶段重复计算；确认数值/比例、单位和总量一致性后作为业务扩展保存，不能写入虚构官方阶段数组。",
+    "evidence": [
+      "03_语义资源/product/batteries/1.0.0/vocabs/battery-vocabulary.ttl:26-42（当前产品字段清单，已全文检索词表与全部core/产品/EV/LMT/IND schemas）",
+      "03_语义资源/product/batteries/1.0.0/schemas/pub-batteries.schema.json:6-440（properties），schemas/res1-batteries.schema.json:6-30，schemas/res2-batteries.schema.json:6-12"
+    ]
+  },
+  {
+    "no": 30,
+    "official_paths": [],
+    "official_type": "未定义：当前官方语义1.0.0没有对应已发布属性",
+    "assessment": "无直接对应",
+    "conversion": "当前官方1.0.0未定义报废回收/寿命终结阶段碳足迹路径。须澄清是否覆盖完整寿命终结边界及回收处理、抵扣和分配规则，不能把回收阶段名称等同所有寿命终结活动；仅作为当前来源扩展保留，不能自行声明官方四阶段模型。",
+    "evidence": [
+      "03_语义资源/product/batteries/1.0.0/vocabs/battery-vocabulary.ttl:26-42（当前产品字段清单，已全文检索词表与全部core/产品/EV/LMT/IND schemas）",
+      "03_语义资源/product/batteries/1.0.0/schemas/pub-batteries.schema.json:6-440（properties），schemas/res1-batteries.schema.json:6-30，schemas/res2-batteries.schema.json:6-12"
+    ]
+  },
+  {
+    "no": 31,
+    "official_paths": [],
+    "official_type": "未定义：当前官方语义1.0.0没有对应已发布属性",
+    "assessment": "无直接对应",
+    "conversion": "当前官方1.0.0没有carbonFootprintPerformanceClass属性及对应等级枚举。保留实际等级和其评价制度/版本，不自行生成A–G等枚举，也不能将等级字符串当电池类别词表URI。需等适用语义版本定义后另行映射。",
+    "evidence": [
+      "03_语义资源/product/batteries/1.0.0/vocabs/battery-vocabulary.ttl:26-42（当前产品字段清单，已全文检索词表与全部core/产品/EV/LMT/IND schemas）",
+      "03_语义资源/product/batteries/1.0.0/schemas/pub-batteries.schema.json:6-440（properties），schemas/res1-batteries.schema.json:6-30，schemas/res2-batteries.schema.json:6-12"
+    ]
+  },
+  {
+    "no": 32,
+    "official_paths": [],
+    "official_type": "未定义：当前官方语义1.0.0没有对应已发布属性",
+    "assessment": "无直接对应",
+    "conversion": "当前官方1.0.0没有碳足迹研究链接属性。作为扩展保存指向真实研究的URI及资源信息，核对64字符来源长度是否截断；不可因为同为链接就映射到合规测试报告或欧盟符合性声明。资源对象relatedResource是通用类型，不自动产生本字段的官方目标路径。",
+    "evidence": [
+      "03_语义资源/product/batteries/1.0.0/vocabs/battery-vocabulary.ttl:26-42（当前产品字段清单，已全文检索词表与全部core/产品/EV/LMT/IND schemas）",
+      "03_语义资源/product/batteries/1.0.0/schemas/pub-batteries.schema.json:6-440（properties），schemas/res1-batteries.schema.json:6-30，schemas/res2-batteries.schema.json:6-12",
+      "03_语义资源/core/1.0.0/schemas/common.schema.json:15-34"
+    ]
+  },
+  {
+    "no": 33,
+    "official_paths": [],
+    "official_type": "未定义：当前官方语义1.0.0没有对应已发布属性",
+    "assessment": "无直接对应",
+    "conversion": "当前官方1.0.0未定义dueDiligencePolicy或负责任采购报告字段。供应链尽调政策文本/公示链接不自动等于依法公开的尽调实施报告；来源说明为“暂无”，须保留待提供状态，不能据字段名编造已完成尽调内容。不得用RES2.complianceTestReportResults代替政策公示。",
+    "evidence": [
+      "03_语义资源/product/batteries/1.0.0/vocabs/battery-vocabulary.ttl:26-42（当前产品字段清单，已全文检索词表与全部core/产品/EV/LMT/IND schemas）",
+      "03_语义资源/product/batteries/1.0.0/schemas/pub-batteries.schema.json:6-440（properties），schemas/res1-batteries.schema.json:6-30，schemas/res2-batteries.schema.json:6-12",
+      "03_语义资源/product/batteries/1.0.0/vocabs/battery-vocabulary.ttl:807-817"
+    ]
+  },
+  {
+    "no": 34,
+    "official_paths": [],
+    "official_type": "未定义：当前官方语义1.0.0没有对应已发布属性",
+    "assessment": "无直接对应",
+    "conversion": "当前官方1.0.0未定义riskManagementPlan。风险管控计划是企业管理材料，不能仅凭名称当作对外尽调报告或公开护照正文；来源说明“暂无”不足以确认内容。保留来源扩展及原有访问控制，待明确计划范围与未来目标模型。",
+    "evidence": [
+      "03_语义资源/product/batteries/1.0.0/vocabs/battery-vocabulary.ttl:26-42（当前产品字段清单，已全文检索词表与全部core/产品/EV/LMT/IND schemas）",
+      "03_语义资源/product/batteries/1.0.0/schemas/pub-batteries.schema.json:6-440（properties），schemas/res1-batteries.schema.json:6-30，schemas/res2-batteries.schema.json:6-12"
+    ]
+  },
+  {
+    "no": 35,
+    "official_paths": [],
+    "official_type": "未定义：当前官方语义1.0.0没有对应已发布属性",
+    "assessment": "无直接对应",
+    "conversion": "当前官方1.0.0没有thirdPartyAssurances数组字段。第三方保证/认证不自动等同证明电池法规要求合规的测试报告；须逐件核对证据类型、对象、标准和结论。只有实际属于合规测试报告的材料才可能作为另行审核后的RES2合规报告资源来源，不能把此String[]直接塞入单对象complianceTestReportResults。",
+    "evidence": [
+      "03_语义资源/product/batteries/1.0.0/vocabs/battery-vocabulary.ttl:26-42（当前产品字段清单，已全文检索词表与全部core/产品/EV/LMT/IND schemas）",
+      "03_语义资源/product/batteries/1.0.0/schemas/pub-batteries.schema.json:6-440（properties），schemas/res1-batteries.schema.json:6-30，schemas/res2-batteries.schema.json:6-12",
+      "03_语义资源/product/batteries/1.0.0/schemas/res2-batteries.schema.json:7-15",
+      "03_语义资源/product/batteries/1.0.0/shapes/res2-batteries-shapes.ttl:24-28"
+    ]
+  },
+  {
+    "no": 36,
+    "official_paths": [
+      "RES1:$.dismantlingInformation"
+    ],
+    "official_type": "object relatedResource；必填contentType:string、url:string(format:uri)，可选resourceTitle:string、language:string(xx-XX)，additionalProperties=false；目标字段为单对象",
+    "assessment": "部分对应",
+    "conversion": "PDF第38页示例为拆解手册URL。将真实手册地址写入url，补足实际MIME contentType；resourceTitle、language可按真实文件选填，不能把URL字符串直接替代资源对象。核验手册是否含电芯位置爆炸图、拆卸顺序、紧固件类型/数量、工具、损坏警告和电芯数量/布局；“含安全说明”不自动证明这些要求已齐。保持RES1授权；可将同份文件另作安全措施资源，但两项内容必须各自满足。",
+    "evidence": [
+      "03_语义资源/product/batteries/1.0.0/schemas/res1-batteries.schema.json:19-24",
+      "03_语义资源/product/batteries/1.0.0/shapes/res1-batteries-shapes.ttl:40-45",
+      "03_语义资源/product/batteries/1.0.0/vocabs/battery-vocabulary.ttl:776-793",
+      "03_语义资源/core/1.0.0/schemas/common.schema.json:15-34",
+      "03_语义资源/core/1.0.0/shapes/core-shapes.ttl:97-127"
+    ]
+  },
+  {
+    "no": 37,
+    "official_paths": [
+      "RES1:$.sparePartReplacementDetails"
+    ],
+    "official_type": "object relatedResource；必填contentType:string、url:string(format:uri)，可选resourceTitle:string、language:string(xx-XX)，additionalProperties=false；目标字段为单对象",
+    "assessment": "部分对应",
+    "conversion": "示例是通用售后服务网址，不足以单独说明全部部件编号和替换备件来源。先确认确有电池备件供应联系信息；与38–40项整合形成可访问的部件/备件资源，由其URL和真实contentType构造一个sparePartReplacementDetails对象。官方没有独立sparePartsWebAddress子键，不能在relatedResource对象中额外加webAddress。",
+    "evidence": [
+      "03_语义资源/product/batteries/1.0.0/schemas/res1-batteries.schema.json:13-18",
+      "03_语义资源/product/batteries/1.0.0/vocabs/battery-vocabulary.ttl:764-774",
+      "03_语义资源/core/1.0.0/schemas/common.schema.json:15-34",
+      "03_语义资源/core/1.0.0/shapes/core-shapes.ttl:97-127"
+    ]
+  },
+  {
+    "no": 38,
+    "official_paths": [
+      "RES1:$.sparePartReplacementDetails"
+    ],
+    "official_type": "object relatedResource；必填contentType:string、url:string(format:uri)，可选resourceTitle:string、language:string(xx-XX)，additionalProperties=false；目标字段为单对象",
+    "assessment": "部分对应",
+    "conversion": "备件服务邮箱只能提供官方部件编号及备件来源信息的一部分。按真实供应商身份与37、39、40项一起整理为受控资源，链接该资源并补足contentType；无需把邮箱本身冒充完整资源URL。官方sparePartReplacementDetails没有email子字段，不可直接复用manufacturerEmail，因为备件服务来源未必是制造商。",
+    "evidence": [
+      "03_语义资源/product/batteries/1.0.0/schemas/res1-batteries.schema.json:13-18",
+      "03_语义资源/product/batteries/1.0.0/vocabs/battery-vocabulary.ttl:764-774",
+      "03_语义资源/core/1.0.0/schemas/common.schema.json:15-34",
+      "03_语义资源/core/1.0.0/shapes/core-shapes.ttl:97-127"
+    ]
+  },
+  {
+    "no": 39,
+    "official_paths": [
+      "RES1:$.sparePartReplacementDetails"
+    ],
+    "official_type": "object relatedResource；必填contentType:string、url:string(format:uri)，可选resourceTitle:string、language:string(xx-XX)，additionalProperties=false；目标字段为单对象",
+    "assessment": "部分对应",
+    "conversion": "PDF第16页示例componentPartNumbers是JSON字符串内的多层BOM树，先解析其内部JSON并校验层级、partNumber、partName及重复/空值，再从实际部件清单形成受控资源，配合备件来源联系方式引用为单个relatedResource。官方1.0.0未定义BOM树或其bomLevel/childObjects结构，不能原样内嵌；结构部件PN清单也不等于RES1.detailedComposition要求的正极、负极、电解液材料成分。",
+    "evidence": [
+      "03_语义资源/product/batteries/1.0.0/schemas/res1-batteries.schema.json:7-24",
+      "03_语义资源/product/batteries/1.0.0/vocabs/battery-vocabulary.ttl:752-774",
+      "03_语义资源/core/1.0.0/schemas/common.schema.json:15-34",
+      "03_语义资源/core/1.0.0/shapes/core-shapes.ttl:97-127"
+    ]
+  },
+  {
+    "no": 40,
+    "official_paths": [
+      "RES1:$.sparePartReplacementDetails"
+    ],
+    "official_type": "object relatedResource；必填contentType:string、url:string(format:uri)，可选resourceTitle:string、language:string(xx-XX)，additionalProperties=false；目标字段为单对象",
+    "assessment": "部分对应",
+    "conversion": "PDF第38–65页示例sparePartsList为包含parentNumber、partDescribe、standardDosage、unit、version等的转义JSON字符串。解析并确认条目是可替换备件而非整个工程BOM，关联39项部件PN与37/38项供应联系人，形成可访问资源后填其url/contentType。不能把longText、JSON数组或Excel内容直接填入官方单资源对象。",
+    "evidence": [
+      "03_语义资源/product/batteries/1.0.0/schemas/res1-batteries.schema.json:13-18",
+      "03_语义资源/product/batteries/1.0.0/shapes/res1-batteries-shapes.ttl:32-37",
+      "03_语义资源/product/batteries/1.0.0/vocabs/battery-vocabulary.ttl:764-774",
+      "03_语义资源/core/1.0.0/schemas/common.schema.json:15-34",
+      "03_语义资源/core/1.0.0/shapes/core-shapes.ttl:97-127"
+    ]
+  },
+  {
+    "no": 41,
+    "official_paths": [
+      "PUB:$.extinguishingAgent"
+    ],
+    "official_type": "object multiLanguage（至少一个xx-XX语言标签→文本值），SHACL要求langString；不是String[]",
+    "assessment": "可对应",
+    "conversion": "可用灭火剂业务含义一致，但数组类型需转换：保留经核实适用于该电池的灭火剂内容，按实际语言合并为语言标签对应的文本，或建立符合实际语言版本的文本表示；语言标签遵守xx-XX，不能将数组直接写入，也不把灭火剂名称当枚举URI。官方未给灭火剂枚举；不据示例“CO2 or dry chemical extinguisher”推定对所有锂电池都安全适用。",
+    "evidence": [
+      "03_语义资源/product/batteries/1.0.0/schemas/pub-batteries.schema.json:228-233",
+      "03_语义资源/product/batteries/1.0.0/shapes/pub-batteries-shapes.ttl:183-187",
+      "03_语义资源/product/batteries/1.0.0/vocabs/battery-vocabulary.ttl:344-354",
+      "03_语义资源/core/1.0.0/schemas/common.schema.json:8-14"
+    ]
+  },
+  {
+    "no": 42,
+    "official_paths": [
+      "RES1:$.safetyMeasures",
+      "PUB:$.wasteBatteryPreventionManagementInfo.wasteBatterySafetyInstructions"
+    ],
+    "official_type": "object relatedResource；必填contentType:string、url:string(format:uri)，可选resourceTitle:string、language:string(xx-XX)，additionalProperties=false；目标字段为单对象；若实质为废电池处理说明，PUB对应项为multiLanguage正文",
+    "assessment": "部分对应",
+    "conversion": "PDF第65页实际是安全说明URL；来源定义覆盖储存、使用、运输，需阅读文件确认是否足够覆盖官方安全措施业务，特别是拆卸处理风险。若满足RES1安全措施，构造url+实际contentType资源对象；若包含废电池处理安全说明，应将对应内容按语言整理到PUB多语言正文，不能因名字safetyInstructions就把整份使用/运输文件等同废电池说明。不同访问视图分别授权，不把受限拆解资料直接公开。",
+    "evidence": [
+      "03_语义资源/product/batteries/1.0.0/schemas/res1-batteries.schema.json:25-30",
+      "03_语义资源/product/batteries/1.0.0/vocabs/battery-vocabulary.ttl:795-805",
+      "03_语义资源/product/batteries/1.0.0/schemas/pub-batteries.schema.json:406-411",
+      "03_语义资源/product/batteries/1.0.0/vocabs/battery-vocabulary.ttl:716-726",
+      "03_语义资源/core/1.0.0/schemas/common.schema.json:15-34",
+      "03_语义资源/core/1.0.0/shapes/core-shapes.ttl:97-127"
+    ]
+  },
+  {
+    "no": 43,
+    "official_paths": [],
+    "official_type": "未定义：当前官方语义1.0.0没有对应已发布属性",
+    "assessment": "无直接对应",
+    "conversion": "当前官方1.0.0没有回收镍占比属性，也没有已建模的消费前/消费后两个子字段，不能构造虚假PUB路径。来源仅一个String且说明“暂无”，须确认分母、金属范围、质量口径、来源是生产废料还是消费后废物、报告年份及工厂。单一比例不能无依据拆成消费前/消费后两项；不可复用renewableContentShare，因为回收含量不等于可再生含量。",
+    "evidence": [
+      "03_语义资源/product/batteries/1.0.0/vocabs/battery-vocabulary.ttl:26-42（当前产品字段清单，已全文检索词表与全部core/产品/EV/LMT/IND schemas）",
+      "03_语义资源/product/batteries/1.0.0/schemas/pub-batteries.schema.json:6-440（properties），schemas/res1-batteries.schema.json:6-30，schemas/res2-batteries.schema.json:6-12",
+      "03_语义资源/product/batteries/1.0.0/vocabs/battery-vocabulary.ttl:368-378"
+    ]
+  },
+  {
+    "no": 44,
+    "official_paths": [],
+    "official_type": "未定义：当前官方语义1.0.0没有对应已发布属性",
+    "assessment": "无直接对应",
+    "conversion": "当前官方1.0.0没有回收钴占比属性，也没有已建模的消费前/消费后两个子字段，不能构造虚假PUB路径。来源仅一个String且说明“暂无”，须确认分母、金属范围、质量口径、来源是生产废料还是消费后废物、报告年份及工厂。单一比例不能无依据拆成消费前/消费后两项；不可复用renewableContentShare，因为回收含量不等于可再生含量。",
+    "evidence": [
+      "03_语义资源/product/batteries/1.0.0/vocabs/battery-vocabulary.ttl:26-42（当前产品字段清单，已全文检索词表与全部core/产品/EV/LMT/IND schemas）",
+      "03_语义资源/product/batteries/1.0.0/schemas/pub-batteries.schema.json:6-440（properties），schemas/res1-batteries.schema.json:6-30，schemas/res2-batteries.schema.json:6-12",
+      "03_语义资源/product/batteries/1.0.0/vocabs/battery-vocabulary.ttl:368-378"
+    ]
+  },
+  {
+    "no": 45,
+    "official_paths": [],
+    "official_type": "未定义：当前官方语义1.0.0没有对应已发布属性",
+    "assessment": "无直接对应",
+    "conversion": "当前官方1.0.0没有回收锂占比属性，也没有已建模的消费前/消费后两个子字段，不能构造虚假PUB路径。来源仅一个String且说明“暂无”，须确认分母、金属范围、质量口径、来源是生产废料还是消费后废物、报告年份及工厂。单一比例不能无依据拆成消费前/消费后两项；不可复用renewableContentShare，因为回收含量不等于可再生含量。",
+    "evidence": [
+      "03_语义资源/product/batteries/1.0.0/vocabs/battery-vocabulary.ttl:26-42（当前产品字段清单，已全文检索词表与全部core/产品/EV/LMT/IND schemas）",
+      "03_语义资源/product/batteries/1.0.0/schemas/pub-batteries.schema.json:6-440（properties），schemas/res1-batteries.schema.json:6-30，schemas/res2-batteries.schema.json:6-12",
+      "03_语义资源/product/batteries/1.0.0/vocabs/battery-vocabulary.ttl:368-378"
+    ]
+  },
+  {
+    "no": 46,
+    "official_paths": [],
+    "official_type": "未定义：当前官方语义1.0.0没有对应已发布属性",
+    "assessment": "无直接对应",
+    "conversion": "当前官方1.0.0没有回收铅占比属性，也没有已建模的消费前/消费后两个子字段，不能构造虚假PUB路径。来源仅一个String且说明“暂无”，须确认分母、金属范围、质量口径、来源是生产废料还是消费后废物、报告年份及工厂。单一比例不能无依据拆成消费前/消费后两项；不可复用renewableContentShare，因为回收含量不等于可再生含量。",
+    "evidence": [
+      "03_语义资源/product/batteries/1.0.0/vocabs/battery-vocabulary.ttl:26-42（当前产品字段清单，已全文检索词表与全部core/产品/EV/LMT/IND schemas）",
+      "03_语义资源/product/batteries/1.0.0/schemas/pub-batteries.schema.json:6-440（properties），schemas/res1-batteries.schema.json:6-30，schemas/res2-batteries.schema.json:6-12",
+      "03_语义资源/product/batteries/1.0.0/vocabs/battery-vocabulary.ttl:368-378"
+    ]
+  },
+  {
+    "no": 47,
+    "official_paths": [
+      "PUB:$.renewableContentShare"
+    ],
+    "official_type": "object unitValue {unit:string,value:number}；unit由SHACL固定为https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#percent",
+    "assessment": "部分对应",
+    "conversion": "名称相同但来源中文“使用再生料的成分比例”可能实际指回收含量，须先确认是renewable（可再生来源）还是recycled（回收再生）。只有真实指标为可再生含量占比时，解析百分数字符串，明确原数是0–1比例还是0–100百分数，再填number及完整percent单位URI。不得自动把47当43–46金属回收率之和，也不能仅因字段名相同直接转换；当前Schema未自行规定0–100数值界限，业务校验需另定。",
+    "evidence": [
+      "03_语义资源/product/batteries/1.0.0/vocabs/battery-vocabulary.ttl:368-378",
+      "03_语义资源/product/batteries/1.0.0/schemas/pub-batteries.schema.json:246-251",
+      "03_语义资源/product/batteries/1.0.0/shapes/pub-batteries-shapes.ttl:214-226",
+      "03_语义资源/core/1.0.0/schemas/common.schema.json:36-50"
+    ]
+  },
+  {
+    "no": 48,
+    "official_paths": [
+      "PUB:$.wasteBatteryPreventionManagementInfo.endUserRoleInWastePrevention"
+    ],
+    "official_type": "object multiLanguage（xx-XX语言标签→文本）；上级wasteBatteryPreventionManagementInfo为含十个必填子项的对象，additionalProperties=false",
+    "assessment": "部分对应",
+    "conversion": "PDF第65页示例是废物预防手册URL而非正文。先读取实际文件，确认包含终端用户延长寿命、避免浪费等预防废电池内容，按实际语言整理为多语言文本对象；原URL字符串不能作为整个官方字段值直接写入。若以URL作为语言文本中的资源引用，仍需确认其真实内容与用途，语言标签不能代替内容证明；官方该项是自由文本而非relatedResource，不能擅加url/contentType子键。此一文件也不能证明父对象其余必填子项已齐。",
+    "evidence": [
+      "03_语义资源/product/batteries/1.0.0/schemas/pub-batteries.schema.json:361-369",
+      "03_语义资源/product/batteries/1.0.0/schemas/pub-batteries.schema.json:425-437",
+      "03_语义资源/product/batteries/1.0.0/vocabs/battery-vocabulary.ttl:620-642",
+      "03_语义资源/core/1.0.0/schemas/common.schema.json:8-14"
+    ]
+  },
+  {
+    "no": 49,
+    "official_paths": [
+      "PUB:$.wasteBatteryPreventionManagementInfo.endUserRoleInSeparateCollection",
+      "PUB:$.wasteBatteryPreventionManagementInfo.separateCollectionPoints",
+      "PUB:$.wasteBatteryPreventionManagementInfo.takeBackCollectionPoints"
+    ],
+    "official_type": "object multiLanguage（xx-XX语言标签→文本）；上级wasteBatteryPreventionManagementInfo为含十个必填子项的对象，additionalProperties=false",
+    "assessment": "部分对应",
+    "conversion": "示例是分类回收手册URL，主要可作为终端用户分类收集指引的资料来源。根据文件实际内容分别抽取用户职责、分类收集点、回收接收点信息，形成各自语言文本；不能用一个URL自动填满三个不同语义项。官方separateCollectionSymbol是是否带标识的boolean，与本分类回收手册无关，禁止因separateCollection同词误配。若文件不含具体收集点，必须补充而非复制通用指引。",
+    "evidence": [
+      "03_语义资源/product/batteries/1.0.0/schemas/pub-batteries.schema.json:370-387",
+      "03_语义资源/product/batteries/1.0.0/vocabs/battery-vocabulary.ttl:644-678",
+      "03_语义资源/core/1.0.0/schemas/common.schema.json:8-14"
+    ]
+  },
+  {
+    "no": 50,
+    "official_paths": [
+      "PUB:$.wasteBatteryPreventionManagementInfo.preparationForReuseFacilities",
+      "PUB:$.wasteBatteryPreventionManagementInfo.preparationForRepurposingFacilities",
+      "PUB:$.wasteBatteryPreventionManagementInfo.wasteBatteryTreatmentFacilities",
+      "PUB:$.wasteBatteryPreventionManagementInfo.wasteBatterySafetyInstructions"
+    ],
+    "official_type": "object multiLanguage（xx-XX语言标签→文本）；上级wasteBatteryPreventionManagementInfo为含十个必填子项的对象，additionalProperties=false",
+    "assessment": "部分对应",
+    "conversion": "recyclingOperations名称、中文再利用手册与来源笼统说明不足以确定文件究竟讲再使用、改作其他用途还是废电池处理。示例仅为URL；需读实际文件后按真实业务拆分再使用准备设施、改作其他用途准备设施、废电池处理设施及废电池安全说明，分别生成语言文本，不能把reuse/repurposing/recycling当同义词。一般操作手册不等于具体设施信息，缺设施或安全内容需另补；不能原样将URL当整个父对象或多语言正文已完整。",
+    "evidence": [
+      "03_语义资源/product/batteries/1.0.0/schemas/pub-batteries.schema.json:388-411",
+      "03_语义资源/product/batteries/1.0.0/vocabs/battery-vocabulary.ttl:680-726",
+      "03_语义资源/core/1.0.0/schemas/common.schema.json:8-14"
+    ]
+  }
+]

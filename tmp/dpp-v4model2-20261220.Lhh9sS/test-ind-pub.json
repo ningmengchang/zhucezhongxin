@@ -1,0 +1,189 @@
+{
+  "granularity": "item",
+  "lastUpdated": "2025-08-22T03:12:00Z",
+  "digitalProductPassportId": "https://www.example.org/dpp/1234545",
+  "uniqueProductIdentifier": "https://www.example.org/1234545",
+  "contentSpecificationIds": [
+    "https://repository.product-passport.ec.europa.eu/semantics/core/2.0.0",
+    "https://repository.product-passport.ec.europa.eu/semantics/products/batteries/2.0.0",
+    "https://repository.product-passport.ec.europa.eu/semantics/products/batteries/subgroups/ind/2.0.0"
+  ],
+  "manufacturerPostalAddress": "Calle de Alcalá 100, 28009 Madrid, Spain",
+  "manufacturingDate": "2026-03",
+  "commercialWarrantyPeriod": {
+    "value": 24,
+    "unit": "month"
+  },
+  "batteryCategory": "industrialBattery",
+  "separateCollectionSymbol": true,
+  "extinguishingAgent": {
+    "en-IE": "Large quantities of water; dry chemical powder (Class D) for small fires"
+  },
+  "euDeclarationOfConformity": [
+    {
+      "resourceTitle": "EU declaration of conformity file",
+      "contentType": "application/pdf",
+      "url": "https://example.com/docs/eu-doc-0001.pdf",
+      "language": "en-GB",
+      "checksum": {
+        "algorithm": "spdx:checksumAlgorithm_sha256",
+        "checksumValue": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad"
+      }
+    },
+    {
+      "resourceTitle": "Declaración de conformidad",
+      "contentType": "application/pdf",
+      "url": "https://example.com/docs/eu-doc-0001-es.pdf",
+      "language": "es-ES",
+      "checksum": {
+        "algorithm": "spdx:checksumAlgorithm_sha256",
+        "checksumValue": "oqVuAfXRKap7fdgcCY5uykM6+R9GqQ8K/uxm3S0Y4Y7M8J7Sw4f4K9nJ0h6z5v7v"
+      }
+    }
+  ],
+  "batteryChemistry": [
+    {
+      "value": "lithiumIonLCO"
+    },
+    {
+      "value": "otherChemistry",
+      "otherValue": "Lithium Iron Phosphate"
+    }
+  ],
+  "criticalRawMaterials": [
+    "lithium"
+  ],
+  "hazardousSubstances": [
+    "Lithium"
+  ],
+  "expectedLifetimeCycles": 3,
+  "cycleLifeReferenceTest": {
+    "en-IE": "Test sample"
+  },
+  "chemicalSymbol": [
+    "cadmiumSymbol"
+  ],
+  "dppStatus": "validStatus",
+  "registrantIdentity": "ElectroMobility Registry S.L.",
+  "wasteBatteryPreventionManagementInfo": {
+    "en-IE": "End users should avoid mechanical damage and follow the usage instructions.",
+    "es-ES": "Los usuarios finales deben evitar daños mecánicos y seguir las instrucciones de uso."
+  },
+  "voluntaryData": {
+    "productSeries": "Example Series"
+  },
+  "batteryIdentification": {
+    "modelIdentifier": "IC-75-LFP",
+    "serialNumber": "EVB-2026-000001",
+    "batchNumber": "BATCH-2026-03-A",
+    "otherIdentificationElement": "PACK-2026-EU-001",
+    "productNumber": "PACK-LFP-075"
+  },
+  "manufacturerIdentification": {
+    "manufacturerName": "Iberia Battery Systems S.L.",
+    "manufacturerTradeName": "IberiaCell",
+    "manufacturerTrademark": "IberiaCell(R)"
+  },
+  "manufacturerContactDetails": {
+    "manufacturerWebsite": "https://www.example.com",
+    "manufacturerEmail": "info@example.com"
+  },
+  "batteryWeight": {
+    "unit": "kilogram",
+    "value": 385.5
+  },
+  "renewableContentShare": {
+    "unit": "percent",
+    "value": 12.5
+  },
+  "batteryCapacity": {
+    "unit": "ampereHour",
+    "value": 75
+  },
+  "initialRoundTripEnergyEfficiency": {
+    "unit": "percent",
+    "value": 45
+  },
+  "roundTripEfficiencyAtHalfCycleLife": {
+    "unit": "percent",
+    "value": 45
+  },
+  "cycleLifeChargeCRate": {
+    "unit": "reciprocalHour",
+    "value": 45
+  },
+  "cycleLifeDischargeCRate": {
+    "unit": "reciprocalHour",
+    "value": 1.0
+  },
+  "internalCellResistance": {
+    "unit": "ohm",
+    "value": 0.9
+  },
+  "internalPackResistance": {
+    "unit": "ohm",
+    "value": 45
+  },
+  "manufacturingPlace": {
+    "manufacturingLocality": "Zaragoza",
+    "manufacturingCountry": "ES",
+    "manufacturingRegion": "Aragón"
+  },
+  "maximumVoltage": {
+    "unit": "volt",
+    "value": 10,
+    "valueRange": {
+      "observedCharacteristic": "temperature",
+      "lowerBound": 10,
+      "upperBound": 10,
+      "unit": "degreeCelsius"
+    }
+  },
+  "minimalVoltage": {
+    "unit": "volt",
+    "value": 10,
+    "valueRange": {
+      "observedCharacteristic": "temperature",
+      "lowerBound": 10,
+      "upperBound": 10,
+      "unit": "degreeCelsius"
+    }
+  },
+  "nominalVoltage": {
+    "unit": "volt",
+    "value": 10,
+    "valueRange": {
+      "observedCharacteristic": "temperature",
+      "lowerBound": 10,
+      "upperBound": 10,
+      "unit": "degreeCelsius"
+    }
+  },
+  "notInUseTemperatureRange": {
+    "valueRange": {
+      "observedCharacteristic": "temperature",
+      "lowerBound": 10,
+      "upperBound": 10,
+      "unit": "degreeCelsius"
+    },
+    "notInUseTemperatureRangeTest": {
+      "en-IE": "IEC 62660-1, storage between -20 C and 45 C"
+    }
+  },
+  "originalPowerCapability": {
+    "unit": "watt",
+    "value": 150
+  },
+  "powerLimit": [
+    {
+      "unit": "watt",
+      "value": 150,
+      "valueRange": {
+        "observedCharacteristic": "temperature",
+        "lowerBound": 10,
+        "upperBound": 10,
+        "unit": "degreeCelsius"
+      }
+    }
+  ]
+}

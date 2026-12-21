@@ -1,0 +1,21 @@
+[
+  {
+    "name": "guide",
+    "url": "https://single-market-economy.ec.europa.eu/document/download/cd1e5e6c-4a4a-4b99-995a-49eb6916187e_en",
+    "downloaded": true,
+    "bytes": 686286,
+    "sha256": "b89186169eba5cde8d715b0acc0e4c668b6dc5d5930cc07892234f162fb5f03a",
+    "sameBytesAsDingTalk": true
+  },
+  {
+    "name": "semantic",
+    "url": "https://single-market-economy.ec.europa.eu/document/download/5fad8a3a-9c18-486d-be02-01eb540e91e8_en?filename=DPP+Registry+%E2%80%93+Semantic+Data+Artifacts.zip",
+    "downloaded": true,
+    "bytes": 101789,
+    "sha256": "46b753cdcdf11d3dba9d045c2c8410eabe41125c741e5240499c0ca0fccd2ddd",
+    "sameZipBytesAsBaseline": true,
+    "sameArchiveEntriesAndContentsAsBaseline": true,
+    "changedOrAddedEntries": [],
+    "removedEntries": []
+  }
+]

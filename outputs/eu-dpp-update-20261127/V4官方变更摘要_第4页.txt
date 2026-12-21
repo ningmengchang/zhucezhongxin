@@ -1,0 +1,30 @@
+and cannot prejudge any future actions the European Commission may take, including potential positions before the Court of
+Justice of the European Union.
+
+Compared to version 3, the following changes have been implemented:
+
+   •   Data point 8: “Town” replaced by “Locality”;
+   •   Data point 12: possibility of adding free text;
+   •   Data points 17-23 and 45: dates made precise;
+   •   Data points 43, 47-50: clarification that different documents are to be linked, and added a field on their integrity.
+
+
+
+
+Manuscript completed on 13 November 2026, 4th Edition
+
+This document has been prepared for the European Commission however it reflects the views only of the authors, and the European
+Commission is not liable for any consequence stemming from the reuse of this publication.
+
+© European Union, 2026
+
+The Commission’s reuse policy is implemented under Commission Decision 2011/833/EU of 12 December 2011 on the reuse of Commission
+documents (OJ L 330, 14.12.2011, p. 39, ELI: http://data.europa.eu/eli/dec/2011/833/oj). Unless otherwise noted, the reuse of this document is
+authorised under the Creative Commons Attribution 4.0 International (CC BY 4.0) licence (https://creativecommons.org/licenses/by/4.0/). This
+means that reuse is allowed, provided appropriate credit is given and any changes are indicated.
+
+
+
+
+                                                                                                                                             4
+

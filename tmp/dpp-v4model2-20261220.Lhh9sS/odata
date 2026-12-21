@@ -1,0 +1,144 @@
+是否必填
+M：必填项
+M1:官方无此字段，后续法规调整会有
+C：有条件的
+V：自愿项
+V1:官方无此字段，后续法规调整会有
+D:官方无字段，后续不确定会有，系统选填 披露权限 
+  2 电池护照状态 $.dppStatus M Public Static
+  3 电池护照颗粒度 $.granularity M Public Static
+  4 最新更新时间 $.lastUpdate M Public Dynamic
+  5 电池护照唯一标识符 $.digitalProductPassportId M Public Dynamic
+  6 电池唯一标识符 $.uniqueProductIdentifier M Public Static
+  7 经济运营商唯一标识符 - D NB/市场监管机构/委员会 Static
+  8 工厂唯一标识符 - D NB/市场监管机构/委员会 Static
+  9 参考标准ID $.contentSpecificationIds M Public Static
+ 10 电池型号 $.batteryIdentification.modelIdentifier M Public Static
+ 11 电池序列号 $.batteryIdentification.serialNumber M Public Static
+ 12 制造商唯一标识符 - D NB/市场监管机构/委员会 Static
+ 13 第三方服务提供商 - D NB/市场监管机构/委员会 Static
+ 14 经济运营商名称 $.registrantIdentity M Public Static
+ 15 经济运营商注册商号 - D Public Static
+ 16 经济运营商注册商标 - D Public Static
+ 17 经济运营商邮政地址 - D Public Static
+ 18 经济运营商网址 - D Public Static
+ 19 经济运营商网址电子邮箱 - D Public Static
+ 20 制造商名称 $.manufacturerIdentification.manufacturerName M Public Static
+ 21 制造商注册商号 $.manufacturerIdentification.manufacturerTradeName V Public Static
+ 22 制造商注册商标 $.manufacturerIdentification.manufacturerTrademark V Public Static
+ 23 制造商邮政地址 manufacturerPostalAddress M Public Static
+ 24 制造商网址 $.manufacturerContactDetails.manufacturerWebsite V Public Static
+ 25 制造商网址电子邮箱 manufacturerContactDetails.manufacturerEmail V Public Static
+ 26 生产地点（国家） manufacturingPlace.manufacturingCountry M Public Static
+ 27 生产地点（城市） manufacturingPlace.manufacturingCity M Public Static
+ 28 生产地点（地区） manufacturingPlace.manufacturingRegion M Public Static
+ 29 生产日期 manufacturingDate M Public Static
+ 30 投入使用日期 - V1 Public Static
+ 31 质保期 commercialWarrantyPeriod V Public Static
+ 32 电池类型 batteryCategory M Public Static
+ 33 电池重量 batteryWeight.value M Public Static
+ 34 电池状态 batteryStatus M PLI Dynamic
+ 35 分类收集标识 chemicalSymbol separateCollectionSymbol M Public Static
+ 36 碳足迹标签 - M1 Public Static
+ 37 灭火剂 extinguishingAgent M Public Static
+ 38 标识说明 $.wasteBatteryPreventionManagementInfo.batteryLabelSymbolMeaning M Public Static
+ 39 欧盟符合性声明 euDeclarationOfConformity M Public Static
+ 40 禁限用物质检测报告 $.complianceTestReportResults 5个字段共用一个，可以做成zip M NB/市场监管机构/委员会 Static
+ 41 回收料含量技术文档 $.complianceTestReportResults 5个字段共用一个，可以做成zip M1 NB/市场监管机构/委员会 Static
+ 42 性能、耐久性的技术文档 $.complianceTestReportResults 5个字段共用一个，可以做成zip M NB/市场监管机构/委员会 Static
+ 43 电池健康状态和预期寿命信息 $.complianceTestReportResults 5个字段共用一个，可以做成zip V NB/市场监管机构/委员会 Static
+ 44 储能系统安全性测试报告 $.complianceTestReportResults 5个字段共用一个，可以做成zip M NB/市场监管机构/委员会 Static
+ 45 电池使用说明 - M1 Public Static
+ 46 每功能单元电池碳足迹 - M1 Public Static
+ 47 原材料获取与处理阶段碳足迹 - M1 Public Static
+ 48 核心生产阶段碳足迹 - M1 Public Static
+ 49 分销阶段碳足迹 - M1 Public Static
+ 50 退役与回收阶段碳足迹 - M1 Public Static
+ 51 碳足迹表现等级 - M1 Public Static
+ 52 碳足迹研究 - M1 Public Static
+ 53 电池碳足迹绝对值 - V1 Public Static
+ 54 尽职调查报告信息 - M1 Public Static
+ 55 化学体系 batteryChemistry M Public Static
+ 56 关键原材料 criticalRawMaterials M Public Static
+ 57 正极材料名称 detailedComposition 文案固定格式，Cathode: 【正极名称】，【正极名称】，【正极名称】；Electrolyte ：【负极名称】，【负极名称】，【负 M PLI/NB/市场监管机构/委 Static
+ 58 正极材料CAS码 detailedComposition 文案固定格式，Cathode: 【正极名称】，【正极名称】，【正极名称】；Electrolyte ：【负极名称】，【负极名称】，【负 D PLI/NB/市场监管机构/委 Static
+ 59 负极材料名称 detailedComposition 文案固定格式，Cathode: 【正极名称】，【正极名称】，【正极名称】；Electrolyte ：【负极名称】，【负极名称】，【负 M PLI/NB/市场监管机构/委 Static
+ 60 负极材料CAS码 detailedComposition 文案固定格式，Cathode: 【正极名称】，【正极名称】，【正极名称】；Electrolyte ：【负极名称】，【负极名称】，【负 D PLI/NB/市场监管机构/委 Static
+ 61 电解液材料名称 detailedComposition 文案固定格式，Cathode: 【正极名称】，【正极名称】，【正极名称】；Electrolyte ：【负极名称】，【负极名称】，【负 M PLI/NB/市场监管机构/委 Static
+ 62 电解液CAS码 detailedComposition 文案固定格式，Cathode: 【正极名称】，【正极名称】，【正极名称】；Electrolyte ：【负极名称】，【负极名称】，【负 D PLI/NB/市场监管机构/委 Static
+ 63 有害物质名称 hazardousSubstances M Public Static
+ 64 有害物质CAS号 - D Public Static
+ 65 有害物质等级和类别 - D Public Static
+ 66 有害物质所在位置 - D Public Static
+ 67 有害物质浓度 - D Public Static
+ 68 有害物质影响 wasteBatteryPreventionManagementInfo.batterySubstancesImpact M Public Static
+ 69 拆卸指南 dismantlingInformation M PLI/NB/市场监管机构/委 Static
+ 70 备件更换联系地址 - D PLI Static
+ 71 备件更换联系网址 - D PLI Static
+ 72 备件更换联系邮箱 - D PLI Static
+ 73 零部件编号及备件来源信息 sparePartReplacementDetails M PLI/NB/市场监管机构/委 Static
+ 74 安全措施 safetyMeasures M PLI/NB/市场监管机构/委 Static
+ 75 再循环镍含量 - M1 Public Static
+ 76 再循环钴含量 - M1 Public Static
+ 77 再循环锂含量 - M1 Public Static
+ 78 再循环铅含量 - M1 Public Static
+ 79 可再生材料含量 renewableContentShare M Public Static
+ 80 终端用户预防电池报废指南 wasteBatteryPreventionManagementInfo.endUserRoleInWastePrevention M Public Static
+ 81 终端用户分类回收指南 wasteBatteryPreventionManagementInfo.endUserRoleInSeparateCollection M Public Static
+ 82 梯次利用准备设施信息 wasteBatteryPreventionManagementInfo.preparationForRepurposingFacilities M Public Static
+ 83 再使用准备设施信息 wasteBatteryPreventionManagementInfo.preparationForReuseFacilities M Public Static
+ 84 分类收集点信息 wasteBatteryPreventionManagementInfo.separateCollectionPoints M Public Static
+ 85 回收接收点信息 wasteBatteryPreventionManagementInfo.takeBackCollectionPoints M Public Static
+ 86 废电池处理安全说明 wasteBatteryPreventionManagementInfo.wasteBatterySafetyInstructions M Public Static
+ 87 废电池处理设施信息 wasteBatteryPreventionManagementInfo.wasteBatteryTreatmentFacilities M Public Static
+ 88 额定容量 ratedCapacity M Public Static
+ 89 容量（Ah，动态） batteryCapacity M Public Dynamic
+ 90 剩余容量 remainingCapacity M PLI BMS
+ 91 容量衰减率 capacityFade M PLI Dynamic
+ 92 认证可用电量 - V1 Public Static
+ 93 剩余可用电量 - V1 PLI Dynamic
+ 94 认证能源状态 stateOfCertifiedEnergy M PLI BMS
+ 95 荷电状态 stateOfChargeHistogram M PLI BMS
+ 96 标称电压 nominalVoltage M Public Static
+ 97 电压范围 minimalVoltage，maximumVoltage M Public Static
+ 98 初始功率 originalPowerCapability M Public Static
+ 99 功率 powerCapability M Public Dynamic
+100 剩余功率 remainingPowerCapability M PLI BMS
+101 功率衰减率 powerFade M PLI Dynamic
+102 允许最大电池功率 powerLimit M Public Static
+103 初始往返能效 initialRoundTripEnergyEfficiency M Public Static
+104 往返能效 roundTripEnergyEfficiency V Public Dynamic
+105 往返能效（循环寿命达50%时） roundTripEfficiencyAtHalfCycleLife M Public Static
+106 剩余往返能效 remainingRoundTripEfficiency M PLI BMS
+107 往返能效衰减率 roundTripEnergyEfficiencyFade V PLI Dynamic
+108 自放电率变化 selfDischargingRateSet M PLI BMS
+109 初始电芯内阻 internalCellResistance M Public Static
+110 初始电池包内阻 internalPackResistance M Public Static
+111 内阻增长 internalResistanceIncrease M PLI Dynamic
+112 初始内阻 internalResistance M PLI Dynamic
+113 当前电阻 ohmicResistance M PLI BMS
+114 预期使用寿命（年） expectedLifetimeYears M PLI Dynamic
+115 预期使用寿命（圈） expectedLifetimeCycles M Public Static
+116 参考条件下预期循环寿命 expectedLifetimeCyclesRest M PLI Dynamic
+117 充电循环次数 numberOfChargingCycles M PLI BMS
+118 放电循环次数 numberOfDischargingCycles M PLI BMS
+119 循环寿命测试方法 cycleLifeReferenceTest M Public Static
+120 循环寿命测试C率-充电 cycleLifeChargeCRate M Public Static
+121 循环寿命测试C率-放电 cycleLifeDischargeCRate V Public Static
+122 能量吞吐量 - V1 PLI BMS
+123 容量吞吐量 - V1 PLI BMS
+124 耗尽容量阈值 capacityExhaustionThreshold M Public Static
+125 温度信息 environmentalConditionHistogramSet M PLI BMS
+126 空闲状态温度范围 notInUseTemperatureRange M Public Static
+127 超高温时间 - V1 PLI BMS
+128 超低温时间 - V1 PLI BMS
+129 超高温充电时间 - V1 PLI BMS
+130 超低温充电时间 - V1 PLI BMS
+131 深度放电事件次数 - V1 PLI Dynamic
+132 过量充电次数 - V1 PLI Dynamic
+133 事故信息 negativeEvents M PLI BMS
+6 [('EV/LMT/IND-other/IND-BESS', 115), ('LMT/IND-BESS', 12), ('EV', 4), ('IND-BESS', 1)]
+7 [('M', 77), ('D', 19), ('M1', 15), ('V1', 12), ('V', 9)]
+8 [('Public', 83), ('PLI', 31), ('NB/市场监管机构/委员会', 9), ('PLI/NB/市场监管机构/委员会', 9)]
+14 [('Static', 99), ('BMS', 17), ('Dynamic', 16)]
+15 [('', 115), ('C', 11), ('LMT：M\nIND：C', 5), ('M', 1)]

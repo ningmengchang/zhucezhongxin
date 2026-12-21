@@ -12,8 +12,8 @@
     "localhost"
   ],
   "allowed_networks": [
-    "192.168.110.0/24",
-    "127.0.0.0/8"
+    "0.0.0.0/0",
+    "::/0"
   ],
   "frontend_poll_seconds": 30,
   "busy_poll_seconds": 2,
@@ -31,6 +31,36 @@
       "key": "semantic_guide",
       "title": "Semantic Data Guide",
       "kind": "pdf"
+    },
+    {
+      "key": "openapi_specifications",
+      "title": "OpenAPI Specifications",
+      "kind": "openapi_zip",
+      "display_title": "注册中心 OpenAPI 接口规范"
+    },
+    {
+      "key": "api_integration_guide",
+      "title": "API Integration Guide",
+      "kind": "pdf",
+      "display_title": "API 对接指南"
+    },
+    {
+      "key": "service_account_guide",
+      "title": "Service Account Technical Integration Guide",
+      "kind": "pdf",
+      "display_title": "服务账号认证对接指南"
+    },
+    {
+      "key": "self_hosted_auth_guide",
+      "title": "Self-Hosted Authentication Guide",
+      "kind": "pdf",
+      "display_title": "自托管认证指南"
+    },
+    {
+      "key": "battery_data_points_guide",
+      "title": "Digital Batteries Passport - data point by category",
+      "kind": "pdf",
+      "display_title": "电池护照数据点指南"
     }
   ],
   "dingtalk": {
@@ -47,5 +77,16 @@
     ],
     "retry_seconds": 300,
     "enabled_at": "2026-11-06T23:16:05+00:00"
+  },
+  "repository": {
+    "enabled": true,
+    "key": "semantic_repository",
+    "title": "官方语义仓库",
+    "kind": "repository_catalog",
+    "source_url": "https://repository.product-passport.ec.europa.eu/",
+    "max_depth": 4,
+    "max_documents": 40,
+    "max_document_bytes": 2097152,
+    "max_total_bytes": 12582912
   }
 }

@@ -1,0 +1,1 @@
+d48b2ac731fa540de33a87e2949951985644cde3f49feb66c64e8886861a859a  app/build/outputs/apk/fdroid/release/com.x8bit.bitwarden-fdroid.apk

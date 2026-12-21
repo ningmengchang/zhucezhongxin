@@ -1,0 +1,5 @@
+{
+  "returncode": 0,
+  "stdout": "convert /home/ningmengchang/Desktop/注册中心/outputs/eu-dpp-registry-20261030/35_语义模型4.0客户宣发稿_20261116/复创电池护照语义模型4.0升级说明与实施计划_20261116.docx as a Writer document -> /home/ningmengchang/Desktop/注册中心/outputs/eu-dpp-registry-20261030/35_语义模型4.0客户宣发稿_20261116/验证/复创电池护照语义模型4.0升级说明与实施计划_20261116.pdf using filter : writer_pdf_Export\n",
+  "stderr": "Warning: failed to launch javaldx - java may not function correctly\n"
+}

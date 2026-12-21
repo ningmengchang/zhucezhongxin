@@ -1,0 +1,67 @@
+[
+  {
+    "case": "原有文件资源对象",
+    "value": {
+      "contentType": "application/pdf",
+      "url": "https://example.com/report.pdf"
+    },
+    "valid": true,
+    "evidence": "JSON Schema通过"
+  },
+  {
+    "case": "文件资源增加integrity",
+    "value": {
+      "contentType": "application/pdf",
+      "url": "https://example.com/report.pdf",
+      "integrity": "example-digest"
+    },
+    "valid": false,
+    "evidence": "Additional properties are not allowed ('integrity' was unexpected)"
+  },
+  {
+    "case": "文件资源改数组",
+    "value": [
+      {
+        "contentType": "application/pdf",
+        "url": "https://example.com/report.pdf"
+      }
+    ],
+    "valid": false,
+    "evidence": "[{'contentType': 'application/pdf', 'url': 'https://example.com/report.pdf'}] is not of type 'object'"
+  },
+  {
+    "case": "化学体系填自由文本",
+    "value": [
+      "Other chemistry"
+    ],
+    "valid": false,
+    "evidence": "'Other chemistry' does not match '^https://repository.product-passport.ec.europa.eu/product/batteries/vocabs/battery-chemistry#[a-zA-Z]+$'"
+  },
+  {
+    "case": "化学体系拼接不存在的other代码：仅JSON检查",
+    "value": [
+      "https://repository.product-passport.ec.europa.eu/product/batteries/vocabs/battery-chemistry#other"
+    ],
+    "valid": true,
+    "evidence": "JSON Schema通过；但词表无other，违反SHACL词表成员约束（本次未执行SHACL引擎）。"
+  },
+  {
+    "case": "用manufacturingCity记录地点",
+    "value": {
+      "manufacturingCity": "Lingang",
+      "manufacturingCountry": "CHN"
+    },
+    "valid": true,
+    "evidence": "JSON Schema通过"
+  },
+  {
+    "case": "擅自新增locality字段",
+    "value": {
+      "manufacturingCity": "Lingang",
+      "manufacturingCountry": "CHN",
+      "locality": "Lingang"
+    },
+    "valid": false,
+    "evidence": "Additional properties are not allowed ('locality' was unexpected)"
+  }
+]

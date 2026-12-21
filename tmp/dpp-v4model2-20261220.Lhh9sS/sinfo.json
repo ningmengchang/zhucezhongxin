@@ -1,0 +1,30 @@
+{
+  "colWidths": null,
+  "columnCount": 21,
+  "columnGroups": null,
+  "frozenColumnCount": 0,
+  "frozenRowCount": 1,
+  "hiddenCols": null,
+  "hiddenRows": null,
+  "id": "s2",
+  "logId": "212b522217977512667201399e0592",
+  "mergedRanges": [
+    "H15:H16",
+    "E57:E62",
+    "H27:H28",
+    "E40:E44"
+  ],
+  "message": "Successfully retrieved sheet information.",
+  "name": "工程化4.0",
+  "nonEmptyRange": {
+    "lastCell": "U133",
+    "lastColumn": "U",
+    "lastRow": 133,
+    "range": "A1:U133"
+  },
+  "rowCount": 133,
+  "rowGroups": null,
+  "rowHeights": null,
+  "success": true,
+  "visibility": "visible"
+}

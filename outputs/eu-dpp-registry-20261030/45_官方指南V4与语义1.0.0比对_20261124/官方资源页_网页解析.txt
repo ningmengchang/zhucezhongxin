@@ -1,0 +1,188 @@
+Resources & documentation Digital Product Passport (DPP) (https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/resources-documentation_en)
+citeturn129view0 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({"ref_id":"https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/resources-documentation_en","lineno":null}); Total lines: 185
+L0: 【0†en】
+L1: 
+L2: Select your language
+L3: 
+L4: Close
+L5: 
+L6: EU official languages
+L7:   * 【1†bg български】
+L8:   * 【2†es español】
+L9:   * 【3†cs čeština】
+L10:   * 【4†da dansk】
+L11:   * 【5†de Deutsch】
+L12:   * 【6†et eesti】
+L13:   * 【7†el ελληνικά】
+L14:   * 【0†en English】
+L15:   * 【8†fr français】
+L16:   * 【9†ga Gaeilge】
+L17:   * 【10†hr hrvatski】
+L18:   * 【11†it italiano】
+L19:   * 【12†lv latviešu】
+L20:   * 【13†lt lietuvių】
+L21:   * 【14†hu magyar】
+L22:   * 【15†mt Malti】
+L23:   * 【16†nl Nederlands】
+L24:   * 【17†pl polski】
+L25:   * 【18†pt português】
+L26:   * 【19†ro română】
+L27:   * 【20†sk slovenčina】
+L28:   * 【21†sl slovenščina】
+L29:   * 【22†fi suomi】
+L30:   * 【23†sv svenska】
+L31: 
+L32: Other languages
+L33: 【24†uk yкраїнська】
+L34: 
+L35: Search[Input]
+L36: 
+L37: Search[Input][Input]
+L38: # Resources & documentation
+L39: 
+L40: Access guidance, tools and supporting materials related to the implementation and use of the DPP
+L41: 
+L42: Page contents
+L43: 
+L44: Page contents
+L45: 
+L46: ## DPP Registry user guidelines
+L47: 
+L48: DPP Registry - User Guide for Economic Operators
+L49: 
+L50:   * General publications
+L51:   * 14 September 2026
+L52: 
+L53: English
+L54: 
+L55: 【25†Download (1.04 MB - PDF)】
+L56: 
+L57: Note: V3, last update on September 2026, changes to pages 22, 23, 41
+L58: ## DPP Registry technical guidelines
+L59: 
+L60: Testing features described in the technical guidelines will become available gradually before the Registry goes live
+L61: 
+L62: DPP Registry – API Integration Guide for Economic Operators
+L63: 
+L64: Provides practical guidance for integrating Economic Operator systems with the DPP Registry APIs, including authentication, DPP registration, API usage and error handling.
+L65: 
+L66: Who it is meant for
+L67: Economic Operators and their technical teams/developers implementing an integration with the DPP Registry.
+L68: 
+L69:   * General publications
+L70:   * 30 October 2026
+L71: 
+L72: English
+L73: 
+L74: 【26†Download (431.79 KB - PDF)】
+L75: 
+L76: DPP Registry – OpenAPI Specifications
+L77: 
+L78: Provides the OpenAPI specifications defining the public DPP Registry and related API interfaces, operations, request/response structures and common API models.
+L79: 
+L80: Who it is meant for
+L81: Developers and technical integration teams implementing or generating integrations with the DPP Registry APIs.
+L82: 
+L83:   * General publications
+L84:   * 30 October 2026
+L85: 
+L86: English
+L87: 
+L88: 【27†Download (9.65 KB - ZIP)】
+L89: 
+L90: DPP Registry – Semantic Data Guide
+L91: 
+L92: Explains the semantic data approach used for DPPs and how the related semantic resources are structured and used, including taxonomies, validation schemas, SHACL shapes, JSON-LD contexts, versioning and semantic interoperability.
+L93: 
+L94: Who it is meant for
+L95: Economic Operators, developers and data/semantic experts implementing or validating DPP data
+L96: 
+L97:   * General publications
+L98:   * 30 October 2026
+L99: 
+L100: English
+L101: 
+L102: 【28†Download (781.96 KB - PDF)】
+L103: 
+L104: DPP Registry – Semantic Data Artifacts
+L105: 
+L106: Provides the semantic resources required to structure, interpret and validate DPP data semantic conformity, complementing the Semantic Data Guide.
+L107: 
+L108: Who it is meant for
+L109: Developers, DPP Service Providers, data architects and semantic experts implementing, generating or validating DPP data.
+L110: 
+L111:   * General publications
+L112:   * 30 October 2026
+L113: 
+L114: English
+L115: 
+L116: 【29†Download (99.4 KB - ZIP)】
+L117: 
+L118: DPP Registry – Service Account Technical Integration Guide
+L119: 
+L120: Explains how to technically integrate with DPP Registry services using Service Accounts, including authentication with private_key_jwt, credential and key handling, access-token retrieval and authenticated API calls.
+L121: 
+L122: Who it is meant for
+L123: Economic Operators and their technical teams/developers using Service Accounts for machine-to-machine access to DPP services.
+L124: 
+L125:   * General publications
+L126:   * 30 October 2026
+L127: 
+L128: English
+L129: 
+L130: 【30†Download (420.9 KB - PDF)】
+L131: 
+L132: DPP Registry – Self-Hosted Authentication Guide for Economic Operators
+L133: 
+L134: Provides guidance for securing and validating access to DPPs hosted by Economic Operators, including JWT validation, JWKS, audience validation, authorization and authentication-related error handling.
+L135: 
+L136: Who it is meant for
+L137: Economic Operators and their technical teams/developers DPP data on their own infrastructure and implementing the required authentication mechanisms.
+L138: 
+L139:   * General publications
+L140:   * 30 October 2026
+L141: 
+L142: English
+L143: 
+L144: 【31†Download (677.5 KB - PDF)】
+L145: ## Battery guidelines
+L146: 
+L147: Digital Batteries Passport - data point by category
+L148: 
+L149:   * General publications
+L150:   * 19 November 2026
+L151: 
+L152: English
+L153: 
+L154: 【32†Download (670.2 KB - PDF)】
+L155: 
+L156: Note: V4, last update on 19 November 2026
+L157: ## Communication materials
+L158: 
+L159: New files will be uploaded soon
+L160: 
+L161: 
+L162: Disclaimer: please always check if a more recent version is available.
+L163: 
+L164: 【33†Internal Market, Industry, Entrepreneurship and SMEs】
+L165: 
+L166: This site is managed by:
+L167: Directorate-General for Internal Market, Industry, Entrepreneurship and SMEs
+L168: 
+L169: Contact us
+L170: 
+L171: 【34†Contact our DG】
+L172: 
+L173: About us
+L174: 
+L175:   * 【35†Our department†commission.europa.eu】
+L176:   * 【36†Jobs at the European Commission†commission.europa.eu】
+L177: 
+L178: 【37†Contact us†commission.europa.eu】
+L179:   * 【38†Report an IT vulnerability†commission.europa.eu】
+L180:   * 【39†Languages on our websites†commission.europa.eu】
+L181:   * 【40†Cookies†commission.europa.eu】
+L182:   * 【41†Privacy policy†commission.europa.eu】
+L183:   * 【42†Legal notice†commission.europa.eu】
+L184:   * 【43†Accessibility】
+

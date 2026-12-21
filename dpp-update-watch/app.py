@@ -10,7 +10,7 @@ import threading
 from urllib.parse import urlsplit
 
 from watchlib.storage import Store
-from watchlib.monitor import check, seed
+from watchlib.monitor import check, seed, source_states
 from watchlib.access import AccessPolicy
 from watchlib.notifications import summary as notification_summary, enqueue as enqueue_notification, flush as flush_notifications, resume_blocked
 from watchlib.storage import identifier, now
@@ -30,7 +30,8 @@ def state(store):
         scheduler = {'installed': False, 'active': False, 'next_run': None, 'message': str(e)}
     current_config = config()
     return dict(config=current_config, checks=store.all('checks', 100), events=store.all('events', 2000),
-                artifacts=store.all('artifacts', 100), scheduler=scheduler, running=store.running(),
+                artifacts=store.all('artifacts', 100), sources=source_states(store, current_config),
+                scheduler=scheduler, running=store.running(),
                 notifications=notification_summary(store, current_config))
 
 
@@ -72,7 +73,7 @@ def create_server(store, host, port):
                 file = store.directory / 'reports' / (m[1] + '.' + m[2])
                 if file.exists():
                     return self.send(200, file.read_bytes(), 'text/html; charset=utf-8' if m[2] == 'html' else 'application/json; charset=utf-8')
-            m = re.fullmatch(r'/snapshots/([a-f0-9]{64})\.(zip|pdf)', path)
+            m = re.fullmatch(r'/snapshots/([a-f0-9]{64})\.(zip|pdf|json|ttl|rdf|html)', path)
             if m:
                 try:
                     body = store.read_blob(m[1])

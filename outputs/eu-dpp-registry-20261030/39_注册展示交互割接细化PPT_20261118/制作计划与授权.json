@@ -1,0 +1,43 @@
+{
+  "source": "../38_数据录入细化PPT_20261118/护照模型升级4.0_数据录入客户配合细化版_20261118.pptx",
+  "authorization": "本轮用户明确要求修改02—05环节；沿用用户已授权的三列表格和酌情分页方式，直接完成。",
+  "output_roster": [
+    {
+      "output_pages": "1–18",
+      "source_pages": "1–18",
+      "action": "referenced",
+      "reason": "保留已完成内容"
+    },
+    {
+      "output_page": 19,
+      "source_slide": 19,
+      "action": "edited",
+      "reason": "02—04环节细化为系统/客户对照表"
+    },
+    {
+      "output_page": 20,
+      "source_slide": 19,
+      "svg": "data_migration.svg",
+      "action": "new copy",
+      "reason": "05数据割接策略单独成页"
+    },
+    {
+      "output_page": 21,
+      "source_slide": 20,
+      "action": "referenced",
+      "reason": "原客户配合事项顺延"
+    }
+  ],
+  "content_mapping": {
+    "19": "本轮用户02、03、04原文，5项",
+    "20": "本轮用户05原文，2项"
+  },
+  "modules": {
+    "notes": "preserve",
+    "narration": "off",
+    "transitions": "preserve",
+    "object_animation": "preserve",
+    "native_tables": "on"
+  },
+  "scope": "仅文档编辑；旧数据可由IT删除是方案表述，不执行任何业务数据操作。"
+}

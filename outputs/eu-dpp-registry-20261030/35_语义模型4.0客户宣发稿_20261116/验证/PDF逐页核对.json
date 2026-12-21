@@ -1,0 +1,74 @@
+[
+  {
+    "page": 1,
+    "text": "电池护照语义模型4.0\n升级说明与实施计划\n客户沟通材料\n数据产业\n有限公\n南京复创大\n发展\n司\n本：\n版\nV1.0\n日期：2026 年11 月16 日\n1\n",
+    "fonts": [
+      "BAAAAA+NotoSansCJKhk-Regular",
+      "CAAAAA+LiberationSerif",
+      "DAAAAA+NotoSerifCJKsc-Regular",
+      "EAAAAA+FangSong_GB2312",
+      "FAAAAA+NotoSerifCJKsc-Bold",
+      "GAAAAA+LiberationSerif-Bold"
+    ]
+  },
+  {
+    "page": 2,
+    "text": "一、\n级背景与\n应\n升\n响\n进展\n已于\n复创\n2026 年11 月16 日完成电池护照\n模\n语义\n型4.0 定稿。\n本次\n级\n欧盟\n方\n模\n升\n以\n官\n语义\n型1.0.0 为依据，将最\n数据规范转\n新\n化为\n可理解、业务可\n行、\n统可承载的实施要\n，为后\n客户\n执\n系\n求\n数据\n备、\n统\n配与护照对接提供统一基\n。\n续\n准\n系\n适\n线\n围\n本次\n化，\n组织法律\n问、产\n经理与\n绕\n变\n复创\n顾\n品\n技术研发\n协同开\n解\n，形成从法规\n理、工程化建模\n分\n和实\n展\n析\n梳\n到差异\n析\n施规\n的工作成\n，并持\n合公告机构（\n划\n果\n续结\nNB）交\n与\n流\n客户沟\n完善业务解\n。\n通\n释\n时间\n动作与\n段成\n关键\n阶\n果\n10 月30 日\n欧盟\n方\n模\n发布官\n语义\n型1.0.0 及配\n资源，为护照数据组织、\n套\n解\n与\n验提供\n依据。\n释\n校\n技术\n10 月31 日\n取最\n资源，成立由法律\n问、产\n经理和\n复创获\n新语义\n顾\n品\n技术研\n组成的专\n应小组，\n动模\n解\n。\n发\n项响\n启\n型\n析\n11 月4 日\n形成第一\n法规\n模\n理成\n，明确字段含\n、\n用范围\n版\n语义\n型梳\n果\n义\n适\n及业务要\n。\n求\n11 月7 日\n形成第一\n工程化\n模\n版\n语义\n型4.0，完成第一\n字段\n分\n与\n版\n差异\n析\n后\n级计\n。\n续升\n划\n11 月9 日至\n13 日\n持续跟进NB\n，围\n反馈进展\n绕SOC\n方\n等\n数据\n构开\n直\n图\n复杂\n结\n，并向\n注本次\n化的\n提供\n步\n。\n展沟通\n关\n变\n客户\n初\n宣讲\n11 月16 日\n完成模型4.0 定\n，明确下一\n段\n、\n统\n配、数据\n稿\n阶\n客户宣贯\n系\n适\n备及实施\n。\n准\n安排\n二、模型4.0\n的业务信息\n覆盖\n模型4.0\n产\n标识与制\n、\n组成与有\n、性能\n覆盖\n品\n造\n材料\n害物质\n与\n命、运行\n，\n及\n全、\n、拆解和\n信息。不同\n寿\n状态\n以\n安\n维修\n回收\n电池类别\n合实\n用途和\n用条件，分别确认资\n范围。\n结\n际\n适\n料\n2\n",
+    "fonts": [
+      "BAAAAA+NotoSansCJKhk-Regular",
+      "CAAAAA+LiberationSerif",
+      "DAAAAA+NotoSerifCJKsc-Regular",
+      "EAAAAA+FangSong_GB2312",
+      "FAAAAA+NotoSerifCJKsc-Bold",
+      "GAAAAA+LiberationSerif-Bold"
+    ]
+  },
+  {
+    "page": 3,
+    "text": "模\n将\n资\n与具体电池实例信息分别组织，明确建\n型\n型号\n料\n档\n资\n和使用后\n护的信息，并统一数据类\n、单\n、\n及公\n料\n维\n型\n位\n语言\n开与受限访问要\n，\n于\n业务部门分工\n备资\n，\n持护照\n求\n便\n各\n准\n料\n支\n录入、业务\n验和对外\n。\n校\n展示\n三、字段\n化及\n变\n客户侧影响\n对\n相\n原V3.4，本次整理从数据补\n、\n写方\n、\n用规则\n充\n填\n式\n适\n和\n构组织等\n度形成\n下\n化\n单。\n结\n维\n以\n变\n清\n化类\n变\n型\n数量\n需\n注的\n化\n客户\n关\n变\n数据\n新增\n项\n13 项\n补\n内\n规范、\n与\n理设施信息，\n及\n充\n容\n收集\n处\n以\n相关\n性能、\n命和参\n测\n信息。\n寿\n考\n试\n写格\n调整\n填\n式\n19 项\n理文字、文件、\n构化数据及单\n的\n写方\n梳\n结\n位\n填\n，使资\n明确。\n式\n料表达更\n必\n及\n用规则调\n填\n适\n整\n9 组\n合电池类别、使用\n段和具体条件，确认数据\n结\n阶\n备与\n护范围。\n准\n维\n数据拆分与合并\n3 组\n1 组合并、2 组拆分，涉及备件信息、\n放电\n充\n循\n记录和\n测\n。\n环\n循环\n试倍率\n分\n段数据的本期\n阶\n范围\n明\n说\n14 项\n对原V3.4 中的\n、\n调和\n含\n数\n相关碳足迹\n尽\n回收\n量\n据明确本期\n理范围。\n处\n单不再独立\n原清\n列\n的数据\n示\n项\n13 项\n对原V3.4 的\n应\n调整组织方\n，并明确\n相\n表项\n式\n历\n资\n的保留与\n接。\n史\n料\n衔\n明：上\n类别可能涉及同一数据\n，不作\n单\n。范围调整仅\n明模\n组\n说\n述\n项\n简\n加总\n说\n型\n织及本期实施范围；\n法律与业务要\n实\n用条件\n行。\n相关\n求仍按\n际适\n执\n使用记录\n。\n更清晰\n电\n（\n荷\n状态\nSOC）和\n度信息将\n间\n温\n按区\n组织分\n记录，\n助\n明电池在不同电\n与\n度条件下的使用\n布\n帮\n说\n量\n温\n。\n电\n与放电\n分别记录，\n数据\n源和统计口\n情况\n充\n循环\n循环\n相关\n来\n径\n将同步\n理。\n也\n梳\n3\n",
+    "fonts": [
+      "BAAAAA+NotoSansCJKhk-Regular",
+      "CAAAAA+LiberationSerif",
+      "DAAAAA+NotoSerifCJKsc-Regular",
+      "EAAAAA+FangSong_GB2312",
+      "FAAAAA+NotoSerifCJKsc-Bold",
+      "GAAAAA+LiberationSerif-Bold"
+    ]
+  },
+  {
+    "page": 4,
+    "text": "资\n写\n明确。\n料填\n更\n部分\n由附件方\n调整为\n接\n写业\n指南\n式\n直\n填\n务\n明；保留文件依据的内\n则明确文件对\n及访问方\n。单\n说\n容\n象\n式\n、\n和\n用条件统一后，可\n资\n备、审核与\n统录\n位\n语言\n适\n减少\n料准\n系\n入中的\n确认。\n反复\n业务分工\n落实。\n更容易\n明确\n用字段、数据产生\n段\n通过\n适\n阶\n及披露范围，\n可将资\n责任落实\n产\n、合规、\n、生\n客户\n料\n到\n品\n质量\n产、\n后等部门，使\n次建\n与后\n护形成\n的工作\n程\n售\n首\n档\n续维\n连续\n流\n。\n四、下一步实施计划\n下一\n段将围\n资\n录入与\n护、护照注册、二\n阶\n绕\n料\n维\n维码展示\n欧盟模\n转\n与交互、\n数据补\n和\n统\n，分\n段\n型\n换\n历史\n充\n系\n切换\n阶\n推进\n配工作。\n适\n标时间\n目\n工作安排\n预期成果\n11 月16 日至\n20 日\n定\n后的\n专\n稿\n客户\n题\n宣贯\n提供模\n化\n明、字段\n写\n引，\n型变\n说\n填\n指\n集\n中\n业务问\n。\n澄清\n题\n11 月18 日\n统\n面评\n系\n影响\n估\n形成数据\n构、接口接入、护照\n及\n结\n编辑\n二\n等\n单。\n维码展示\n改造清\n11 月20 日\n级需\n与实施方\n升\n求\n案\n明确\n能范围、业务\n程、数据\n备要\n功\n流\n准\n及验\n事\n。\n求\n收\n项\n11 月27 日\n配\n能开\n、验\n适\n功\n发\n与上\n收\n线\n确认范围\n数据录入、护照注册、\n按\n推进\n及交互\n能\n级。\n展示\n功\n升\n11 月30 日至\n12 月30 日\n数据补\n与\n历史\n充\n系\n统切换\n分\n补齐数据，\n行\n及\n方案，\n批\n执\n迁移\n切换\n并核验\n数据\n接。\n新旧\n衔\n上日期为\n标，具体\n双方\n确认为\n以\n项目推进目\n安排以\n项目\n准\n涉及欧盟\n调及注册验证的工作，\n服务\n、接口及\n端到端联\n以\n账号\n在\n验条件具备为\n提。\n线校\n前\n4\n",
+    "fonts": [
+      "BAAAAA+NotoSansCJKhk-Regular",
+      "CAAAAA+LiberationSerif",
+      "DAAAAA+NotoSerifCJKsc-Regular",
+      "EAAAAA+FangSong_GB2312",
+      "FAAAAA+NotoSerifCJKsc-Bold",
+      "GAAAAA+LiberationSerif-Bold"
+    ]
+  },
+  {
+    "page": 5,
+    "text": "、\n配合与\n备事\n五\n客户\n准\n项\n将与\n共同确认实施的电池类别、\n范围及\n点\n复创\n客户\n型号\n试\n对\n，明确\n类资\n的提供部门、现有保存\n和业务口径，\n象\n各\n料\n位置\n形成数据责任与补\n单。\n充清\n可\n备\n性电池\n例及对应的制\n、性能、合\n客户\n优先准\n代表\n样\n造\n规和\n后资\n。双方将据\n核对字段完整性与资\n，\n售\n料\n此\n料关联关系\n分已有数据、需要补\n的信息及使用后产生的记录。\n区\n充\n在\n统\n配和数据\n段，双方共同组织业务验\n，确\n系\n适\n切换阶\n收\n定手工补\n与\n统\n的范围、\n窗口及验证方\n。\n完成\n充\n系\n迁移\n切换\n式\n先\n性\n例验证，再\n步\n实施范围，\n持\n有\n完成模\n代表\n样\n逐\n扩大\n支\n客户\n序\n级。\n型升\n方资\n：欧盟委员会\n官\n料\n \n  DPP\n \n 资源与文档\n \n \n5\n",
+    "fonts": [
+      "BAAAAA+NotoSansCJKhk-Regular",
+      "CAAAAA+LiberationSerif",
+      "DAAAAA+NotoSerifCJKsc-Regular",
+      "EAAAAA+FangSong_GB2312",
+      "FAAAAA+NotoSerifCJKsc-Bold",
+      "GAAAAA+LiberationSerif-Bold"
+    ]
+  },
+  {
+    "page": 6,
+    "text": "客户沟通简版\n欧盟于2026 年10 月30 日\n模\n发布语义\n型1.0.0 及配\n资源。\n套\n于\n复创\n10 月31 日\n动专\n应，组织法律\n问、产\n经理和\n启\n项响\n顾\n品\n协同解\n，\n技术研发\n析\n11 月4 日形成法规\n理\n，\n梳\n初稿\n11 月7 日形\n成工程化模型4.0\n及字段\n分\n，并于\n初稿\n差异\n析\n11 月9 日至13 日\n公告机构交\n、开\n步\n，\n跟进\n流\n展客户初\n宣讲\n11 月16 日完成模\n定\n型\n。\n稿\n对\n相\n原V3.4，本次整理涉及13\n、\n项新增\n19\n格\n调整、\n项\n式\n9\n组规则调整和3 组\n构重组，并明确\n结\n14\n分\n段范围及\n项\n阶\n13 项\n不再独立\n的\n，\n类数\n不作\n单\n。\n列示\n表项\n各\n量\n简\n加总\n下一\n段将\n专\n、\n统\n评\n、\n级需\n阶\n推进客户\n题宣贯\n系\n影响\n估\n升\n求\n确认与\n能\n配，\n标于\n功\n适\n目\n11 月27 日\n配\n能上\n，\n推进适\n功\n线\n11 月\n30 日至12 月30 日分\n开\n数据补\n与\n统\n。具体\n批\n展历史\n充\n系\n切换\n安\n双方\n确认为\n，欧盟\n调\n外部条件具备后\n排以\n项目\n准\n端到端联\n随\n推\n。\n进\n6\n",
+    "fonts": [
+      "BAAAAA+NotoSansCJKhk-Regular",
+      "CAAAAA+LiberationSerif",
+      "DAAAAA+NotoSerifCJKsc-Regular",
+      "EAAAAA+FangSong_GB2312",
+      "FAAAAA+NotoSerifCJKsc-Bold",
+      "GAAAAA+LiberationSerif-Bold"
+    ]
+  }
+]

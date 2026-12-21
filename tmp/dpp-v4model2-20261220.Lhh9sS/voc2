@@ -1,0 +1,86 @@
+common-error-code 138
+common-vocabulary 120
+core-error-code 68
+core-vocabulary 133
+digitalProductPassportId digitalProductPassportId Identifier of an instance of the digital product passport.
+granularity granularity The level at which a unique product identifier applies, such as model level, batch level or item level.
+dppStatus dppStatus The current lifecycle status of a digital product passport.
+lastUpdated lastUpdated Date and time at which a digital product passport was most recently modified or updated.
+contentSpecificationIds contentSpecificationIds Identifiers of content specifications, schemas or data models that govern the structure of the digital product passport content.
+uniqueProductIdentifier uniqueProductIdentifier URI that identifies a product.
+critical-raw-material 328
+granularity-level 41
+information-type 30
+instance-status 30
+measurement-unit 138
+observed-characteristic 20
+voluntary-data-vocabulary 20
+voluntaryData Voluntary data Supplementary product data provided voluntarily, without introducing or altering legally defined meanings or requirements.
+battery-category 46
+battery-chemical-symbol 39
+battery-chemistry 121
+battery-error-code 781
+battery-information-type 46
+battery-status 58
+battery-vocabulary 966
+registrantIdentity Identity of who is registering and/or is responsible for the battery passport Identity of who is registering and/or is responsible for the battery passport [name]
+manufacturerIdentification Manufacturer identification Manufacturer name, registered trade name or registered trademark [at least one of]
+manufacturerPostalAddress Manufacturer postal address Manufacturer single contact postal address
+manufacturerContactDetails Manufacturer contact details If available, manufacturer web and email address [both optional]
+batteryCategory Battery category Battery category [3-code list]
+batteryIdentification Battery identification Model identification and batch or serial number, or product number or another element allowing their identification [at least one of]
+manufacturingPlace Place of manufacture The place of manufacture (geographical location of a battery manufacturing plant) [locality, region, country/jurisdiction]
+manufacturingDate Date of manufacturing The date of manufacturing [month and year]
+batteryWeight Battery weight The weight [unit kg]
+batteryCapacity Battery capacity The capacity [unit Ah]
+batteryChemistry Battery chemistry The chemistry [code list + “other” with free text]
+hazardousSubstances Hazardous substances present in the battery, other than mercury, cadmium or lead The hazardous substances present in the battery, other than mercury, cadmium or lead [free text]
+extinguishingAgent Usable extinguishing agent Usable extinguishing agent [free text]
+criticalRawMaterials Critical raw materials present in the battery Critical raw materials present in the battery in a concentration of more than 0,1 % weight by weight [code list]
+renewableContentShare Renewable content share The share of renewable content [%]
+minimalVoltage Minimal voltage Minimal voltage, with temperature range when relevant [unit V, optional unit °C]
+nominalVoltage Nominal voltage Nominal voltage, with temperature range when relevant [unit V, optional unit °C]
+maximumVoltage Maximum voltage Maximum voltage, with temperature range when relevant [unit V, optional unit °C]
+originalPowerCapability Original power capability Original power capability [unit W]
+powerLimit Power limit Power limits, with temperature range when relevant [unit W, optionally min_T °C … max_T °C]
+expectedLifetimeCycles Expected battery lifetime in cycles Expected battery lifetime expressed in cycles [in number]
+cycleLifeReferenceTest Reference test used for expected battery lifetime expressed in cycles Reference test used for expected battery lifetime expressed in cycles [free text]
+capacityExhaustionThreshold Capacity threshold for exhaustion Capacity threshold for exhaustion [%]
+notInUseTemperatureRange Temperature range the battery can withstand when not in use Temperature range the battery can withstand when not in use (reference test) [min_T °C … max_T °C + free text]
+commercialWarrantyPeriod Period for which the commercial warranty for the calendar life applies Period for which the commercial warranty for the calendar life applies [months]
+initialRoundTripEnergyEfficiency Initial round-trip energy efficiency Initial round trip energy efficiency [%]
+roundTripEfficiencyAtHalfCycleLife Round-trip energy efficiency at 50% of cycle life Round trip energy efficiency at 50 % of cycle-life [%]
+internalCellResistance Internal battery cell resistance Internal battery cell resistance [unit Ω]
+internalPackResistance Internal battery pack resistance Internal battery pack resistance [unit Ω]
+cycleLifeChargeCRate Charge C-rate of relevant cycle-life test Charge C-rate of relevant cycle-life test [number]
+cycleLifeDischargeCRate Discharge C-rate used of relevant cycle-life test Discharge C-rate of relevant cycle-life test [number]
+separateCollectionSymbol Separate collection symbol The marking requirements laid down in Article 13(4) [Yes/No]
+chemicalSymbol Chemical symbol The marking requirements laid down in Article 13(5) [code list ]
+euDeclarationOfConformity EU declaration of conformity The EU declaration of conformity referred to in Article 18 [web link to the document and corresponding integrities]
+wasteBatteryPreventionManagementInfo Waste battery prevention and management information The information regarding the prevention and management of waste batteries laid down in Article 74(1), points (a) to (f) [multiple free text]
+detailedComposition Detailed composition Detailed composition, including materials used in the cathode, anode and electrolyte [free text]
+sparePartReplacementDetails Part numbers for components and contact details of sources for replacement spares Part numbers for components and contact details of sources for replacement spares [web link(s) to the document(s) and corresponding integrities]
+dismantlingInformation Dismantling information Dismantling information, including at least: - exploded diagrams of the battery system/pack showing the location of battery cells, - disassembly sequences, - type and number of fastening techniques to be unlocked, - tools required for disassembly, - warnings if risk of damaging parts exist, - amount of cells used and layout [web link(s) to the document(s), corresponding integrities]
+safetyMeasures Safety measures Safety measures [web link(s) to the document(s) and corresponding integrities]
+complianceTestReportResults Results of test reports proving compliance Results of test reports proving compliance with the requirements laid down in this Regulation or any delegated or implementing act adopted pursuant to this Regulation [web link(s) to the document(s) and corresponding integrities]
+ratedCapacity Rated capacity Rated capacity [unit Ah]
+capacityFade Capacity fade Capacity fade [%]
+powerCapability Power capability Power [unit W]
+powerFade Power fade Power fade [%]
+internalResistance Internal resistance Internal resistance [unit Ω]
+internalResistanceIncrease Internal resistance increase Internal resistance increase [%]
+roundTripEnergyEfficiency Energy round trip efficiency Where applicable, energy round trip efficiency [%]
+roundTripEnergyEfficiencyFade Energy round trip efficiency fade Where applicable, energy round trip efficiency fade [%]
+expectedLifetimeCyclesRest Expected lifetime of the battery under the reference conditions in cycles The expected lifetime of the battery under the reference conditions for which it has been designed, in terms of cycles, except for non-cycle applications [number]
+expectedLifetimeYears Expected lifetime of the battery in years The expected lifetime of the battery under the reference conditions for which it has been designed [years]
+stateOfCertifiedEnergy State of certified energy (SOCE) Information on the state of health of the battery pursuant to Article 14: state of certified energy (SOCE) [%]
+remainingCapacity Remaining capacity Information on the state of health of the battery pursuant to Article 14: remaining capacity [unit Ah]
+remainingPowerCapability Remaining power capability Information on the state of health of the battery pursuant to Article 14: where possible, the remaining power capability [unit W]
+remainingRoundTripEfficiency Remaining round-trip efficiency Information on the state of health of the battery pursuant to Article 14: where possible, the remaining round-trip efficiency [%]
+selfDischargingRate Self-discharging rates Information on the state of health of the battery pursuant to Article 14: where possible, the evolution of self-discharging rates [timestamp, decrease % per year]
+ohmicResistance Ohmic resistance Information on the state of health of the battery pursuant to Article 14: where possible, the ohmic resistance [unit Ω]
+batteryStatus Battery status Information on the status of the battery, defined as ‘original’, ‘repurposed’, ‘re-used’, ‘remanufactured’ or ‘waste’ [code list]
+numberOfChargingAndDischargingCycles Number of charging and discharging cycles The number of charging and discharging cycles [number]
+negativeEvents Negative events Negative events, such as accidents [multiple free texts]
+environmentalConditionHistogramSet Periodically recorded information on the operating environmental conditions Periodically recorded information on the operating environmental conditions, including temperature [code list, histogram, related units]
+stateOfChargeHistogram Periodically recorded state of charge (SoC) Periodically recorded information on the state of charge [histogram, %]

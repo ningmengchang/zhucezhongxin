@@ -1,0 +1,223 @@
+[
+  {
+    "no": 51,
+    "official_paths": [
+      "PUB.batteryCapacity",
+      "RES3.ratedCapacity"
+    ],
+    "official_type": "unitValue对象：value:number，unit:受控单位URI（Ah/mAh）；PUB与RES3为不同披露视图",
+    "assessment": "部分对应",
+    "conversion": "设计额定容量在口径一致时可分别提供PUB batteryCapacity与RES3 ratedCapacity；后者须维护到相应单体电池状态。字符串须拆为数值与Ah/mAh单位URI。PDF第65页示例为75MWh，这是能量单位，不能直接填Ah字段，也不能把字符串中的75直接取作容量；应要求提供Ah额定容量。设计容量也不能替代remainingCapacity或SOCE。",
+    "evidence": "03_语义资源/product/batteries/1.0.0/vocabs/battery-vocabulary.ttl:308–318、819–829；03_语义资源/product/batteries/subgroup/evb/1.0.0/schemas/res3-evb.schema.json:10–15；03_语义资源/core/1.0.0/schemas/common.schema.json:36–50；PDF第12、65页"
+  },
+  {
+    "no": 52,
+    "official_paths": [
+      "RES3.capacityFade"
+    ],
+    "official_type": "unitValue对象：value:number，unit:#percent",
+    "assessment": "部分对应",
+    "conversion": "官方为个体电池受限视图的容量衰减百分比；V3.3说明为电芯达到90%SOH时的测试衰减值，不能自动作为每个在役电池当前/状态变更后的衰减值。须确认是百分数、测试对象层级、对应电池状态及数值基准；示例12@3239cycle@25℃必须解析并保留条件，不能整体作为number。静态试验曲线可保留为依据，补充适用于个体电池状态的数值后映射。",
+    "evidence": "03_语义资源/product/batteries/1.0.0/vocabs/battery-vocabulary.ttl:831–841；03_语义资源/product/batteries/subgroup/evb/1.0.0/schemas/res3-evb.schema.json:16–21；PDF第12、65页"
+  },
+  {
+    "no": 53,
+    "official_paths": [
+      "PUB.nominalVoltage"
+    ],
+    "official_type": "unitValueWithRange对象：value:number（V），unit:#volt，valueRange为必需对象",
+    "assessment": "部分对应",
+    "conversion": "367V可转换为value=367、unit=完整#volt URI；valueRange表达相关温度范围，包含observedCharacteristic、lowerBound、upperBound、unit。V3.3仅说明25℃/海拔2000米测试点，没有提供适用温度区间；须补充真实适用范围，不能自动把非使用温度上下限当作电压条件。只有明确声明适用范围确为25℃单点时，才可填25/25。海拔不能塞入受约束的电压对象。",
+    "evidence": "03_语义资源/product/batteries/1.0.0/schemas/pub-batteries.schema.json:259–265；03_语义资源/product/batteries/1.0.0/vocabs/battery-vocabulary.ttl:392–402；03_语义资源/core/1.0.0/schemas/common.schema.json:52–98；PDF第12、65页"
+  },
+  {
+    "no": 54,
+    "official_paths": [
+      "PUB.minimalVoltage"
+    ],
+    "official_type": "unitValueWithRange对象：value:number（V），unit:#volt，valueRange为必需对象",
+    "assessment": "部分对应",
+    "conversion": "V3.3 minimumVoltage须重命名为官方minimalVoltage。228.00V拆为数值228和完整#volt URI；仍需提供电压适用温度范围valueRange（温度特征URI、摄氏温度上下界及单位）。25℃测试点不能未经确认扩充为工作范围，也不能套用静置温度范围；海拔条件另存。",
+    "evidence": "03_语义资源/product/batteries/1.0.0/schemas/pub-batteries.schema.json:252–258；03_语义资源/product/batteries/1.0.0/vocabs/battery-vocabulary.ttl:380–390；03_语义资源/core/1.0.0/schemas/common.schema.json:52–98；PDF第12、65页"
+  },
+  {
+    "no": 55,
+    "official_paths": [
+      "PUB.maximumVoltage"
+    ],
+    "official_type": "unitValueWithRange对象：value:number（V），unit:#volt，valueRange为必需对象",
+    "assessment": "部分对应",
+    "conversion": "433.2V拆为value=433.2及完整#volt URI；补充电压对应的温度范围valueRange（温度特征URI、上下界、完整#degreeCelsius URI）。文档25℃测试条件只能说明单点，真实范围须确认；不能把静置温度范围直接复用于电压，也不能将海拔附加到禁止额外属性的对象。",
+    "evidence": "03_语义资源/product/batteries/1.0.0/schemas/pub-batteries.schema.json:266–272；03_语义资源/product/batteries/1.0.0/vocabs/battery-vocabulary.ttl:404–414；03_语义资源/core/1.0.0/schemas/common.schema.json:52–98；PDF第12、65页"
+  },
+  {
+    "no": 56,
+    "official_paths": [
+      "PUB.originalPowerCapability"
+    ],
+    "official_type": "单个unitValue对象：value:number，unit:#watt；非SOC数组",
+    "assessment": "部分对应",
+    "conversion": "字段业务指向初始功率，但V3.3说明写“放出10秒的能量”，须先核清实际物理量；官方要求W功率，不能将Wh/10秒能量原值当W。示例275kw可在确认为kW功率后换算275000 W。20%/80%（可选50%）SOC多个测试结果无法无损放进官方单一unitValue；须确定正式声明的参考值及测试口径，保留其他SOC条件和结果作为依据，不能任意取平均或固定选择20%/80%。",
+    "evidence": "03_语义资源/product/batteries/1.0.0/schemas/pub-batteries.schema.json:273–278；03_语义资源/product/batteries/1.0.0/vocabs/battery-vocabulary.ttl:416–426；03_语义资源/product/batteries/1.0.0/shapes/pub-batteries-shapes.ttl:287–300；PDF第13、65页"
+  },
+  {
+    "no": 57,
+    "official_paths": [
+      "RES3.powerFade"
+    ],
+    "official_type": "单个unitValue对象：value:number，unit:#percent",
+    "assessment": "部分对应",
+    "conversion": "应更名为powerFade，并将衰减率解析为百分数+完整#percent URI。V3.3定义为90%SOH试验点、20%/80%SOC两项结果，官方是单体电池RES3参数且单字段仅一个数值；须确认适用于该个体/状态的参考值和SOC口径，不能把两项塞成字符串或均值，也不能将统一静态耐久试验结果直接认作所有电池当前衰减。",
+    "evidence": "03_语义资源/product/batteries/1.0.0/vocabs/battery-vocabulary.ttl:855–865；03_语义资源/product/batteries/subgroup/evb/1.0.0/schemas/res3-evb.schema.json:28–33；PDF第13、65页"
+  },
+  {
+    "no": 58,
+    "official_paths": [
+      "PUB.powerLimit[]"
+    ],
+    "official_type": "array<unitValueWithRange>：每项value:number（W）、unit:#watt，可选温度valueRange",
+    "assessment": "可对应",
+    "conversion": "最大允许放电功率可作为powerLimit的一项；550kw确认为kW后转换为[{value:550000,unit:完整#watt URI}]。有明确温度适用区间时填写该项valueRange；仅有25℃测试点时不得虚构范围。该对象没有SOC属性，90%SOC及其他测试条件须保存在依据/内部模型中，不能作为未知属性加入。若还有充电或其他温度功率限制，须另行补充，单一放电值不代表全部限制。",
+    "evidence": "03_语义资源/product/batteries/1.0.0/schemas/pub-batteries.schema.json:279–288；03_语义资源/product/batteries/1.0.0/vocabs/battery-vocabulary.ttl:428–438；03_语义资源/core/1.0.0/schemas/common.schema.json:52–98；PDF第13、65页"
+  },
+  {
+    "no": 59,
+    "official_paths": [],
+    "official_type": "官方1.0.0无独立powerToEnergyRatio字段",
+    "assessment": "无直接对应",
+    "conversion": "保留为企业扩展字段或原始资料；不能冒名写入originalPowerCapability、batteryCapacity或powerLimit。该比值需要明确功率、能量与单位基准，不能仅凭比值7.3反推缺失的额定容量，也不能自行加入官方严格对象作为额外字段。",
+    "evidence": "03_语义资源/product/batteries/1.0.0/schemas/pub-batteries.schema.json、res1-batteries.schema.json、res2-batteries.schema.json、res3-batteries.schema.json及各电池子组schema全量属性核对：无此字段；PDF第13、65页"
+  },
+  {
+    "no": 60,
+    "official_paths": [
+      "PUB.initialRoundTripEnergyEfficiency"
+    ],
+    "official_type": "unitValue对象：value:number，unit:#percent",
+    "assessment": "可对应",
+    "conversion": "更名为initialRoundTripEnergyEfficiency，输出初始能量往返效率百分数及完整#percent URI。示例93.5±0.9@BOL@0.5P@25℃是“中心值+不确定度+测试条件”的组合串；只有确认93.5是报告声明值时才可取作value，±0.9及条件另存，不能整体作为number或随意改变百分数标度。它不能自动替代RES3 roundTripEnergyEfficiency。",
+    "evidence": "03_语义资源/product/batteries/subgroup/evb/1.0.0/schemas/pub-evb.schema.json:29–34；03_语义资源/product/batteries/1.0.0/vocabs/battery-vocabulary.ttl:512–522；03_语义资源/core/1.0.0/schemas/common.schema.json:36–50；PDF第13、65页"
+  },
+  {
+    "no": 61,
+    "official_paths": [
+      "PUB.roundTripEfficiencyAtHalfCycleLife"
+    ],
+    "official_type": "unitValue对象：value:number，unit:#percent",
+    "assessment": "部分对应",
+    "conversion": "中文定义为达到预期循环寿命一半时的能量效率，可对应roundTripEfficiencyAtHalfCycleLife；这里50%是循环寿命50%，不是50次循环，也不是50%SOC。PDF第65页示例却带@BOL标记，与半寿命定义不符，必须核实测试阶段后再映射。确认数值后转换为百分数unitValue，不确定度、倍率及温度条件另存。",
+    "evidence": "03_语义资源/product/batteries/subgroup/evb/1.0.0/schemas/pub-evb.schema.json:35–40；03_语义资源/product/batteries/1.0.0/vocabs/battery-vocabulary.ttl:524–534；PDF第14、65页"
+  },
+  {
+    "no": 62,
+    "official_paths": [
+      "RES3.roundTripEnergyEfficiencyFade"
+    ],
+    "official_type": "unitValue对象：value:number，unit:#percent",
+    "assessment": "部分对应",
+    "conversion": "必须按中文定义“往返效率衰减”映射候选roundTripEnergyEfficiencyFade，不能按源字段英文同名映射remainingRoundTripEfficiency。官方remainingRoundTripEfficiency表示剩余效率且EV不适用，LMT适用、IND仅固定式储能且有BMS时适用。源数据为90%SOH试验衰减，须确认百分比/百分点口径及个体电池状态适用性；2.2@3239cycle@25℃不是可直接使用的number，不能由此直接推断剩余效率。",
+    "evidence": "03_语义资源/product/batteries/1.0.0/vocabs/battery-vocabulary.ttl:903–913、975–985；03_语义资源/product/batteries/1.0.0/schemas/res3-batteries.schema.json:13–18；PDF第14、65页"
+  },
+  {
+    "no": 63,
+    "official_paths": [
+      "PUB.internalCellResistance"
+    ],
+    "official_type": "unitValue对象：value:number，unit:#ohm",
+    "assessment": "可对应",
+    "conversion": "重命名为internalCellResistance；80mΩ换算为value=0.08，unit为完整#ohm URI。保留电芯测量层级及对应方法、SOC、温度等依据；不能把电芯值直接填成电池包值，也不能仅因均含“内阻”就用于RES3 internalResistance或ohmicResistance。",
+    "evidence": "03_语义资源/product/batteries/1.0.0/schemas/pub-batteries.schema.json:318–323；03_语义资源/product/batteries/1.0.0/vocabs/battery-vocabulary.ttl:536–546；PDF第14、65页"
+  },
+  {
+    "no": 64,
+    "official_paths": [
+      "PUB.internalPackResistance"
+    ],
+    "official_type": "unitValue对象：value:number，unit:#ohm",
+    "assessment": "可对应",
+    "conversion": "重命名为internalPackResistance；80mΩ换算为0.08 Ω并使用完整单位URI。必须是电池包层级的内阻声明值，不能未经串并联结构和实际测试依据就复用电芯值；不能自动作为RES3状态参数internalResistance。PDF示例电芯和包均80mΩ，仅为示例，不能据此建立二者相等规则。",
+    "evidence": "03_语义资源/product/batteries/1.0.0/schemas/pub-batteries.schema.json:324–329；03_语义资源/product/batteries/1.0.0/vocabs/battery-vocabulary.ttl:548–558；PDF第14、65页"
+  },
+  {
+    "no": 65,
+    "official_paths": [
+      "RES3.internalResistanceIncrease"
+    ],
+    "official_type": "unitValue对象：value:number，unit:#percent",
+    "assessment": "部分对应",
+    "conversion": "官方要求内阻增长百分比，源中文只称“增长值”且单位未定义，须确认是相对增长百分比还是Ω绝对增量。绝对增量不能直接填百分数字段；如需换算，须有同层级、同条件的参考内阻及明确计算口径。源为90%SOH试验点，仍需核实其与当前个体/状态数据的关系。示例0不能证明所有非零数据的单位与含义。",
+    "evidence": "03_语义资源/product/batteries/1.0.0/vocabs/battery-vocabulary.ttl:879–889；03_语义资源/product/batteries/subgroup/evb/1.0.0/schemas/res3-evb.schema.json:40–45；PDF第14、65页"
+  },
+  {
+    "no": 66,
+    "official_paths": [
+      "PUB.expectedLifetimeCycles",
+      "RES3.expectedLifetimeCyclesRest",
+      "RES3.expectedLifetimeYears"
+    ],
+    "official_type": "三个独立字段：integer≥1；PUB为循环寿命，RES3分别为参考条件下循环数和年数",
+    "assessment": "部分对应",
+    "conversion": "V3.3把循环寿命与日历寿命合并在一个字符串，官方分开。10years只能解析为expectedLifetimeYears=10，不能推算expectedLifetimeCycles或expectedLifetimeCyclesRest。须另外提供预期循环次数、参考测试条件和当前电池状态适用值；有循环数字时，只有分别满足公开声明与单体参考条件口径，才能填入相应字段。expectedLifetimeCyclesRest官方定义是参考条件下预期循环寿命，不应仅按Rest字样翻译为剩余循环数。",
+    "evidence": "03_语义资源/product/batteries/subgroup/evb/1.0.0/schemas/pub-evb.schema.json:10–16；03_语义资源/product/batteries/subgroup/evb/1.0.0/schemas/res3-evb.schema.json:46–59；03_语义资源/product/batteries/1.0.0/vocabs/battery-vocabulary.ttl:440–450、915–937；PDF第14、65页"
+  },
+  {
+    "no": 67,
+    "official_paths": [
+      "PUB.cycleLifeReferenceTest"
+    ],
+    "official_type": "multiLanguage对象：语言标签xx-XX→文本，至少一项",
+    "assessment": "可对应",
+    "conversion": "把寿命测试条件文字包装为实际语言标签下的文本，例如英文25℃ FC/1C可放入en-GB等正确语言标签。须说明用于“按循环数表示的预期寿命”的参考测试，而不是泛指所有寿命试验；完整试验依据、终止判据等若24字符无法容纳，应补充数据而非截断。不得把单一字符串直接提交到官方多语言对象。",
+    "evidence": "03_语义资源/product/batteries/subgroup/evb/1.0.0/schemas/pub-evb.schema.json:17–22；03_语义资源/product/batteries/1.0.0/vocabs/battery-vocabulary.ttl:452–462；03_语义资源/core/1.0.0/schemas/common.schema.json:8–14；PDF第14、65页"
+  },
+  {
+    "no": 68,
+    "official_paths": [
+      "PUB.cycleLifeChargeCRate"
+    ],
+    "official_type": "unitValue对象：value:number，unit:#reciprocalHour",
+    "assessment": "可对应",
+    "conversion": "更名为cycleLifeChargeCRate；确认1.35表示1.35C充电倍率后，输出value=1.35和完整#reciprocalHour单位URI。须与相关循环寿命试验保持一致；官方另有cycleLifeDischargeCRate，不能据此默认放电倍率也为1.35。",
+    "evidence": "03_语义资源/product/batteries/subgroup/evb/1.0.0/schemas/pub-evb.schema.json:41–46；03_语义资源/product/batteries/1.0.0/vocabs/battery-vocabulary.ttl:560–582；03_语义资源/product/batteries/subgroup/evb/1.0.0/shapes/pub-evb-shapes.ttl:105–120；PDF第15、65页"
+  },
+  {
+    "no": 69,
+    "official_paths": [
+      "PUB.capacityExhaustionThreshold"
+    ],
+    "official_type": "unitValue对象：value:number，unit:#percent；仅EV适用",
+    "assessment": "部分对应",
+    "conversion": "官方为容量耗尽阈值百分比，仅EV填写；V3.3描述为寿命最后一循环的“容量值”，未明确相对参考容量百分比还是Ah绝对量。示例70只有确认表示70%阈值时才能写value=70、unit=#percent；若为Ah，需提供对应基准容量和阈值定义后换算，不能直接填70。LMT/IND不得照搬此字段。",
+    "evidence": "03_语义资源/product/batteries/subgroup/evb/1.0.0/schemas/pub-evb.schema.json:23–28；03_语义资源/product/batteries/1.0.0/vocabs/battery-vocabulary.ttl:464–474；PDF第15、65页"
+  },
+  {
+    "no": 70,
+    "official_paths": [
+      "PUB.commercialWarrantyPeriod"
+    ],
+    "official_type": "integer≥0；单位为月",
+    "assessment": "可对应",
+    "conversion": "重命名为commercialWarrantyPeriod并明确单位转换。源为质保年限，只有确认示例10的单位确为年且属于日历寿命商业保修期，才转换为120个月；不能直接填10并解释为10年。公里数/循环次数保修条件不能折算为该月份字段；无商业保修时按适用性处理。",
+    "evidence": "03_语义资源/product/batteries/1.0.0/schemas/pub-batteries.schema.json:311–317；03_语义资源/product/batteries/1.0.0/vocabs/battery-vocabulary.ttl:500–510；PDF第15、65页"
+  },
+  {
+    "no": 71,
+    "official_paths": [
+      "PUB.notInUseTemperatureRange.valueRange.lowerBound"
+    ],
+    "official_type": "number（°C），位于必需的valueRange对象内",
+    "assessment": "部分对应",
+    "conversion": "将温度字符串剥离摄氏单位后填lowerBound，并与第72项合成同一个notInUseTemperatureRange对象；valueRange还要求upperBound、observedCharacteristic温度URI、unit完整#degreeCelsius URI。父对象另有必需的notInUseTemperatureRangeTest多语言参考测试说明，V3.3未提供对应独立字段，须补充，不能以寿命测试条件代替。示例30℃应按实际声明核实，不可自行改成-30℃。",
+    "evidence": "03_语义资源/product/batteries/1.0.0/schemas/pub-batteries.schema.json:289–310；03_语义资源/core/1.0.0/schemas/common.schema.json:71–98；03_语义资源/product/batteries/1.0.0/vocabs/battery-vocabulary.ttl:476–498；PDF第15、65页"
+  },
+  {
+    "no": 72,
+    "official_paths": [
+      "PUB.notInUseTemperatureRange.valueRange.upperBound"
+    ],
+    "official_type": "number（°C），位于必需的valueRange对象内",
+    "assessment": "部分对应",
+    "conversion": "将60℃转换为upperBound=60，与第71项下限合成非使用/静置温度范围；补齐温度特征URI、摄氏单位URI及必需的多语言参考测试说明notInUseTemperatureRangeTest。该区间不能无依据用于电压或工作温度条件。写入前校验下限不大于上限，并核实原始温度符号。",
+    "evidence": "03_语义资源/product/batteries/1.0.0/schemas/pub-batteries.schema.json:289–310；03_语义资源/core/1.0.0/schemas/common.schema.json:71–98；03_语义资源/product/batteries/1.0.0/vocabs/battery-vocabulary.ttl:476–498；PDF第15、65页"
+  }
+]

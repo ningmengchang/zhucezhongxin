@@ -1,0 +1,28 @@
+{
+  "schema": "ppt-master.source_to_md.profile.v1",
+  "converter": "ppt_to_md.py",
+  "conversion_type": "pptx",
+  "source": {
+    "path": "/home/ningmengchang/Desktop/注册中心/outputs/eu-dpp-registry-20261030/42_审阅意见修订PPT_20261118/护照模型升级4.0_客户沟通审阅修订版_20261118.pptx",
+    "name": "护照模型升级4.0_客户沟通审阅修订版_20261118.pptx",
+    "suffix": ".pptx",
+    "kind": "file",
+    "exists": true,
+    "size_bytes": 218813
+  },
+  "outputs": {
+    "markdown": "成稿内容回读.md",
+    "asset_dir": "成稿内容回读_files",
+    "image_manifest": "成稿内容回读_files/image_manifest.json",
+    "image_count": 1
+  },
+  "markdown": {
+    "line_count": 427,
+    "char_count": 16087,
+    "heading_count": 24,
+    "table_count": 19,
+    "image_ref_count": 1,
+    "link_count": 0
+  },
+  "warnings": []
+}

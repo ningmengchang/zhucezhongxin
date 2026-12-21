@@ -1,0 +1,56 @@
+batteryCapacity  unit nodeKind IRI → unit is string
+batteryCategory  batteryCategory nodeKind IRI → batteryCategory = electricVehicleBattery, batteryCategory is string
+batteryChemistry  batteryChemistry nodeKind IRI → otherValue is string, otherValue max 0, otherValue max 1, otherValue min 1, value = otherChemistry, value is string, value max 1, value min 1
+batteryStatus  batteryStatus nodeKind IRI → batteryStatus is string
+batteryWeight  unit nodeKind IRI → unit is string
+capacityExhaustionThreshold  unit nodeKind IRI → unit is string
+capacityFade  unit nodeKind IRI → unit is string
+chemicalSymbol  chemicalSymbol nodeKind IRI → chemicalSymbol is string
+commercialWarrantyPeriod  commercialWarrantyPeriod is integer → unit = month, unit is string, unit max 1, unit min 1, value is double, value max 1, value min 1, value minExclusive 0
+complianceTestReportResults  complianceTestReportResults max 1 → algorithm in spdx:checksumAlgorithm_sha256,spdx:checksumAlgorithm_sha3_256,spdx:checksumAlgorithm_sha3_384,spdx:checksumAlgorithm_sha3_512,spdx:checksumAlgorithm_blake3,spdx:checksumAlgorithm_blake2b256,spdx:checksumAlgorithm_blake2b384,spdx:checksumAlgorithm_blake2b512, algorithm is string, algorithm max 1, algorithm min 1, checksum max 1, checksum min 1, checksumValue is string, checksumValue max 1, checksumValue min 1
+contentSpecificationIds  other is string, other pattern ^https://repository\.product-passport\.ec\.europa\.eu/core/\d+\.\d+\.\d+$, other pattern ^https://repository\.product-passport\.ec\.europa\.eu/product/batteries/\d+\.\d+\.\d+$, other pattern ^https://repository\.product-passport\.ec\.europa\.eu/product/batteries/subgroup/evb/\d+\.\d+\.\d+$ → contentSpecificationIds min 1, other pattern ^https://repository\.product-passport\.ec\.europa\.eu/semantics/core/\d+\.\d+\.\d$, other pattern ^https://repository\.product-passport\.ec\.europa\.eu/semantics/products/batteries/\d+\.\d+\.\d+$, other pattern ^https://repository\.product-passport\.ec\.europa\.eu/semantics/products/batteries/subgroups/(evb|lmt|ind)/\d+\.\d+\.\d+$
+criticalRawMaterials  criticalRawMaterials nodeKind IRI → criticalRawMaterials is string
+cycleLifeChargeCRate  unit nodeKind IRI → unit is string
+cycleLifeDischargeCRate  unit nodeKind IRI → unit is string
+detailedComposition  detailedComposition max 1 → 
+dismantlingInformation  dismantlingInformation max 1 → algorithm in spdx:checksumAlgorithm_sha256,spdx:checksumAlgorithm_sha3_256,spdx:checksumAlgorithm_sha3_384,spdx:checksumAlgorithm_sha3_512,spdx:checksumAlgorithm_blake3,spdx:checksumAlgorithm_blake2b256,spdx:checksumAlgorithm_blake2b384,spdx:checksumAlgorithm_blake2b512, algorithm is string, algorithm max 1, algorithm min 1, checksum max 1, checksum min 1, checksumValue is string, checksumValue max 1, checksumValue min 1
+dppStatus  dppStatus nodeKind IRI → dppStatus is string
+environmentalConditionHistogramSet  binRangeUnit nodeKind IRI, binValueUnit nodeKind IRI, observedCharacteristic nodeKind IRI → binRangeUnit is string, binValue minInclusive 0, binValueUnit is string, observedCharacteristic is string
+euDeclarationOfConformity  euDeclarationOfConformity max 1 → algorithm in spdx:checksumAlgorithm_sha256,spdx:checksumAlgorithm_sha3_256,spdx:checksumAlgorithm_sha3_384,spdx:checksumAlgorithm_sha3_512,spdx:checksumAlgorithm_blake3,spdx:checksumAlgorithm_blake2b256,spdx:checksumAlgorithm_blake2b384,spdx:checksumAlgorithm_blake2b512, algorithm is string, algorithm max 1, algorithm min 1, checksum max 1, checksum min 1, checksumValue is string, checksumValue max 1, checksumValue min 1
+expectedLifetimeYears  expectedLifetimeYears is positiveInteger → unit = year, unit is string, unit max 1, unit min 1, value is double, value max 1, value min 1, value minExclusive 0
+granularity  granularity = item, granularity nodeKind IRI → granularity is string, granularity pattern ^item$
+hazardousSubstances 必填 选填 hazardousSubstances min 1 → 
+initialRoundTripEnergyEfficiency  unit nodeKind IRI → unit is string
+internalCellResistance  unit nodeKind IRI → unit is string
+internalPackResistance  unit nodeKind IRI → unit is string
+internalResistance  unit nodeKind IRI → unit is string
+internalResistanceIncrease  unit nodeKind IRI → unit is string
+lastUpdated  lastUpdate is dateTime, lastUpdate max 1, lastUpdate min 1 → lastUpdated is dateTime, lastUpdated max 1, lastUpdated min 1, lastUpdated pattern ^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(\.\d+)?(Z|[+-]\d{2}:\d{2})$
+manufacturerContactDetails  manufacturerEmail is anyURI → manufacturerEmail is string, manufacturerEmail pattern ^[^@:\s]+@[^@:\s]+\.[^@:\s]+$
+manufacturingPlace  manufacturingCity is string, manufacturingCity max 1, manufacturingCity min 0, manufacturingCity min 1, manufacturingCountry pattern ^[A-Z]{3}$ → manufacturingCountry pattern ^[A-Z]{2}$, manufacturingLocality is string, manufacturingLocality max 1, manufacturingLocality min 0, manufacturingLocality min 1
+maximumVoltage  nebde623691584d8b8c04f338467eda49b61 = degreeCelsius, observedCharacteristic nodeKind IRI, unit nodeKind IRI, valueRange min 1 → observedCharacteristic is string, unit = degreeCelsius, unit is string
+minimalVoltage  nebde623691584d8b8c04f338467eda49b45 = degreeCelsius, observedCharacteristic nodeKind IRI, unit nodeKind IRI, valueRange min 1 → observedCharacteristic is string, unit = degreeCelsius, unit is string
+nominalVoltage  nebde623691584d8b8c04f338467eda49b53 = degreeCelsius, observedCharacteristic nodeKind IRI, unit nodeKind IRI, valueRange min 1 → observedCharacteristic is string, unit = degreeCelsius, unit is string
+notInUseTemperatureRange  notInUseTemperatureRangeTest max 1, observedCharacteristic nodeKind IRI, unit nodeKind IRI → observedCharacteristic = temperature, observedCharacteristic is string, unit = degreeCelsius, unit is string, valueRange min 1
+numberOfChargingAndDischargingCycles  numberOfChargingCycles is nonNegativeInteger, numberOfChargingCycles min 0 → numberOfChargingAndDischargingCycles is nonNegativeInteger, numberOfChargingAndDischargingCycles max 1, numberOfChargingAndDischargingCycles min 0
+ohmicResistance 必填 选填 ohmicResistance min 1, unit nodeKind IRI → unit is string
+originalPowerCapability  unit nodeKind IRI → unit is string
+powerCapability  unit nodeKind IRI → unit is string
+powerFade  unit nodeKind IRI → unit is string
+powerLimit  nebde623691584d8b8c04f338467eda49b77 = degreeCelsius, observedCharacteristic nodeKind IRI, unit nodeKind IRI, valueRange max 0 → observedCharacteristic is string, unit = degreeCelsius, unit is string
+ratedCapacity  unit nodeKind IRI → unit is string
+remainingCapacity 必填 选填 remainingCapacity min 1, unit nodeKind IRI → unit is string
+remainingPowerCapability 必填 选填 remainingPowerCapability min 1, unit nodeKind IRI → unit is string
+remainingRoundTripEfficiency 必填 选填 remainingRoundTripEfficiency min 1, unit nodeKind IRI → unit is string
+renewableContentShare  unit nodeKind IRI → unit is string
+roundTripEfficiencyAtHalfCycleLife  unit nodeKind IRI → unit is string
+roundTripEnergyEfficiency  unit nodeKind IRI → unit is string
+roundTripEnergyEfficiencyFade  unit nodeKind IRI → unit is string
+safetyMeasures  safetyMeasures max 1 → algorithm in spdx:checksumAlgorithm_sha256,spdx:checksumAlgorithm_sha3_256,spdx:checksumAlgorithm_sha3_384,spdx:checksumAlgorithm_sha3_512,spdx:checksumAlgorithm_blake3,spdx:checksumAlgorithm_blake2b256,spdx:checksumAlgorithm_blake2b384,spdx:checksumAlgorithm_blake2b512, algorithm is string, algorithm max 1, algorithm min 1, checksum max 1, checksum min 1, checksumValue is string, checksumValue max 1, checksumValue min 1
+selfDischargingRate 必填 选填 selfDischargingRate min 1, selfDischargingRateSet max 1, selfDischargingRateSet min 1, unit = percent, unit nodeKind IRI → recordedTime pattern ^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(\.\d+)?(Z|[+-]\d{2}:\d{2})$, unit = percentPerYear, unit is string
+sparePartReplacementDetails  sparePartReplacementDetails max 1 → algorithm in spdx:checksumAlgorithm_sha256,spdx:checksumAlgorithm_sha3_256,spdx:checksumAlgorithm_sha3_384,spdx:checksumAlgorithm_sha3_512,spdx:checksumAlgorithm_blake3,spdx:checksumAlgorithm_blake2b256,spdx:checksumAlgorithm_blake2b384,spdx:checksumAlgorithm_blake2b512, algorithm is string, algorithm max 1, algorithm min 1, checksum max 1, checksum min 1, checksumValue is string, checksumValue max 1, checksumValue min 1
+stateOfCertifiedEnergy 必填 选填 stateOfCertifiedEnergy min 1, unit nodeKind IRI → unit is string
+stateOfChargeHistogram  binRangeUnit nodeKind IRI, binValueUnit nodeKind IRI → binRangeUnit is string, binValue minInclusive 0, binValueUnit is string, stateOfChargeHistogram max 1
+uniqueProductIdentifier  uniqueProductIdentifier is string → uniqueProductIdentifier is anyURI, uniqueProductIdentifier pattern ^[A-Za-z][A-Za-z0-9+.-]*:[^\s]+$
+voluntaryData 未声明 选填  → 
+wasteBatteryPreventionManagementInfo  batteryLabelSymbolMeaning is langString, batteryLabelSymbolMeaning max 1, batteryLabelSymbolMeaning min 1, batterySubstancesImpact is langString, batterySubstancesImpact max 1, batterySubstancesImpact min 1, endUserRoleInSeparateCollection is langString, endUserRoleInSeparateCollection max 1, endUserRoleInSeparateCollection min 1, endUserRoleInWastePrevention is langString, endUserRoleInWastePrevention max 1, endUserRoleInWastePrevention min 1, preparationForRepurposingFacilities is langString, preparationForRepurposingFacilities max 1, preparationForRepurposingFacilities min 1, preparationForReuseFacilities is langString, preparationForReuseFacilities max 1, preparationForReuseFacilities min 1, separateCollectionPoints is langString, separateCollectionPoints max 1, separateCollectionPoints min 1, takeBackCollectionPoints is langString, takeBackCollectionPoints max 1, takeBackCollectionPoints min 1, wasteBatteryPreventionManagementInfo max 1, wasteBatterySafetyInstructions is langString, wasteBatterySafetyInstructions max 1, wasteBatterySafetyInstructions min 1, wasteBatteryTreatmentFacilities is langString, wasteBatteryTreatmentFacilities max 1, wasteBatteryTreatmentFacilities min 1 → wasteBatteryPreventionManagementInfo is langString

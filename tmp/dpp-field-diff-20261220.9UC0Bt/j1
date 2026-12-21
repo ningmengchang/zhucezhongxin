@@ -1,0 +1,141 @@
+common.schema.json ['$id', '$schema', 'title', 'description', 'type', '$defs']
+- multiLanguage {"type":"object","minProperties":1,"propertyNames":{"pattern":"^[A-Za-z]{2}-[A-Za-z]{2}$"}}
+- relatedResource {"type":"object","properties":{"contentType":{"type":"string"},"url":{"type":"string","format":"uri"},"resourceTitle":{"type":"string"},"language":{"type":"string","pattern":"^[A-Za-z]{2}-[A-Za-z]{2}$"}},"required":["contentType","url"],"additionalProperties":false}
+- unitValue {"type":"object","properties":{"unit":{"type":"string","minLength":1,"pattern":"^https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#[a-zA-Z0-9_-]+$"},"value":{"type":"number"}},"required":["unit","value"],"additionalProperties":false}
+- unitValueWithRange {"type":"object","properties":{"unit":{"type":"string","minLength":1,"pattern":"^https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#[a-zA-Z0-9_-]+$"},"value":{"type":"number"},"valueRange":{"$ref":"#/$defs/valueRange"}},"required":["unit","value"],"additionalProperties":false}
+- valueRange {"type":"object","properties":{"observedCharacteristic":{"type":"string","format":"uri"},"lowerBound":{"type":"number"},"upperBound":{"type":"number"},"unit":{"type":"string","minLength":1,"pattern":"^https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#[a-zA-Z0-9_-]+$"}},"required":["observedCharacteristic","lowerBound","upperBound","unit"],"additionalProperties":false}
+- histogram {"type":"object","properties":{"binRangeUnit":{"type":"string","minLength":1,"pattern":"^https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#[a-zA-Z0-9_-]+$"},"binValueUnit":{"type":"string","minLength":1,"pattern":"^https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#[a-zA-Z0-9_-]+$"},"bin":{"type":"array","minItems":1,"items":{"type":"object","properties":{"lowerBound":{"type":"number"},"upperBound":{"type":"number"},"binValue":{"type":"number","minimum":0}},"required":["lowerBound","upperBound","binValue"]}}},"required":["binRangeUnit","binValueUnit","bin"]}
+{"type":"object"}
+core.schema.json ['$id', '$schema', 'title', 'description', 'type', 'properties', 'required']
+! digitalProductPassportId {"type":"string"}
+! uniqueProductIdentifier {"type":"string"}
+! granularity {"type":"string","pattern":"^https://repository.product-passport.ec.europa.eu/core/vocabs/granularity-level#[a-zA-Z]+$"}
+! dppStatus {"type":"string","pattern":"^https://repository.product-passport.ec.europa.eu/core/vocabs/instance-status#[a-zA-Z]+$"}
+! lastUpdate {"type":"string","format":"date-time"}
+! contentSpecificationIds {"type":"array","items":{"type":"string","pattern":"^https://repository\\.product-passport\\.ec\\.europa\\.eu/(core|product/[a-z0-9-]+(/subgroup/[a-z0-9-]+)?)/\\d+\\.\\d+\\.\\d+$"},"uniqueItems":true}
+{"type":"object"}
+pub-batteries.schema.json ['$id', '$schema', 'title', 'description', 'allOf', 'properties', 'required']
+! registrantIdentity {"type":"string","minLength":1}
+! manufacturerIdentification {"type":"object","properties":{"manufacturerName":{"type":"string","minLength":1},"manufacturerTradeName":{"type":"string","minLength":1},"manufacturerTrademark":{"type":"string","minLength":1}},"anyOf":[{"required":["manufacturerName"]},{"required":["manufacturerTradeName"]},{"required":["manufacturerTrademark"]}],"additionalProperties":false}
+! manufacturerPostalAddress {"type":"string","minLength":1}
+- manufacturerContactDetails {"type":"object","properties":{"manufacturerWebsite":{"type":"string","format":"uri","minLength":1},"manufacturerEmail":{"type":"string","format":"uri","minLength":1}},"anyOf":[{"required":["manufacturerWebsite"]},{"required":["manufacturerEmail"]}],"additionalProperties":false}
+! batteryCategory {"type":"string","pattern":"^https://repository.product-passport.ec.europa.eu/product/batteries/vocabs/battery-category#[a-zA-Z]+$","minLength":1}
+! batteryIdentification {"type":"object","properties":{"modelIdentifier":{"type":"string","minLength":1},"batchNumber":{"type":"string","minLength":1},"serialNumber":{"type":"string","minLength":1},"productNumber":{"type":"string","minLength":1},"otherIdentificationElement":{"type":"string","minLength":1}},"anyOf":[{"required":["modelIdentifier","batchNumber"]},{"required":["serialNumber"]},{"required":["productNumber"]},{"required":["otherIdentificationElement"]}],"dependentRequired":{"modelIdentifier":["batchNumber"],"batchNumber":["modelIdentifier"]},"additionalProperties":false}
+! manufacturingPlace {"type":"object","properties":{"manufacturingCity":{"type":"string","minLength":1},"manufacturingRegion":{"type":"string","minLength":1},"manufacturingCountry":{"type":"string","pattern":"^[A-Z]{3}$","minLength":1}},"required":["manufacturingCountry"],"anyOf":[{"required":["manufacturingCity"]},{"required":["manufacturingRegion"]}],"additionalProperties":false}
+! manufacturingDate {"type":"string","pattern":"^\\d{4}-\\d{2}$","minLength":1}
+! batteryWeight {"$ref":"@common#/$defs/unitValue"}
+! batteryCapacity {"$ref":"@common#/$defs/unitValue"}
+! batteryChemistry {"type":"array","items":{"type":"string","pattern":"^https://repository.product-passport.ec.europa.eu/product/batteries/vocabs/battery-chemistry#[a-zA-Z]+$"},"uniqueItems":true}
+! hazardousSubstances {"type":"array","items":{"type":"string"},"uniqueItems":true}
+! extinguishingAgent {"$ref":"@common#/$defs/multiLanguage"}
+! criticalRawMaterials {"type":"array","items":{"type":"string","pattern":"^https://repository.product-passport.ec.europa.eu/core/vocabs/critical-raw-material#[a-zA-Z]+$"},"uniqueItems":true}
+! renewableContentShare {"$ref":"@common#/$defs/unitValue"}
+! minimalVoltage {"$ref":"@common#/$defs/unitValueWithRange","required":["valueRange"]}
+! nominalVoltage {"$ref":"@common#/$defs/unitValueWithRange","required":["valueRange"]}
+! maximumVoltage {"$ref":"@common#/$defs/unitValueWithRange","required":["valueRange"]}
+! originalPowerCapability {"$ref":"@common#/$defs/unitValue"}
+! powerLimit {"type":"array","items":{"$ref":"@common#/$defs/unitValueWithRange"},"uniqueItems":true}
+! notInUseTemperatureRange {"type":"object","properties":{"notInUseTemperatureRangeTest":{"$ref":"@common#/$defs/multiLanguage"},"valueRange":{"$ref":"@common#/$defs/valueRange"}},"required":["notInUseTemperatureRangeTest","valueRange"],"additionalProperties":false}
+- commercialWarrantyPeriod {"type":"integer","minimum":0}
+! internalCellResistance {"$ref":"@common#/$defs/unitValue"}
+! internalPackResistance {"$ref":"@common#/$defs/unitValue"}
+- cycleLifeDischargeCRate {"$ref":"@common#/$defs/unitValue"}
+! separateCollectionSymbol {"type":"boolean","const":true}
+- chemicalSymbol {"type":"array","items":{"type":"string","pattern":"^https://repository.product-passport.ec.europa.eu/product/batteries/vocabs/battery-chemical-symbol#[a-zA-Z]+$"},"uniqueItems":true}
+! euDeclarationOfConformity {"$ref":"@common#/$defs/relatedResource"}
+! wasteBatteryPreventionManagementInfo {"type":"object","properties":{"endUserRoleInWastePrevention":{"$ref":"@common#/$defs/multiLanguage"},"endUserRoleInSeparateCollection":{"$ref":"@common#/$defs/multiLanguage"},"separateCollectionPoints":{"$ref":"@common#/$defs/multiLanguage"},"takeBackCollectionPoints":{"$ref":"@common#/$defs/multiLanguage"},"preparationForReuseFacilities":{"$ref":"@common#/$defs/multiLanguage"},"preparationForRepurposingFacilities":{"$ref":"@common#/$defs/multiLanguage"},"wasteBatteryTreatmentFacilities":{"$ref":"@common#/$defs/multiLanguage"},"wasteBatterySafetyInstructions":{"$ref":"@common#/$defs/multiLanguage"},"batteryLabelSymbolMeaning":{"$ref":"@common#/$defs/multiLanguage"},"batterySubstancesImpact":{"$ref":"@common#/$defs/multiLanguage"}},"required":["endUserRoleInWastePrevention","endUserRoleInSeparateCollection","separateCollectionPoints","takeBackCollectionPoints","preparationForReuseFacilities","preparationForRepurposingFacilities","wasteBatteryTreatmentFacilities","wasteBatterySafetyInstructions","batteryLabelSymbolMeaning","batterySubstancesImpact"],"additionalProperties":false}
+{"allOf":[{"$ref":"@core"}]}
+res1-batteries.schema.json ['$id', '$schema', 'title', 'description', 'properties', 'required']
+! detailedComposition {"$ref":"@common#/$defs/multiLanguage"}
+! sparePartReplacementDetails {"$ref":"@common#/$defs/relatedResource"}
+! dismantlingInformation {"$ref":"@common#/$defs/relatedResource"}
+! safetyMeasures {"$ref":"@common#/$defs/relatedResource"}
+{}
+res2-batteries.schema.json ['$id', '$schema', 'title', 'description', 'properties', 'required']
+! complianceTestReportResults {"$ref":"@common#/$defs/relatedResource"}
+{}
+res3-batteries.schema.json ['$id', '$schema', 'title', 'description', 'properties', 'required']
+- roundTripEnergyEfficiency {"$ref":"@common#/$defs/unitValue"}
+- roundTripEnergyEfficiencyFade {"$ref":"@common#/$defs/unitValue"}
+! batteryStatus {"type":"string","pattern":"^https://repository.product-passport.ec.europa.eu/product/batteries/vocabs/battery-status#[a-zA-Z]+$","minLength":1}
+- numberOfChargingCycles {"type":"array","items":{"type":"integer","minimum":0}}
+- numberOfDischargingCycles {"type":"array","items":{"type":"integer","minimum":0}}
+- negativeEvents {"$ref":"@common#/$defs/multiLanguage"}
+- environmentalConditionHistogramSet {"type":"object","properties":{"environmentalConditionHistogram":{"type":"array","minItems":1,"items":{"allOf":[{"$ref":"@common#/$defs/histogram"},{"properties":{"observedCharacteristic":{"type":"string","minLength":1,"pattern":"^https://repository.product-passport.ec.europa.eu/core/vocabs/observed-characteristic#[a-zA-Z]+$"}},"required":["observedCharacteristic"]}],"unevaluatedProperties":false},"additionalProperties":false}},"required":["environmentalConditionHistogram"]}
+- stateOfChargeHistogram {"type":"array","minItems":1,"items":{"$ref":"@common#/$defs/histogram","unevaluatedProperties":false}}
+{}
+pub-evb.schema.json ['$id', '$schema', 'title', 'description', 'allOf', 'properties', 'required']
+! expectedLifetimeCycles {"type":"integer","minimum":1}
+! cycleLifeReferenceTest {"$ref":"@common#/$defs/multiLanguage"}
+! capacityExhaustionThreshold {"$ref":"@common#/$defs/unitValue"}
+! initialRoundTripEnergyEfficiency {"$ref":"@common#/$defs/unitValue"}
+! roundTripEfficiencyAtHalfCycleLife {"$ref":"@common#/$defs/unitValue"}
+! cycleLifeChargeCRate {"$ref":"@common#/$defs/unitValue"}
+{"allOf":[{"$ref":"@pub-batteries"}]}
+res1-evb.schema.json ['$id', '$schema', 'title', 'description', 'allOf']
+{"allOf":[{"$ref":"@res1-batteries"}]}
+res2-evb.schema.json ['$id', '$schema', 'title', 'description', 'allOf']
+{"allOf":[{"$ref":"@res2-batteries"}]}
+res3-evb.schema.json ['$id', '$schema', 'title', 'description', 'allOf', 'properties', 'required']
+! ratedCapacity {"$ref":"@common#/$defs/unitValue"}
+! capacityFade {"$ref":"@common#/$defs/unitValue"}
+! powerCapability {"$ref":"@common#/$defs/unitValue"}
+! powerFade {"$ref":"@common#/$defs/unitValue"}
+! internalResistance {"$ref":"@common#/$defs/unitValue"}
+! internalResistanceIncrease {"$ref":"@common#/$defs/unitValue"}
+! expectedLifetimeCyclesRest {"type":"integer","minimum":1}
+! expectedLifetimeYears {"type":"integer","minimum":1}
+! stateOfCertifiedEnergy {"$ref":"@common#/$defs/unitValue"}
+{"allOf":[{"$ref":"@res3-batteries"}]}
+pub-ind.schema.json ['$id', '$schema', 'title', 'description', 'allOf', 'properties']
+- expectedLifetimeCycles {"type":"integer","minimum":1}
+- cycleLifeReferenceTest {"$ref":"@common#/$defs/multiLanguage"}
+- initialRoundTripEnergyEfficiency {"$ref":"@common#/$defs/unitValue"}
+- roundTripEfficiencyAtHalfCycleLife {"$ref":"@common#/$defs/unitValue"}
+- cycleLifeChargeCRate {"$ref":"@common#/$defs/unitValue"}
+{"allOf":[{"$ref":"@pub-batteries"}]}
+res1-ind.schema.json ['$id', '$schema', 'title', 'description', 'allOf']
+{"allOf":[{"$ref":"@res1-batteries"}]}
+res2-ind.schema.json ['$id', '$schema', 'title', 'description', 'allOf']
+{"allOf":[{"$ref":"@res2-batteries"}]}
+res3-ind.schema.json ['$id', '$schema', 'title', 'description', 'allOf', 'properties']
+- ratedCapacity {"$ref":"@common#/$defs/unitValue"}
+- capacityFade {"$ref":"@common#/$defs/unitValue"}
+- powerCapability {"$ref":"@common#/$defs/unitValue"}
+- powerFade {"$ref":"@common#/$defs/unitValue"}
+- internalResistance {"$ref":"@common#/$defs/unitValue"}
+- internalResistanceIncrease {"$ref":"@common#/$defs/unitValue"}
+- expectedLifetimeCyclesRest {"type":"integer","minimum":1}
+- expectedLifetimeYears {"type":"integer","minimum":1}
+- remainingCapacity {"$ref":"@common#/$defs/unitValue"}
+- remainingPowerCapability {"$ref":"@common#/$defs/unitValue"}
+- remainingRoundTripEfficiency {"$ref":"@common#/$defs/unitValue"}
+- selfDischargingRateSet {"type":"object","properties":{"selfDischargingRate":{"type":"array","minItems":1,"items":{"$ref":"@common#/$defs/unitValue"}},"recordedTime":{"type":"string","format":"date-time"}},"required":["selfDischargingRate","recordedTime"]}
+- ohmicResistance {"$ref":"@common#/$defs/unitValue"}
+{"allOf":[{"$ref":"@res3-batteries"}]}
+pub-lmt.schema.json ['$id', '$schema', 'title', 'description', 'allOf', 'properties', 'required']
+! expectedLifetimeCycles {"type":"integer","minimum":1}
+! cycleLifeReferenceTest {"$ref":"@common#/$defs/multiLanguage"}
+! initialRoundTripEnergyEfficiency {"$ref":"@common#/$defs/unitValue"}
+! roundTripEfficiencyAtHalfCycleLife {"$ref":"@common#/$defs/unitValue"}
+! cycleLifeChargeCRate {"$ref":"@common#/$defs/unitValue"}
+{"allOf":[{"$ref":"@pub-batteries"}]}
+res1-lmt.schema.json ['$id', '$schema', 'title', 'description', 'allOf']
+{"allOf":[{"$ref":"@res1-batteries"}]}
+res2-lmt.schema.json ['$id', '$schema', 'title', 'description', 'allOf']
+{"allOf":[{"$ref":"@res2-batteries"}]}
+res3-lmt.schema.json ['$id', '$schema', 'title', 'description', 'allOf', 'properties', 'required']
+! ratedCapacity {"$ref":"@common#/$defs/unitValue"}
+! capacityFade {"$ref":"@common#/$defs/unitValue"}
+! powerCapability {"$ref":"@common#/$defs/unitValue"}
+! powerFade {"$ref":"@common#/$defs/unitValue"}
+! internalResistance {"$ref":"@common#/$defs/unitValue"}
+! internalResistanceIncrease {"$ref":"@common#/$defs/unitValue"}
+! expectedLifetimeCyclesRest {"type":"integer","minimum":1}
+! expectedLifetimeYears {"type":"integer","minimum":1}
+! remainingCapacity {"$ref":"@common#/$defs/unitValue"}
+! remainingPowerCapability {"$ref":"@common#/$defs/unitValue"}
+! remainingRoundTripEfficiency {"$ref":"@common#/$defs/unitValue"}
+! selfDischargingRateSet {"type":"object","properties":{"selfDischargingRate":{"type":"array","minItems":1,"items":{"$ref":"@common#/$defs/unitValue"}},"recordedTime":{"type":"string","format":"date-time"}},"required":["selfDischargingRate","recordedTime"]}
+! ohmicResistance {"$ref":"@common#/$defs/unitValue"}
+{"allOf":[{"$ref":"@res3-batteries"}]}

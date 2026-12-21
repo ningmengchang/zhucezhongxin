@@ -1,0 +1,878 @@
+===== PDF第1页 =====
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                
+
+
+
+
+Guidance Document: Digital Batteries
+ Passport – data points by category
+
+
+
+
+
+      Version 4 – 19 November 2026
+
+
+
+
+                                                                                                                                                                   1
+
+===== PDF第2页 =====
+EUROPEAN COMMISSION
+
+Directorate-General for Internal Market, Industry, Entrepreneurship and SMEs
+Directorate G — Compliance and Responsible Business Conduct
+Unit G2 — Single Market Implementation Tools
+Contact: GROW Digital Product Passport Team
+
+E-mail:  GROW-DIGITAL-PRODUCT-PASSPORT@ec.europa.eu
+
+European Commission
+B-1049 Brussels
+
+
+
+
+
+                                                                                                                                                           2
+
+===== PDF第3页 =====
+This guidance document aims to assist economic operators and other relevant stakeholders in preparing the implementation of the
+data requirements for the digital Batteries Passport (BP). It sets out the data points to be provided for electric vehicle (EV) batteries,
+light means of transport (LMT) batteries and industrial batteries, and identifies where information is mandatory, optional, applicable
+only in certain cases, or does not have to be filled/displayed as of February 2027. It should be read together with the applicable
+provisions of Regulation (EU) 2023/1542 and any relevant delegated or implementing acts.
+
+The document is intended to support a common understanding of the information to be made available in the BP and to promote a
+consistent and workable approach across the batteries value chain by clarifying, to the extent possible, how the different data
+requirements may be understood in practice. In doing so, it is meant to facilitate dialogue among stakeholders, reduce unnecessary
+divergence in implementation approaches, and support a smooth and consistent rollout of the Batteries Passport.
+
+By presenting the relevant data points in a structured and accessible manner, it seeks to help stakeholders identify the information
+that may need to be collected, assessed and made available, and to support early alignment of internal processes, data systems
+and reporting practices. The following table is structured around five elements: (1) the data point number, (2) the data point name,
+(3) the legal source of the data point in the Batteries Regulation, and (4)-(6) the applicability of the data point for EV, LMT and
+industrial batteries respectively. The applicability columns indicate whether a data point is mandatory, optional, applicable only in
+certain cases, or does not have to be filled/displayed as of February 2027. BR refers to REGULATION (EU) 2023/1542 OF THE
+EUROPEAN PARLIAMENT AND OF THE COUNCIL of 12 July 2023 concerning batteries and waste batteries, amending Directive
+2008/98/EC and Regulation (EU) 2019/1020 and repealing Directive 2006/66/EC1. For the purposes of this document, EV batteries,
+LMT batteries and industrial batteries correspond to the battery categories defined in Article 3 of the Batteries Regulation.
+
+This guidance document may be further developed over time to provide additional detail and practical clarification. In particular,
+future updates may include further information on the definitions of the individual data points, as well as indications on possible
+measuring units or formats to be used when reporting those data points, with a view to supporting greater clarity, comparability and
+consistency in the information made available through the Batteries Passport. This document should not be considered as
+representative of the European Commission’s official position. The information in the text does not extend in any way the rights and
+obligations deriving from applicable legislation nor introduce any additional requirement. The expressed views are not authoritative
+
+
+
+1 EUR-Lex - 02023R1542-20250731 - EN - EUR-Lex
+
+
+                                                                                                                                                           3
+
+===== PDF第4页 =====
+and cannot prejudge any future actions the European Commission may take, including potential positions before the Court of
+Justice of the European Union.
+
+Compared to version 3, the following changes have been implemented:
+
+   •  Data point 8: “Town” replaced by “Locality”;
+   •  Data point 12: possibility of adding free text;
+   •  Data points 17-23 and 45: dates made precise;
+   •  Data points 43, 47-50: clarification that different documents are to be linked, and added a field on their integrity.
+
+
+
+
+
+Manuscript completed on 13 November 2026, 4th Edition
+
+This document has been prepared for the European Commission however  it reflects the views only of the authors, and the European
+Commission is not liable for any consequence stemming from the reuse of this publication.
+
+© European Union, 2026
+
+The Commission’s reuse policy is implemented under Commission Decision 2011/833/EU of 12 December 2011 on the reuse of Commission
+documents (OJ L 330, 14.12.2011, p. 39, ELI: http://data.europa.eu/eli/dec/2011/833/oj). Unless otherwise noted, the reuse of this document is
+authorised under the Creative Commons Attribution 4.0 International (CC BY 4.0) licence (https://creativecommons.org/licenses/by/4.0/). This
+means that reuse is allowed, provided appropriate credit is given and any changes are indicated.
+
+
+
+
+
+                                                                                                                                                           4
+
+===== PDF第5页 =====
+             Data point name                   Data
+                               As defined               Type of         Electric vehicles   Light means of
+Item          (clarifications stated in                     point                                                                        Industrial
+                                                   in                     information           (EV)         transport (LMT)
+             square brackets [])                   source
+
+                                        BR
+            Unique identifier [unique     BR Art
+  1.                                                               Article           Public            Mandatory        Mandatory        Mandatory                product identifier]           3(1)(66)
+                                                 77 (3)
+
+              Identity of who is registering              BR
+  2.       and/or is responsible for the  BR Art 77(4)     Article           Public            Mandatory        Mandatory        Mandatory
+               battery passport [name]                  77 (3)
+
+               Manufacturer name,       BR Art
+                                        BR
+              registered trade name or       3(1)(33)
+  3.                                            Annex           Public            Mandatory        Mandatory        Mandatory            registered trademark [at least   (manufactur
+                                                        VI A (1)
+                  one of]                     er)
+
+                                        BR
+           Manufacturer single contact
+  4.                                   N/A       Annex           Public            Mandatory        Mandatory        Mandatory                   postal address
+                                                        VI A (1)
+
+                      If available, manufacturer               BR                              Optional, to be      Optional, to be      Optional, to be
+  5.     web and email address [both      N/A       Annex           Public              filled if such data     filled if such data     filled if such data
+                       optional]                            VI A (1)                                     is available            is available            is available
+
+                              BR Art
+                                        BR
+                                                3(1)(11),
+  6.       Battery category [3-code list]               Annex           Public            Mandatory        Mandatory        Mandatory                                                 (13), and
+                                                        VI A (2)
+                                                (14)
+
+            Model identification and
+            batch or serial number, or               BR
+  7.        product number or another       N/A       Annex           Public            Mandatory        Mandatory        Mandatory
+             element allowing their                     VI A (2)
+             identification [at least one of]
+
+          The place of manufacture               BR
+  8.        (geographical location of a       N/A       Annex           Public            Mandatory        Mandatory        Mandatory
+             battery manufacturing plant)                  VI A (3)
+
+
+
+                                                                                                                                                       5
+
+===== PDF第6页 =====
+                Data point name                   Data
+                                  As defined               Type of         Electric vehicles   Light means of
+    Item          (clarifications stated in                     point                                                                        Industrial
+                                                        in                     information           (EV)         transport (LMT)
+                square brackets [])                   source
+
+                            [locality, region,
+                       country/jurisdiction]
+
+                                           BR
+              The date of manufacturing
+       9.                                   N/A       Annex           Public            Mandatory        Mandatory        Mandatory                   [month and year]
+                                                             VI A (4)
+
+                                           BR
+      10.        The weight [unit2 kg]         N/A       Annex           Public            Mandatory        Mandatory        Mandatory
+                                                             VI A (5)
+
+                                           BR
+      11.       The capacity [unit Ah]         N/A       Annex           Public            Mandatory        Mandatory        Mandatory
+                                                             VI A (6)
+
+                                           BR
+              The chemistry [code list +
+      12.                                  N/A       Annex           Public            Mandatory        Mandatory        Mandatory                      “other” with free text]
+                                                             VI A (7)
+
+             The hazardous substances
+                                           BR
+                present in the battery, other    BR Art
+      13.                                           Annex           Public            Mandatory        Mandatory        Mandatory                than mercury, cadmium or       3(1)(52)
+                                                             VI A (8)
+                      lead [free text]
+
+                                           BR
+               Usable extinguishing agent
+      14.                                  N/A       Annex           Public            Mandatory        Mandatory        Mandatory                             [free text]
+                                                             VI A (9)
+
+                   Critical raw materials present
+                                           BR
+                         in the battery in a           List of raw
+                                                   Annex
+      15.       concentration of more than     materials in                      Public            Mandatory        Mandatory        Mandatory                                                              VI A
+               0,1 % weight by weight [code   Annex X (1)
+                                                                  (10)
+                                           list]
+
+
+2 When « unit » is mentioned in the rest of this document, the system will allow also to select multiples or submultiples of that measurement unit.
+
+
+                                                                                                                                                           6
+
+===== PDF第7页 =====
+             Data point name                   Data
+                               As defined               Type of         Electric vehicles   Light means of
+Item          (clarifications stated in                     point                                                                        Industrial
+                                                   in                     information           (EV)         transport (LMT)
+             square brackets [])                   source
+
+          The material composition of
+                                                                                    Not to be          Not to be          Not to be
+              the battery, including its
+                              BR Art                                             filled/displayed -     filled/displayed -     filled/displayed -
+               chemistry, hazardous                BR
+                                              3(1)(52); list                                           repetition, same     repetition, same     repetition, same
+            substances present in the                 Annex
+  16.                                            of raw                        Public            data already       data already       data already             battery, other than mercury,                       XIII 1 (b)
+                                            materials in                                      required under      required under      required under
+         cadmium or lead, and critical
+                                   Annex X (1)                                      previous data       previous data       previous data
+          raw materials present in the
+                                                                                                    points               points               points
+                       battery
+
+                                                                                    Not to be          Not to be          Not to be
+                                                                                                      filled/displayed as   filled/displayed as   filled/displayed as
+                              BR Art      BR
+                                                                                                      of 18 February      of 18 February      of 18 February
+             The carbon footprint        3(1)(51) for    Annex
+  17.                                                                       Public         2027- format still   2027- format still   2027- format still
+                     declaration             carbon       XIII 1 (c)
+                                                                                                     to be specified in    to be specified in    to be specified in
+                                                   footprint
+                                                                                            the upcoming       the upcoming       the upcoming
+                                                                                    implementing act   implementing act   implementing act
+
+                                                                                    Not to be          Not to be          Not to be
+                                                                                                      filled/displayed as   filled/displayed as   filled/displayed as
+                              BR Art      BR
+                                                                                                      of 18 February      of 18 February      of 18 February
+                                            3(1)(51) for    Annex
+  18.      The carbon footprint label                                      Public         2027- format still   2027- format still   2027- format still                                         carbon       XIII 1 (c)
+                                                                                                     to be specified in    to be specified in    to be specified in
+                                                   footprint
+                                                                                            the upcoming       the upcoming       the upcoming
+                                                                                    implementing act   implementing act   implementing act
+
+                                                                                    Not to be          Not to be          Not to be
+                                                                                                      filled/displayed as   filled/displayed as   filled/displayed as
+             Information on responsible
+                                        BR                                of 18 February      of 18 February      of 18 February
+            sourcing as indicated in the
+                                               Annex                            2027- as          2027- as          2027- as
+  19.          report on battery due         N/A                         Public                                                                      XIII 1 (d)                         envisaged by      envisaged by      envisaged by
+            diligence policy referred to in
+                                                                                                            Article 52(3),         Article 52(3),         Article 52(3),
+                       Article 52(3)
+                                                                                            required from 18    required from 18    required from 18
+                                                                                   August 2028       August 2028       August 2028
+
+
+
+                                                                                                                                                       7
+
+===== PDF第8页 =====
+             Data point name                   Data
+                               As defined               Type of         Electric vehicles   Light means of
+Item          (clarifications stated in                     point                                                                        Industrial
+                                                   in                     information           (EV)         transport (LMT)
+             square brackets [])                   source
+
+                                                                                    Not to be          Not to be          Not to be
+           Percentage share of cobalt
+                                                                                                      filled/displayed as   filled/displayed as   filled/displayed as
+                that is present in active      BR Art      BR
+                                                                                                      of 18 February      of 18 February      of 18 February
+            materials and that has been     3(1)(5) for    Annex
+  20.                                                                       Public            2027- to be        2027- to be        2027- to be             recovered from battery          active       XIII 1 (e)
+                                                                                              applied as          applied as          applied as
+           manufacturing waste or post-     material
+                                                                                    envisaged by      envisaged by      envisaged by
+             consumer waste [%]
+                                                                                                               Article 8              Article 8              Article 8
+
+                              BR Art
+                                                                                    Not to be          Not to be          Not to be
+           Percentage share of lithium     3(1)(5) for
+                                                                                                      filled/displayed as   filled/displayed as   filled/displayed as
+                that is present in active          active      BR
+                                                                                                      of 18 February      of 18 February      of 18 February
+            materials and that has been    material and   Annex
+  21.                                                                       Public          2027 - to be        2027- to be        2027- to be             recovered from battery       3(1)(51) for    XIII 1 (e)
+                                                                                              applied as          applied as          applied as
+           manufacturing waste or post-      battery
+                                                                                    envisaged by      envisaged by      envisaged by
+             consumer waste [%]       manufacturin
+                                                                                                               Article 8              Article 8              Article 8
+                                     g waste
+
+                              BR Art
+                                                                                    Not to be          Not to be          Not to be
+           Percentage share of nickel      3(1)(5) for
+                                                                                                      filled/displayed as   filled/displayed as   filled/displayed as
+                that is present in active          active      BR
+                                                                                                      of 18 February      of 18 February      of 18 February
+            materials and that has been    material and   Annex
+  22.                                                                       Public          2027 - to be       2027 - to be       2027 - to be             recovered from battery       3(1)(51) for    XIII 1 (e)
+                                                                                              applied as          applied as          applied as
+           manufacturing waste or post-      battery
+                                                                                    envisaged by      envisaged by      envisaged by
+             consumer waste [%]       manufacturin
+                                                                                                               Article 8              Article 8              Article 8
+                                     g waste
+
+                                                                                    Not to be          Not to be          Not to be
+                                                                                                      filled/displayed as   filled/displayed as   filled/displayed as
+           The percentage share of               BR
+                                                                                                      of 18 February      of 18 February      of 18 February
+             lead that is present in the                 Annex
+  23.                                  N/A                         Public          2027 - to be       2027 - to be       2027 - to be              battery and that has been                        XIII 1 (e)
+                                                                                              applied as          applied as          applied as
+            recovered from waste [%]
+                                                                                    envisaged by      envisaged by      envisaged by
+                                                                                                               Article 8              Article 8              Article 8
+
+
+
+                                                                                                                                                       8
+
+===== PDF第9页 =====
+             Data point name                   Data
+                               As defined               Type of         Electric vehicles   Light means of
+Item          (clarifications stated in                     point                                                                        Industrial
+                                                   in                     information           (EV)         transport (LMT)
+             square brackets [])                   source
+
+                                        BR
+           The share of renewable
+  24.                                  N/A       Annex           Public            Mandatory        Mandatory        Mandatory                    content [%]
+                                                                       XIII 1 (f)
+
+                                                                                    Not to be          Not to be          Not to be
+                                                                                                       filled/displayed -     filled/displayed -     filled/displayed -
+                                        BR
+                                                                                                          repetition, same     repetition, same     repetition, same
+  25.       Rated capacity [unit Ah]        N/A       Annex           Public                                                                                        data required       data required       data required
+                                                                      XIII 1 (g)
+                                                                                   under data point    under data point    under data point
+                                                                                 11              11              11
+
+              Minimal voltage, with
+                                        BR
+             temperature range when
+  26.                                  N/A       Annex           Public            Mandatory        Mandatory        Mandatory            relevant [unit V, optional unit
+                                                                      XIII 1 (h)
+                        °C]
+
+             Nominal voltage, with
+                                        BR
+             temperature range when
+  27.                                  N/A       Annex           Public            Mandatory        Mandatory        Mandatory            relevant [unit V, optional unit
+                                                                      XIII 1 (h)
+                        °C]
+
+           Maximum voltage, with
+                                        BR
+             temperature range when
+  28.                                  N/A       Annex           Public            Mandatory        Mandatory        Mandatory            relevant [unit V, optional unit
+                                                                      XIII 1 (h)
+                        °C]
+
+                            BR Annex IV
+                                                   (3) for
+                                        BR
+              Original power capability      “power” of
+  29.                                           Annex           Public            Mandatory        Mandatory        Mandatory                          [unit W]             the batteries
+                                                                       XIII 1 (i)
+                                                   in scope of
+                                           the Annex
+
+  30.         Power limits, with      BR Annex IV   BR            Public            Mandatory        Mandatory        Mandatory
+
+
+
+                                                                                                                                                       9
+
+===== PDF第10页 =====
+             Data point name                   Data
+                               As defined               Type of         Electric vehicles   Light means of
+Item          (clarifications stated in                     point                                                                        Industrial
+                                                   in                     information           (EV)         transport (LMT)
+             square brackets [])                   source
+
+             temperature range when         (3) for      Annex
+             relevant [unit W, optionally     “power” of     XIII 1 (i)
+            min_T °C … max_T °C]      the batteries
+                                                   in scope of
+                                           the Annex
+
+                                                                                                                      Only applicable
+                                                                                                                                                          for some industrial
+            Expected battery lifetime     BR Art      BR
+                                                                                                                                              batteries where
+  31.        expressed in cycles [in       3(1)(59) for    Annex           Public            Mandatory        Mandatory                                                                                                                                                         lifetime can be
+                   number]                  “lifetime”      XIII 1 (j)
+                                                                                                                       expressed in
+                                                                                                                                       cycles
+
+                                                                                                                      Only applicable
+             Reference test used for                                                                                                               for some industrial
+                              BR Art      BR
+            expected battery lifetime                                                                                                      batteries where
+  32.                                       3(1)(59) for    Annex           Public            Mandatory        Mandatory            expressed in cycles [free                                                                                                              lifetime can be
+                                                     “lifetime”      XIII 1 (j)
+                            text]                                                                                              expressed in
+                                                                                                                                       cycles
+
+                                        BR
+              Capacity threshold for                                                                      Not to be          Not to be
+  33.                                  N/A       Annex           Public            Mandatory                 exhaustion [%]                                                                                         filled/displayed      filled/displayed
+                                                                       XIII 1 (k)
+
+             Temperature range the
+             battery can withstand when              BR
+                                                                            Public
+  34.       not in use (reference test)       N/A       Annex                          Mandatory        Mandatory        Mandatory
+            [min_T °C … max_T °C +                        XIII 1 (l)
+                       free text]
+
+                                        BR                                                 If applicable (if          If applicable (if          If applicable (if
+               Period for which the
+                                               Annex                          commercial        commercial        commercial
+  35.      commercial warranty for the      N/A                         Public                                                                        XIII 1                              warranty           warranty           warranty
+           calendar life applies [months]
+                                                       (m)                             envisaged)         envisaged)         envisaged)
+
+
+
+                                                                                                                                                      10
+
+===== PDF第11页 =====
+             Data point name                   Data
+                               As defined               Type of         Electric vehicles   Light means of
+Item          (clarifications stated in                     point                                                                        Industrial
+                                                   in                     information           (EV)         transport (LMT)
+             square brackets [])                   source
+
+
+
+                                        BR                                                              Only applicable
+                    Initial round trip energy
+  36.                                  N/A       Annex           Public            Mandatory        Mandatory       for some industrial                     efficiency [%]
+                                                                      XIII 1 (n)                                                                           batteries
+
+                            BR Annex II
+                                             2(e) for life
+                                        BR                                                              Only applicable
+         Round trip energy efficiency    cycle for the                     Public
+  37.                                           Annex                          Mandatory        Mandatory       for some industrial                at 50 % of cycle-life [%]      calculation of
+                                                                      XIII 1 (n)                                                                           batteries
+                                         carbon
+                                                   footprint
+
+                  Internal battery cell
+                 resistance [unit Ω]                 BR
+  38.                                  N/A       Annex           Public            Mandatory        Mandatory        Mandatory
+                 Internal battery pack                           XIII 1 (o)
+                 resistance [unit Ω]
+
+                                        BR                                                              Only applicable
+           Charge C-rate of relevant
+  39.                                  N/A       Annex           Public            Mandatory        Mandatory       for some industrial                 cycle-life test [number]
+                                                                      XIII 1 (p)                                                                           batteries
+
+                                        BR
+           Discharge C-rate of relevant
+  40.                                  N/A       Annex           Public              Optional            Optional            Optional
+                 cycle-life test [number]
+                                                                      XIII 1 (p)
+
+          The marking requirements               BR
+  41.         laid down in Article 13(4)        N/A       Annex           Public            Mandatory        Mandatory        Mandatory
+                    [Yes/No]                                  XIII 1 (q)
+
+          The marking requirements               BR                     Cadmium or lead  Cadmium or lead  Cadmium or lead
+  42.         laid down in Article 13(5)        N/A       Annex           Public            symbol if          symbol if          symbol if
+                    [code list]                                 XIII 1 (q)                              applicable          applicable          applicable
+
+
+
+
+                                                                                                                                                      11
+
+===== PDF第12页 =====
+             Data point name                   Data
+                               As defined               Type of         Electric vehicles   Light means of
+Item          (clarifications stated in                     point                                                                        Industrial
+                                                   in                     information           (EV)         transport (LMT)
+             square brackets [])                   source
+
+            The EU declaration of
+              conformity referred to in               BR
+  43.         Article 18 [web link to the        N/A       Annex           Public            Mandatory        Mandatory        Mandatory
+         document and corresponding                      XIII 1 (r)
+                         integrities]
+
+          The information regarding
+                the prevention and
+                                        BR
+            management of waste
+  44.                                  N/A       Annex           Public            Mandatory        Mandatory        Mandatory             batteries laid down in Article
+                                                                       XIII 1 (s)
+                74(1), points (a) to (f)
+                   [multiple free text]
+
+             Clear, understandable and
+           readable instructions for use
+                                                                                    Not to be          Not to be          Not to be
+                in a format that makes it
+                                                                                                      filled/displayed as   filled/displayed as   filled/displayed as
+             possible to print, download              BR
+                                                                                                      of 18 February      of 18 February      of 18 February
+             and save them on an                  Annex
+  45.                                  N/A                         Public        2027 - application  2027 - application  2027 - application             electronic device so that the                       XIII 1 (t)
+                                                                                            provisions on hold  provisions on hold  provisions on hold
+            user can access them at all
+                                                                                  pending Omnibus   pending Omnibus   pending Omnibus
+             times, in particular during a
+                                                                                           adoption           adoption           adoption
+           breakdown of the battery
+                    [TBC]
+
+                                                                         Restricted: Only to
+               Detailed composition,
+                                        BR        persons with
+             including materials used in
+  46.                                  N/A       Annex     legitimate interests,      Mandatory        Mandatory        Mandatory              the cathode, anode and
+                                                                      XIII 2 (a)    notified bodies, MS
+                 electrolyte [free text]
+                                                                           authorities and COM
+
+                 Part numbers for                                      Restricted: Only to
+                                        BR
+           components and contact                               persons with
+  47.                                  N/A       Annex                          Mandatory        Mandatory        Mandatory                 details of sources for                                    legitimate interests,
+                                                                      XIII 2 (b)
+            replacement spares [web                                    notified bodies, MS
+
+
+
+                                                                                                                                                      12
+
+===== PDF第13页 =====
+             Data point name                   Data
+                               As defined               Type of         Electric vehicles   Light means of
+Item          (clarifications stated in                     point                                                                        Industrial
+                                                   in                     information           (EV)         transport (LMT)
+             square brackets [])                   source
+
+                link(s) to the document(s)                                 authorities and COM
+              and corresponding
+                         integrities]
+
+             Dismantling information,
+                  including at least:
+                 - exploded diagrams of the
+            battery system/pack showing
+            the location of battery cells,
+                  - disassembly sequences,
+                     - type and number of
+                                                                         Restricted: Only to
+             fastening techniques to be              BR
+                                                                 persons with
+                    unlocked,                       Annex
+  48.                                  N/A                    legitimate interests,      Mandatory        Mandatory        Mandatory                       - tools required for                            XIII 2 (c)
+                                                                               notified bodies, MS
+                  disassembly,
+                                                                           authorities and COM
+                - warnings if risk of damaging
+                     parts exist,
+                 - amount of cells used and
+                       layout
+               [web link(s) to the
+           document(s), corresponding
+                         integrities]
+
+                                                                         Restricted: Only to
+           Safety measures [web link(s)              BR        persons with
+  49.         to the document(s) and        N/A       Annex     legitimate interests,      Mandatory        Mandatory        Mandatory
+            corresponding integrities]                        XIII 2 (d)    notified bodies, MS
+                                                                           authorities and COM
+
+              Results of test reports                BR
+                                                                         Restricted: Only to
+            proving compliance with the                Annex
+  50.                                  N/A                     notified bodies, MS      Mandatory        Mandatory        Mandatory            requirements laid down in                          XIII 3
+                                                                           authorities and COM
+                  this Regulation or any
+
+
+
+                                                                                                                                                      13
+
+===== PDF第14页 =====
+             Data point name                   Data
+                               As defined               Type of         Electric vehicles   Light means of
+Item          (clarifications stated in                     point                                                                        Industrial
+                                                   in                     information           (EV)         transport (LMT)
+             square brackets [])                   source
+
+            delegated or implementing
+            act adopted pursuant to this
+           Regulation [web link(s) to the
+                document(s) and
+            corresponding integrities]
+
+                            BR Annex IV                                                       Same as data
+                                                                         Restricted: Only to
+                                                 (1) for the     BR                                                                             point 11
+                                                                 persons with      Same as data     Same as data
+  51.       Rated capacity [unit Ah]       batteries in    Annex                                                                        (capacity); only for                                                                           legitimate interest    point 11 (capacity)  point 11 (capacity)
+                                     scope of the    XIII 4 (a)                                                                rechargeable
+                                                                              (individual battery)
+                                     Annex                                                                                          batteries
+
+                            BR Annex III
+                                          B(1) or BR
+                                  Annex IV (2)                Restricted: Only to
+                                        BR                                                                 Only for
+                                                      for the                   persons with
+  52.           Capacity fade [%]                    Annex                          Mandatory        Mandatory        rechargeable                                               batteries in                 legitimate interest
+                                                                      XIII 4 (a)                                                                           batteries
+                                     scope of the                 (individual battery)
+                                     Annexes
+
+
+                            BR Annex IV
+                                                                         Restricted: Only to
+                                                 (3) for the     BR                                                                 Only for
+                                                                 persons with
+  53.          Power [unit W]           batteries in    Annex                          Mandatory        Mandatory        rechargeable                                                                           legitimate interest
+                                     scope of the    XIII 4 (a)                                                                           batteries
+                                                                              (individual battery)
+                                     Annex
+
+                            BR Annex IV
+                                                                         Restricted: Only to
+                                                 (4) for the     BR                                                                 Only for
+                                                                 persons with
+  54.          Power fade [%]           batteries in    Annex                          Mandatory        Mandatory        rechargeable                                                                           legitimate interest
+                                     scope of the    XIII 4 (a)                                                                           batteries
+                                                                              (individual battery)
+                                     Annex
+
+  55.        Internal resistance [unit Ω]   BR Annex IV   BR       Restricted: Only to      Mandatory        Mandatory          Only for
+
+
+
+                                                                                                                                                      14
+
+===== PDF第15页 =====
+             Data point name                   Data
+                               As defined               Type of         Electric vehicles   Light means of
+Item          (clarifications stated in                     point                                                                        Industrial
+                                                   in                     information           (EV)         transport (LMT)
+             square brackets [])                   source
+
+                                                 (5) for the    Annex       persons with                                              rechargeable
+                                               batteries in    XIII 4 (a)    legitimate interest                                                    batteries
+                                     scope of the                 (individual battery)
+                                     Annex
+
+                                                                         Restricted: Only to
+                                        BR                                                                 Only for
+             Internal resistance increase                              persons with
+  56.                                  N/A       Annex                          Mandatory        Mandatory        rechargeable                       [%]                                              legitimate interest
+                                                                      XIII 4 (a)                                                                           batteries
+                                                                              (individual battery)
+
+                            BR Annex IV
+                                                                         Restricted: Only to                                           Only for
+                                                 (6) for the     BR
+          Where applicable, energy                               persons with                                              rechargeable
+  57.                                        batteries in    Annex                                                If applicable              If applicable             round trip efficiency [%]                                   legitimate interest                                                     batteries, if
+                                     scope of the    XIII 4 (a)
+                                                                              (individual battery)                                                applicable
+                                     Annex
+
+                                                                         Restricted: Only to                                           Only for
+                                        BR
+          Where applicable, energy                               persons with                                              rechargeable
+  58.                                  N/A       Annex                                                If applicable              If applicable           round trip efficiency fade [%]                                 legitimate interest                                                     batteries, if
+                                                                      XIII 4 (a)
+                                                                              (individual battery)                                                applicable
+
+          The expected lifetime of the
+                                                                                                                         Only for
+             battery under the reference                                Restricted: Only to
+                              BR Art      BR                                                                  rechargeable
+             conditions for which it has                               persons with
+  59.                                       3(1)(59) for    Annex                          Mandatory        Mandatory         batteries and          been designed, in terms of                                  legitimate interest
+                                                    lifetime       XIII 4 (a)                                                              except for non-
+             cycles, except for non-cycle                                  (individual battery)
+                                                                                                                                   cycle applications
+                applications [number]
+
+          The expected lifetime of the                                Restricted: Only to
+                              BR Art      BR                                                                 Only for
+             battery under the reference                              persons with
+  60.                                       3(1)(59) for    Annex                          Mandatory        Mandatory        rechargeable             conditions for which it has                                  legitimate interest
+                                                    lifetime       XIII 4 (a)                                                                           batteries
+            been designed [years]                                     (individual battery)
+
+  61.       Information on the state of       N/A      BR       Restricted: Only to      Mandatory         Not to be          Not to be
+
+
+
+                                                                                                                                                      15
+
+===== PDF第16页 =====
+             Data point name                   Data
+                               As defined               Type of         Electric vehicles   Light means of
+Item          (clarifications stated in                     point                                                                        Industrial
+                                                   in                     information           (EV)         transport (LMT)
+             square brackets [])                   source
+
+           health of the battery pursuant               Annex       persons with                               filled/displayed      filled/displayed
+             to Article 14: state of certified                      XIII 4 (b)    legitimate interest
+               energy (SOCE) [%]                                       (individual battery)
+
+                                                                                                                     Only for stationary
+                                                                                                                                            battery energy
+             Information on the state of                                 Restricted: Only to
+                                        BR                                                                  storage systems
+           health of the battery pursuant                             persons with          Not to be
+  62.                                  N/A       Annex                                           Mandatory     and if they have a                to Article 14: remaining                                    legitimate interest      filled/displayed
+                                                                      XIII 4 (b)                                                                          battery
+                 capacity [unit Ah]                                        (individual battery)
+                                                                                                         management
+                                                                                                                      system
+
+                                                                                                                     Only for stationary
+             Information on the state of                                                                                                   battery energy
+                                                                         Restricted: Only to
+           health of the battery pursuant              BR                                                                  storage systems
+                                                                 persons with          Not to be
+  63.      to Article 14: where possible,      N/A       Annex                                           Mandatory     and if they have a                                                                           legitimate interest      filled/displayed
+               the remaining power                           XIII 4 (b)                                                                          battery
+                                                                              (individual battery)
+                   capability [unit W]                                                                              management
+                                                                                                                      system
+
+                                                                                                                     Only for stationary
+             Information on the state of                                                                                                   battery energy
+                                                                         Restricted: Only to
+           health of the battery pursuant              BR                                                                  storage systems
+                                                                 persons with          Not to be
+  64.      to Article 14: where possible,      N/A       Annex                                           Mandatory     and if they have a                                                                           legitimate interest      filled/displayed
+              the remaining round-trip                         XIII 4 (b)                                                                          battery
+                                                                              (individual battery)
+                     efficiency [%]                                                                               management
+                                                                                                                      system
+
+             Information on the state of                                                                                   Only for stationary
+           health of the battery pursuant                               Restricted: Only to                                                battery energy
+                                        BR
+             to Article 14: where possible,                              persons with          Not to be                          storage systems
+  65.                                  N/A       Annex                                           Mandatory                the evolution of self-                                     legitimate interest      filled/displayed                    and if they have a
+                                                                      XIII 4 (b)
+                 discharging rates                                        (individual battery)                                                   battery
+            [timestamp, decrease % per                                                                          management
+
+
+
+                                                                                                                                                      16
+
+===== PDF第17页 =====
+             Data point name                   Data
+                               As defined               Type of         Electric vehicles   Light means of
+Item          (clarifications stated in                     point                                                                        Industrial
+                                                   in                     information           (EV)         transport (LMT)
+             square brackets [])                   source
+
+                        year]                                                                                              system
+
+                                                                                                                     Only for stationary
+                                                                                                                                            battery energy
+             Information on the state of                                 Restricted: Only to
+                                        BR                                                                  storage systems
+           health of the battery pursuant                             persons with          Not to be
+  66.                                  N/A       Annex                                           Mandatory     and if they have a             to Article 14: where possible,                                 legitimate interest      filled/displayed
+                                                                      XIII 4 (b)                                                                          battery
+            the ohmic resistance [unit Ω]                                  (individual battery)
+                                                                                                         management
+                                                                                                                      system
+
+                              BR Art
+            Information on the status of
+                                             3(1)(32) for                Restricted: Only to
+               the battery, defined as                BR
+                                        “remanufact                persons with
+  67.         ‘original’, ‘repurposed’, ‘re-                Annex                          Mandatory        Mandatory        Mandatory                                               uring” and                 legitimate interest
+             used’, ‘remanufactured’ or                        XIII 4 (c)
+                                              3(2)(2)(a) for                (individual battery)
+                  ‘waste’ [code list]
+                                            “waste”
+
+                                                                         Restricted: Only to      Applicable as       Applicable as       Applicable as
+                                        BR
+         The number of charging and                              persons with        soon as the       soon as the       soon as the
+  68.                                  N/A       Annex            discharging cycles [number]                                 legitimate interest     battery starts to     battery starts to     battery starts to
+                                                                      XIII 4 (d)
+                                                                              (individual battery)       be used          be used          be used
+
+                                                                         Restricted: Only to      Applicable as       Applicable as       Applicable as
+                                        BR
+            Negative events, such as                               persons with        soon as the       soon as the       soon as the
+  69.                                  N/A       Annex           accidents [multiple free texts]                                legitimate interest     battery starts to     battery starts to     battery starts to
+                                                                      XIII 4 (d)
+                                                                              (individual battery)       be used          be used          be used
+
+                Periodically recorded
+                                                                         Restricted: Only to      Applicable as       Applicable as       Applicable as
+            information on the operating              BR
+                                                                 persons with        soon as the       soon as the       soon as the
+  70.       environmental conditions,       N/A       Annex                                                                           legitimate interest     battery starts to     battery starts to     battery starts to
+             including temperature [code                       XIII 4 (d)
+                                                                              (individual battery)       be used          be used          be used
+                  list, histogram, related units]
+
+  71.          Periodically recorded         N/A      BR       Restricted: Only to      Applicable as       Applicable as       Applicable as
+
+
+
+                                                                                                                                                      17
+
+===== PDF第18页 =====
+                    Data point name                   Data
+                                     As defined               Type of         Electric vehicles   Light means of
+        Item          (clarifications stated in                     point                                                                        Industrial
+                                                             in                     information           (EV)         transport (LMT)
+                    square brackets [])                   source
+
+                      information on the state of                Annex       persons with        soon as the       soon as the       soon as the
+                      charge [histogram, %]                          XIII 4 (d)    legitimate interest     battery starts to     battery starts to     battery starts to
+                                                                                        (individual battery)       be used          be used          be used
+
+
+    Remarks:
+
+          A)  The dynamic dimension of items 51 – 60 is to reflect that the parameters may need to be updated where there is a status change of the battery, e.g.
+            repurposed or remanufactured.
+       B) Explanation remarks for column ‘type of information’:
+              1.  The information referred relates to the battery model, except when explicitly stated otherwise.
+              2.  Further clarifications on ‘persons with legitimate interest’ will be provided by the implementing regulation which will be adopted in line with the
+             empowerment set in the Batteries Regulation.
+
+
+
+
+
+                                                                                                                                                                18
+
+Electronically signed on 20/11/2026 15:48 (UTC+01) in accordance with Article 11 of Commission Decision (EU) 2021/2121

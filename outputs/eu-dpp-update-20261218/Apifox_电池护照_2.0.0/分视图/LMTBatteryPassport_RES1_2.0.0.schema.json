@@ -1,0 +1,212 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "title": "LMT 轻型交通工具电池护照 RES1 2.0.0",
+  "$comment": "Adapted from © European Union 2026, DPP Semantics 2.0.0, https://repository.product-passport.ec.europa.eu/semantics/README.md – https://creativecommons.org/licenses/by/4.0/",
+  "description": "LMT 2.0.0，10 个顶层字段，5 个必填。含样例中的核心字段。锁定三层版本与顶层字段，补充词表和单位。改编自 © European Union 2026，CC BY 4.0。",
+  "properties": {
+    "digitalProductPassportId": {"type":"string","title":"电池护照唯一标识符","description":"CORE · 选填。护照本身的标识，与产品 UPI 分开维护。"},
+    "uniqueProductIdentifier": {
+      "type": "string",
+      "format": "uri",
+      "minLength": 8,
+      "pattern": "^[A-Za-z][A-Za-z0-9+.-]*:[^\\s]+$",
+      "title": "唯一产品标识符（UPI）",
+      "description": "CORE · 选填 · V5 #1。至少 8 个字符的 URI，不能含空格。可用 HTTPS 地址或 URN。",
+      "examples": ["https://www.example.org/1234545"]
+    },
+    "granularity": {
+      "type": "string",
+      "pattern": "^[Ii][Tt][Ee][Mm]$",
+      "title": "护照粒度",
+      "description": "CORE · 选填。单件级，建议使用 item。兼容官方 EV 样例中的 Item。",
+      "examples": ["item"]
+    },
+    "dppStatus": {
+      "type": "string",
+      "enum": ["validStatus","invalidStatus"],
+      "title": "电池护照状态",
+      "description": "CORE · 选填。validStatus 表示有效，invalidStatus 表示无效。",
+      "examples": ["validStatus"]
+    },
+    "lastUpdated": {
+      "type": "string",
+      "format": "date-time",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(\\.\\d+)?(Z|[+-]\\d{2}:\\d{2})$",
+      "title": "最后更新时间",
+      "description": "CORE · 选填。使用带时区的日期时间，如 2026-12-18T10:30:00+01:00。",
+      "examples": ["2025-08-22T03:12:00Z"]
+    },
+    "contentSpecificationIds": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "format": "uri",
+        "enum": [
+          "https://repository.product-passport.ec.europa.eu/semantics/core/2.0.0",
+          "https://repository.product-passport.ec.europa.eu/semantics/products/batteries/2.0.0",
+          "https://repository.product-passport.ec.europa.eu/semantics/products/batteries/subgroups/lmt/2.0.0"
+        ],
+        "title": "规范 URI",
+        "description": "核心、电池和子类的规范地址各出现一次。"
+      },
+      "minItems": 3,
+      "maxItems": 3,
+      "examples": [
+        [
+          "https://repository.product-passport.ec.europa.eu/semantics/core/2.0.0",
+          "https://repository.product-passport.ec.europa.eu/semantics/products/batteries/2.0.0",
+          "https://repository.product-passport.ec.europa.eu/semantics/products/batteries/subgroups/lmt/2.0.0"
+        ]
+      ],
+      "title": "内容规范标识列表",
+      "description": "CORE · 语义必填。由 SHACL 补充必填。核心、电池、当前子类的 2.0.0 规范 URI 各一条，顺序不限。"
+    },
+    "detailedComposition": {
+      "type": "object",
+      "minProperties": 1,
+      "propertyNames": {"pattern":"^[A-Za-z]{2}-[A-Za-z]{2}$"},
+      "additionalProperties": {"type":"string","title":"本地化文本","description":"每个语言标签对应一段文本。"},
+      "title": "详细组成信息",
+      "description": "RES1 · 必填 · V5 #46。用语言标签作键，如 {\"en-GB\":\"text\"}，可提供多种语言。",
+      "examples": [
+        {
+          "en-IE": "Cathode: LiFePO4; Anode: graphite; Electrolyte: LiPF6 in organic carbonates; Housing: aluminium",
+          "es-ES": "Cátodo: LiFePO4; ánodo: grafito; electrolito: LiPF6 en carbonatos orgánicos; carcasa: aluminio"
+        }
+      ]
+    },
+    "sparePartReplacementDetails": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "contentType": {"type":"string","title":"文件媒体类型","description":"必填。文件的媒体类型，如 application/pdf。"},
+          "url": {"type":"string","format":"uri","title":"文件链接","description":"必填。文件的完整 URI。"},
+          "resourceTitle": {"type":"string","title":"文件标题","description":"可选。用于展示的文件标题。"},
+          "language": {"type":"string","pattern":"^[A-Za-z]{2}-[A-Za-z]{2}$","title":"文件语言","description":"可选。使用地区语言标签，如 en-GB。"},
+          "checksum": {
+            "type": "object",
+            "properties": {
+              "algorithm": {
+                "type": "string",
+                "enum": [
+                  "spdx:checksumAlgorithm_sha256",
+                  "spdx:checksumAlgorithm_sha3_256",
+                  "spdx:checksumAlgorithm_sha3_384",
+                  "spdx:checksumAlgorithm_sha3_512",
+                  "spdx:checksumAlgorithm_blake3",
+                  "spdx:checksumAlgorithm_blake2b256",
+                  "spdx:checksumAlgorithm_blake2b384",
+                  "spdx:checksumAlgorithm_blake2b512"
+                ],
+                "title": "校验算法",
+                "description": "必填。使用列出的 SPDX 算法代码。"
+              },
+              "checksumValue": {"type":"string","title":"文件校验值","description":"必填。填写对应文件的校验结果。"}
+            },
+            "required": ["algorithm","checksumValue"],
+            "title": "文件校验信息",
+            "description": "必填。每个附件单独提供算法和校验值。"
+          }
+        },
+        "required": ["contentType","url","checksum"],
+        "additionalProperties": false,
+        "title": "关联文件"
+      },
+      "minItems": 1,
+      "uniqueItems": true,
+      "title": "零部件编号及备件来源联系方式",
+      "description": "RES1 · 必填 · V5 #47。至少一个文件。每项均须提供媒体类型、链接与校验信息。"
+    },
+    "dismantlingInformation": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "contentType": {"type":"string","title":"文件媒体类型","description":"必填。文件的媒体类型，如 application/pdf。"},
+          "url": {"type":"string","format":"uri","title":"文件链接","description":"必填。文件的完整 URI。"},
+          "resourceTitle": {"type":"string","title":"文件标题","description":"可选。用于展示的文件标题。"},
+          "language": {"type":"string","pattern":"^[A-Za-z]{2}-[A-Za-z]{2}$","title":"文件语言","description":"可选。使用地区语言标签，如 en-GB。"},
+          "checksum": {
+            "type": "object",
+            "properties": {
+              "algorithm": {
+                "type": "string",
+                "enum": [
+                  "spdx:checksumAlgorithm_sha256",
+                  "spdx:checksumAlgorithm_sha3_256",
+                  "spdx:checksumAlgorithm_sha3_384",
+                  "spdx:checksumAlgorithm_sha3_512",
+                  "spdx:checksumAlgorithm_blake3",
+                  "spdx:checksumAlgorithm_blake2b256",
+                  "spdx:checksumAlgorithm_blake2b384",
+                  "spdx:checksumAlgorithm_blake2b512"
+                ],
+                "title": "校验算法",
+                "description": "必填。使用列出的 SPDX 算法代码。"
+              },
+              "checksumValue": {"type":"string","title":"文件校验值","description":"必填。填写对应文件的校验结果。"}
+            },
+            "required": ["algorithm","checksumValue"],
+            "title": "文件校验信息",
+            "description": "必填。每个附件单独提供算法和校验值。"
+          }
+        },
+        "required": ["contentType","url","checksum"],
+        "additionalProperties": false,
+        "title": "关联文件"
+      },
+      "minItems": 1,
+      "uniqueItems": true,
+      "title": "拆卸指南",
+      "description": "RES1 · 必填 · V5 #48。至少一个文件。每项均须提供媒体类型、链接与校验信息。"
+    },
+    "safetyMeasures": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "contentType": {"type":"string","title":"文件媒体类型","description":"必填。文件的媒体类型，如 application/pdf。"},
+          "url": {"type":"string","format":"uri","title":"文件链接","description":"必填。文件的完整 URI。"},
+          "resourceTitle": {"type":"string","title":"文件标题","description":"可选。用于展示的文件标题。"},
+          "language": {"type":"string","pattern":"^[A-Za-z]{2}-[A-Za-z]{2}$","title":"文件语言","description":"可选。使用地区语言标签，如 en-GB。"},
+          "checksum": {
+            "type": "object",
+            "properties": {
+              "algorithm": {
+                "type": "string",
+                "enum": [
+                  "spdx:checksumAlgorithm_sha256",
+                  "spdx:checksumAlgorithm_sha3_256",
+                  "spdx:checksumAlgorithm_sha3_384",
+                  "spdx:checksumAlgorithm_sha3_512",
+                  "spdx:checksumAlgorithm_blake3",
+                  "spdx:checksumAlgorithm_blake2b256",
+                  "spdx:checksumAlgorithm_blake2b384",
+                  "spdx:checksumAlgorithm_blake2b512"
+                ],
+                "title": "校验算法",
+                "description": "必填。使用列出的 SPDX 算法代码。"
+              },
+              "checksumValue": {"type":"string","title":"文件校验值","description":"必填。填写对应文件的校验结果。"}
+            },
+            "required": ["algorithm","checksumValue"],
+            "title": "文件校验信息",
+            "description": "必填。每个附件单独提供算法和校验值。"
+          }
+        },
+        "required": ["contentType","url","checksum"],
+        "additionalProperties": false,
+        "title": "关联文件"
+      },
+      "minItems": 1,
+      "uniqueItems": true,
+      "title": "安全措施",
+      "description": "RES1 · 必填 · V5 #49。至少一个文件。每项均须提供媒体类型、链接与校验信息。"
+    }
+  },
+  "required": ["contentSpecificationIds","detailedComposition","sparePartReplacementDetails","dismantlingInformation","safetyMeasures"],
+  "additionalProperties": false
+}

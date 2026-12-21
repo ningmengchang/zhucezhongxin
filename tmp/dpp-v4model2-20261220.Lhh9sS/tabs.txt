@@ -1,0 +1,37 @@
+/home/ningmengchang/Desktop/注册中心/outputs/eu-dpp-registry-20261030/12_工程化字段表v4.0/电池护照_工程化字段表_v4.0_公共字段合并版.xlsx f271029d12e45f13021c6d3653434a3813171237081e512307315f77dfd1ade6
+['[Content_Types].xml', '_rels/', 'docProps/', 'docProps/app.xml', 'docProps/core.xml', 'docProps/custom.xml', 'xl/', 'xl/_rels/', 'xl/comments1.xml', 'xl/comments2.xml', 'xl/drawings/', 'xl/drawings/vmlDrawing1.vml', 'xl/drawings/vmlDrawing2.vml', 'xl/sharedStrings.xml', 'xl/styles.xml', 'xl/theme/', 'xl/theme/theme1.xml', 'xl/workbook.xml', 'xl/worksheets/', 'xl/worksheets/_rels/']
+工程化v4.0 93 30 Freeze S2 filter A1:AD93 tables [] dv 2 conditional 0 zoom 130
+merges  0 hidden visible rows [(90.0, 53), (409.5, 5), (181.5, 3), (208.0, 3), (222.0, 3)]
+col dims A=12.0* B=20.0* C=25.0* D=15.28 E=21.0 F=23.0 G=25.6 H=32.0* I=38.0* J=40.0* K=17.0 L=13.0 M=50.0 N=34.0 O=27.0 P=33.0 Q=32.75 R=16.0 S=49.38 T=76.0 U=65.0 V=26.0 W:30=18.0*
+A:字段ID|B:数据大类|C:数据小类|D:数据项名称|F:工程化字段名称|G:官方语义字段|H:命名来源|I:语义对应状态|J:修订前工程名|K:电池分类|L:是否必填|M:适用条件|N:披露权限|O:数据格式|P:单位|Q:枚举项|R:动静态|S:英文描述|T:中文描述|U:官方JSON路径|V:核对状态|W:采集方式|X:采集来源|Y:多语言|Z:示例|AA:责任部门|AB:工程与核对备注|AC:官方定义出处|AD:3.4源行
+A:V4-0003|B:DPP头信息|C:电池护照信息|D:电池护照颗粒度|F:granularity|G:granularity|H:3.4名称与官方一致|I:名称与官方一致|J:granularity|K:EV / LMT / IND|L:M|M:官方词表未单列业务必填条件；按当前对象的 Schema、组合规则与 S|N:PUB（公开）|O:string|Q:EU-GRANULARITY-LEVEL item — 单件|R:Static|S:The level at which a unique product|T:电池护照颗粒度。 官方词表未单列业务必填条件；按当前对象的 Schem|U:$.granularity|V:结构／类型调整|W:系统获取|X:待确认|Y:否|Z:"https://repository.product-passpor|AA:DPP|AB:工程建议：建档／定型时确定，资料或版本变化时维护；不是禁止修改。|AC:core/1.0.0/schemas/core.schema.json|AD:4
+A:V4-0004|B:DPP头信息|C:电池护照信息|D:最新更新时间|E:只在护照更新的时候做更新，BMS不更新此字段|F:lastUpdate|G:lastUpdate|H:3.4原有别名，现统一官方名称|I:别名统一官方名称|J:lastUpdated|K:EV / LMT / IND|L:M|M:官方词表未单列业务必填条件；按当前对象的 Schema、组合规则与 S|N:PUB（公开）|O:string / date-time|Q:无|R:Dynamic|S:Date and time at which a digital pr|T:最新更新时间。 官方词表未单列业务必填条件；按当前对象的 Schema|U:$.lastUpdate|V:已映射|W:系统获取|X:待确认|Y:否|Z:"2025-08-22T03:12:00Z"|AA:DPP|AB:3.4工程编码lastUpdated现统一为lastUpdate；对外|AC:core/1.0.0/schemas/core.schema.json|AD:5
+formula 0 comments 101 links 192 print 
+枚举字典 72 10 Freeze D2 filter A1:J72 tables [] dv 0 conditional 0 zoom 130
+merges  0 hidden visible rows [(76.0, 71), (42.0, 1)]
+col dims A=38.0 B=20.0 C=21.92 D=35.0 E=55.0 F=106.0 G=85.0 H=80.0 I=120.0 J=100.0
+A:字典编号|B:来源类型|C:代码|D:中文名称|E:英文名称|F:实际提交值／完整URI|G:适用路径或旧条目|H:字段限定／使用说明|I:官方英文定义／原文|J:来源依据
+A:EU-BATTERY-CATEGORY|B:官方TTL词表|C:electricVehicleBattery|D:电动汽车电池|E:EVB - Electric vehicle battery|F:https://repository.product-passport|G:$.batteryCategory|H:字段只允许的子集以主表及源Schema／SHACL为准；传输使用完整U|I:|J:product/batteries/1.0.0/vocabs/batt
+A:EU-BATTERY-CATEGORY|B:官方TTL词表|C:industrialBattery|D:工业电池|E:IND - Industrial battery >2kWh|F:https://repository.product-passport|G:$.batteryCategory|H:字段只允许的子集以主表及源Schema／SHACL为准；传输使用完整U|I:|J:product/batteries/1.0.0/vocabs/batt
+formula 0 comments 0 links 5 print 
+规则与映射 733 14 Freeze E2 filter A1:N733 tables [] dv 0 conditional 0 zoom 80
+merges  0 hidden visible rows [(76.0, 732), (42.0, 1)]
+col dims A=18.0 B=15.0 C=37.0 D=13.0 E=65.0 F=24.0 G=25.0 H=86.0 I:14=90.0*
+A:记录类型|B:规则ID|C:工程字段／语义节点|D:电池分类|E:官方JSON路径|F:JSON类型|G:Schema required|H:业务／组合／存在条件|I:数量／格式／结构约束|J:单位与枚举依据|K:官方英文定义／说明|L:来源与版本|M:3.4源行|N:主表定位
+A:填表说明|B:INFO-01|C:版本|D:|E:|F:|G:|H:v4.0字段来源核对版；2026-11-02T19:08:11+08:|I:|J:|K:|L:工程化v4.0整理规则|M:|N:
+A:填表说明|B:INFO-02|C:来源|D:|E:|F:|G:|H:参考《电池护照模型V3.4 260918》工程化3.4的121条业务记|I:|J:|K:|L:https://alidocs.dingtalk.com/i/node|M:|N:
+formula 0 comments 0 links 0 print 
+v3.4变更对照 182 21 Freeze F2 filter A1:U182 tables [] dv 0 conditional 0 zoom 80
+merges  0 hidden visible rows [(76.0, 181), (42.0, 1)]
+col dims A=12.0 B=42.0 C=38.0 D=25.0 E=31.0 F=30.0 G=24.0 H=26.0 I=30.0 J=32.0 K=45.0 L:19=30.0* T=80.0 U=115.0
+A:3.4源行|B:v3.4工程字段原文|C:v4工程化字段|D:v4主表定位|E:处理类型|F:旧电池分类|G:v4电池分类|H:旧必填|I:v4必填|J:旧披露权限|K:v4披露权限|L:旧数据格式|M:v4数据格式|N:旧单位|O:v4单位|P:旧枚举项|Q:v4枚举项|R:旧动静态|S:v4动静态|T:官方路径／候选路径|U:变更说明与待确认项
+A:2|B:电池护照架构版本 dppSchemaVersion DPP Schem|C:dppSchemaVersion|D:第2行|E:旧表保留待确认|F:EV/LMT/IND/无BMS的IND|G:EV / LMT / IND|H:M|I:EV / LMT / IND：M|J:Public|K:EV / LMT / IND：PUB|L:string|M:EV / LMT / IND：string|N:/|O:EV / LMT / IND：—（旧表未列单位）|P:/|Q:EV / LMT / IND：无（旧表未列枚举）|R:Static|S:EV / LMT / IND：Static|T:待映射|U:当前语义包未找到可直接确认的对应字段；保留3.4业务项，待补充来源或工
+A:3|B:电池护照状态 dppStatus DPP Status|C:internalDppStatus|D:第3行|E:旧表保留待确认|F:EV/LMT/IND/无BMS的IND|G:EV / LMT / IND|H:M|I:EV / LMT / IND：M|J:Public|K:EV / LMT / IND：待确认|L:enum|M:EV / LMT / IND：string（枚举）|N:/|O:EV / LMT / IND：—（旧表未列单位）|P:已激活: active 已归档: archived 已失效:inact|Q:EV / LMT / IND：已激活: active 已归档: arc|R:Static|S:EV / LMT / IND：Static|T:待映射|U:3.4五种业务状态与当前语义包两种有效性状态含义不同；建议用inter
+formula 0 comments 0 links 121 print 
+字段来源核对 200 18 Freeze F198 filter A1:R200 tables [] dv 0 conditional 0 zoom None
+merges  0 hidden visible rows [(76.0, 199), (42.0, 1)]
+col dims A=12.0 B=28.0 C:4=40.0 E=36.0 F=26.0 G=38.0 H=18.0 I=45.0 J=13.0 K:12=22.0 M=24.0 N=75.0 O=110.0 P=65.0 Q=110.0 R=18.0
+A:字段ID|B:数据项名称|C:修订前工程名|D:核对后工程名|E:官方语义字段|F:核对分类|G:命名来源|H:电池分类|I:3.4原机器字段名|J:3.4源行|K:原名是否为官方JSON属性|L:原名是否为SKOS notation|M:是否本稿补名或更名|N:官方JSON路径／候选|O:官方定义出处|P:结论与处理|Q:核对说明|R:主表位置
+A:V4-0001|B:电池护照架构版本|C:dppSchemaVersion|D:dppSchemaVersion|E:—（本快照未确认官方对应）|F:未确认语义对应|G:3.4原有工程名；未确认语义对应|H:EV / LMT / IND|I:dppSchemaVersion|J:2|K:否|L:否|M:否|N:待映射|O:|P:保留旧工程项；候选关系不是已确认映射|Q:名称来自3.4业务表；在本地语义快照的JSON属性和SKOS nota|R:第2行
+A:V4-0002|B:电池护照状态|C:internalDppStatus|D:internalDppStatus|E:—（本快照未确认官方对应）|F:未确认语义对应|G:本稿更名，保留3.4业务项|H:EV / LMT / IND|I:dppStatus|J:3|K:否|L:否|M:是|N:待映射|O:|P:保留旧工程项；候选关系不是已确认映射|Q:3.4原名dppStatus由本稿更名为internalDppStat|R:第3行
+formula 0 comments 1 links 199 print 

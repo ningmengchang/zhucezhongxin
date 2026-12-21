@@ -1,0 +1,71 @@
+欧盟电池护照 2.0.0  |  Apifox 导入说明
+整理日期  2026-12-20
+
+一、按电池类别选一个文件
+
+内部建模时，直接选本目录下的 .schema.json。每份文件都包含完整的嵌套结构，无需另外导入 Core、Batteries 或子类文件。
+
+电池类别           文件名                                    顶层字段    必填
+电动汽车 EVB       EVBatteryPassport_2.0.0.schema.json            63       50
+轻型交通工具 LMT   LMTBatteryPassport_2.0.0.schema.json           66       49
+工业电池 IND       INDBatteryPassport_2.0.0.schema.json           66       36
+
+全量模型将四个权限视图的字段放在同一层，合并 required，同名字段只记一次。请勿直接把全量模型作为公开响应或欧盟注册中心的注册请求体。
+
+二、在 Apifox 中新建数据模型
+
+1. 进入“接口管理”下的“数据模型”，新建模型。例如 EVBatteryPassportV2。
+2. 点击“通过 JSON 等生成”，选择“JSON Schema”。用文本编辑器打开所选 .schema.json，复制全部内容，粘贴后应用并保存。
+3. 展开模型，顶层应能看到 digitalProductPassportId、uniqueProductIdentifier、lastUpdated 等业务字段。如果出现 type、properties、required，说明选成了 JSON/XML 样例模式，请重新选择 JSON Schema。
+4. 用“官方样例”目录下的对应文件测试接口。EV 全量样例为 batteries-evb.json，EV 公开样例为 pub-batteries-evb.json。样例省略了部分选填字段，不建议用样例反推模型。
+
+如需一次导入三类全量模型，可在“项目设置 → 导入数据 → OpenAPI/Swagger”中选择“批量导入/BatteryPassports_2.0.0.openapi.json”。文件采用 OpenAPI 3.1，仅包含三个数据模型，接口数为 0。确认预览中能看到三个模型再导入。如果客户端隐藏未被接口引用的模型，按上面的步骤单独导入即可。
+
+三、按权限返回数据
+
+“分视图”内每类电池各有 4 份独立模型。按返回内容选择，权限判定仍由业务系统负责。
+PUB    公开信息。
+RES1   有合法权益的人员、公告机构、成员国主管部门和欧委会可访问的受限信息。
+RES2   公告机构、成员国主管部门和欧委会可访问的合规测试报告信息。
+RES3   有合法权益的人员可访问的单件电池信息。
+
+模型             EVB          LMT          IND
+PUB             42 / 36      41 / 35      41 / 30
+RES1            10 / 5       10 / 5       10 / 5
+RES2             7 / 2        7 / 2        7 / 2
+RES3            22 / 10      26 / 10      26 / 2
+
+每格按“顶层字段数 / 必填数”列出。各视图均列出官方样例携带的 6 个核心字段，因此不能把四行的数字直接相加。受限视图中，原始 JSON Schema 未把 contentSpecificationIds 列入 required，但电池层 SHACL 要求提供产品及子类标识。这里将其补为必填，其余 5 个核心字段按样例列为可选。
+
+四、对接时建议先检查这几项
+
+• contentSpecificationIds 固定为 Core、电池、对应子类的三个 2.0.0 URI，顺序不限。每个标识只出现一次。
+• commercialWarrantyPeriod 在有商业质保时填写。24 个月写作 {"value":24,"unit":"month"}。expectedLifetimeYears 的单位是 year。两者的 value 均大于 0，允许小数。
+• batteryChemistry 是对象数组。value 为 otherChemistry 时必须提供 otherValue，其他情况禁止提供。
+• 电池型号和批次号成对提供。也可以只给序列号等其他识别要素。
+• 字段的“选填”仅表示未列入无条件必填清单。是否可以省略还需核对适用条件。例如新 EV 电池可暂缺 stateOfCertifiedEnergy。省略与传 null 意义不同。
+• 单位及词表值采用短代码。granularity 建议填 item，兼容官方 EV 样例的 Item。
+• 视图标记 CORE 代表通用字段。V5 #编号指向《Digital Batteries Passport - data point by category》的数据点。
+
+五、模型范围与验证
+
+本包是适合 Apifox 的工程整理版。依据欧委会 2.0.0 的 JSON Schema 展开引用、合并继承、保留结构和条件校验，移除非标准 errorMessage 扩展，补入中文说明、词表、计量单位、部分 SHACL 规则和指南中的适用条件。使用 JSON Schema Draft 2020-12。
+
+为便于发现旧字段或串用视图，整理版封闭了顶层字段，并锁定三层规范标识与短代码的写法。voluntaryData 按 V5 第 72 项作为可扩展对象。原始 JSON Schema 对这些内容的限制较宽。Apifox 校验不能替代完整的 JSON-LD、SHACL 校验或注册中心的审核。
+
+15 份独立模型均通过 Python jsonschema 和 JavaScript Ajv 8（严格模式）的离线校验。两套校验器对 2,479 个用例给出一致结果，包括欧委会的 15 份原始样例。批量文件另通过 OpenAPI 3.1 规范校验。未在实际 Apifox 项目中保存或回读模型。导入后建议在源码中复核 dependentRequired、if/then/else 等条件规则。
+
+六、来源与许可
+
+欧委会 DPP Registry – Semantic Data Artifacts，2026-12-18 资源页
+https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/resources-documentation_en
+欧委会语义仓库 2.0.0 发布说明
+https://repository.product-passport.ec.europa.eu/semantics/README.md
+Apifox 通过 JSON 等生成
+https://docs.apifox.com/generate-from-json
+Apifox 导入 OpenAPI / Swagger
+https://docs.apifox.com/import-openapi-swagger
+
+原始语义资源及样例 © European Union, 2026，CC BY 4.0。改动见第五节。完整许可与第三方说明见“来源许可”目录。
+欧委会原始压缩包 SHA-256  b909056e9f54c06929662963573666a456eccca0421be63a367cc7ce24dd7648
+

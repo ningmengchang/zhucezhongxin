@@ -157,6 +157,15 @@ class HttpIntegrationTests(unittest.TestCase):
         self.assertIn('attachment', headers['Content-Disposition'])
         self.check_mock.assert_not_called()
 
+    def test_repository_json_evidence_is_downloadable_without_online_check(self):
+        original = b'{"inventory": {"fixture": "repository"}}'
+        digest = self.store.blob(original)
+        status, headers, body = self.request('GET', '/snapshots/' + digest + '.json')
+        self.assertEqual(status, 200)
+        self.assertEqual(body, original)
+        self.assertIn('attachment', headers['Content-Disposition'])
+        self.check_mock.assert_not_called()
+
 
 if __name__ == '__main__':
     unittest.main()

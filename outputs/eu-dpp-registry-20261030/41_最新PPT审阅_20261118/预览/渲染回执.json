@@ -1,0 +1,5 @@
+{
+  "returncode": 0,
+  "stdout": "convert /home/ningmengchang/Desktop/注册中心/outputs/eu-dpp-registry-20261030/41_最新PPT审阅_20261118/护照模型升级4.0_客户配合全环节细化版_20261118(1).pptx as a Impress document -> /home/ningmengchang/Desktop/注册中心/outputs/eu-dpp-registry-20261030/41_最新PPT审阅_20261118/预览/护照模型升级4.0_客户配合全环节细化版_20261118(1).pdf using filter : impress_pdf_Export\n",
+  "stderr": "Warning: failed to launch javaldx - java may not function correctly\n"
+}

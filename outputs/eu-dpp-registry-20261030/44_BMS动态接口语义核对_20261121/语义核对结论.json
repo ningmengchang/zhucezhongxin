@@ -1,0 +1,108 @@
+{
+  "conclusion": "已覆盖BMS字段的结构及示例基本对齐官方1.0.0；作为严格语义验证合同仍有差异，不可据接口接收成功宣称完整护照语义通过。",
+  "reviewed_source": {
+    "source_node": "mExel2BLV5BE7KQ1S7LPPzemJgk9rpMq",
+    "source_url": "https://alidocs.dingtalk.com/i/nodes/mExel2BLV5BE7KQ1S7LPPzemJgk9rpMq",
+    "message_time": "2026-11-21 12:28:09",
+    "filename": "BMS动态数据接口 按电池类型.html",
+    "size": 3302445,
+    "md5_base64": "/a0GAwZqmcHsHc/5KDNo2g==",
+    "sha256": "d16532564e0b09ecc7ed3d14f23bac018d07de91cff6d81d75f37f097061c637",
+    "source_checksum_verified": true
+  },
+  "scope": "官方语义模型1.0.0；本接口定义的BMS健康状态和使用数据子集；静态文档与离线校验。",
+  "validation": {
+    "request_example_count": 4,
+    "official_field_subschema_checks": 31,
+    "passed": 31,
+    "live_server_tested": false,
+    "full_passport_shacl_validation_performed": false
+  },
+  "findings": [
+    {
+      "id": "F01",
+      "priority": "需明确接口边界",
+      "kind": "范围说明",
+      "topic": "完整RES3字段覆盖",
+      "evidence": "当前BMS接口没有ratedCapacity、capacityFade、powerCapability、powerFade、internalResistance、internalResistanceIncrease、expectedLifetimeCyclesRest、expectedLifetimeYears；也无batteryStatus及两项往返能效字段。",
+      "impact": "可以定位为健康状态及使用数据采集子集；若要由本接口覆盖全部RES3则不足。缺失字段不必每次由BMS推送，但最终护照应有其他维护来源。",
+      "recommendation": "列出本接口覆盖范围、其他接口/模块的维护责任及最终护照组装校验位置。",
+      "source": "res3-evb.schema.json required；res3-lmt.schema.json required；res3-batteries.schema.json required"
+    },
+    {
+      "id": "F02",
+      "priority": "高",
+      "kind": "入站与完整护照约束差异",
+      "topic": "LMT四项可取得时省略",
+      "evidence": "文档允许remainingPowerCapability、remainingRoundTripEfficiency、selfDischargingRateSet、ohmicResistance确实不可取得时省略；官方LMT JSON required及SHACL minCount 1仍要求它们。",
+      "impact": "业务词表存在where possible措辞，但当前1.0.0机器约束未给出同等缺省豁免。API接收成功不等于完整护照能通过官方校验。",
+      "recommendation": "采集可暂缺与最终发布校验分开；明确数据补齐或适用性确认机制，不编造0值，不承诺缺省即可通过模型。",
+      "source": "product/batteries/subgroup/lmt/1.0.0/schemas/res3-lmt.schema.json:123；shapes/res3-lmt-shapes.ttl:159/174/189/216"
+    },
+    {
+      "id": "F03",
+      "priority": "高",
+      "kind": "语义校验待落实",
+      "topic": "单位URI、词表及类别适用性",
+      "evidence": "所有unit均仅检查URI前缀和字符格式；静态Schema也不检查systemSn归属类别。离线反例remainingCapacity.unit=#watt可通过本接口Schema；EV记录可携带remainingCapacity。",
+      "impact": "官方通用JSON Schema本身也只检查单位URI形式，但SHACL限定具体单位及类别禁用字段。不能只依赖通用格式检查宣称语义通过。",
+      "recommendation": "按字段配置允许单位/词表；服务端按systemSn关联的类别及工业场景执行适用性检查，或在最终组装后进行相应SHACL校验。",
+      "source": "res3-lmt-shapes.ttl:141—154；res3-evb-shapes.ttl:149—176"
+    },
+    {
+      "id": "F04",
+      "priority": "中",
+      "kind": "与官方JSON约束明确差异",
+      "topic": "stateOfChargeHistogram.items",
+      "evidence": "本接口没有官方SOC items的unevaluatedProperties:false。给SOC直方图对象加unrecognisedField，接口Schema通过，官方对应字段Schema拒绝。",
+      "impact": "已提供字段的子结构约束仍有漏项，不能说与官方字段约束完全等价。",
+      "recommendation": "在兼容的Schema版本中补齐SOC直方图对象的额外属性限制；若使用OAS3.0，按其支持方式表达。",
+      "source": "product/batteries/1.0.0/schemas/res3-batteries.schema.json /properties/stateOfChargeHistogram/items"
+    },
+    {
+      "id": "F05",
+      "priority": "高",
+      "kind": "OpenAPI规范兼容性",
+      "topic": "openapi=3.0.1与新版Schema关键词混用",
+      "evidence": "文档声明OpenAPI 3.0.1，却使用propertyNames及unevaluatedProperties；这些不属于OAS3.0.1支持的Schema关键词。",
+      "impact": "文档能够在浏览器展示并不证明导入器、代码生成器或实际校验器会执行这些约束；可能拒绝或忽略，具体行为依赖工具。",
+      "recommendation": "统一OpenAPI与JSON Schema版本，或保留3.0.1并重写相应约束；确认实际使用的校验器和工具支持。",
+      "source": "接口OpenAPI.json /openapi；OAS3.0.1 §4.7.24.1 https://spec.openapis.org/oas/v3.0.1.html#schema-object"
+    },
+    {
+      "id": "F06",
+      "priority": "中",
+      "kind": "语义校验待落实",
+      "topic": "negativeEvents多语言值类型",
+      "evidence": "negativeEvents只限制对象属性名形式和至少一个属性，没有约束每种语言对应的值必须为字符串。{\"en-GB\":123}可通过接口Schema。",
+      "impact": "这一宽松点在官方common.multiLanguage JSON Schema中也存在；官方SHACL的rdf:langString更严格，不应误称仅接口与官方JSON结构不同。",
+      "recommendation": "为采集接口明确语言值为string，并在语义层执行语言文本约束。",
+      "source": "core/1.0.0/schemas/common.schema.json $defs.multiLanguage；res3-batteries-shapes.ttl negativeEvents"
+    },
+    {
+      "id": "F07",
+      "priority": "需明确接口边界",
+      "kind": "增量接收与发布校验",
+      "topic": "BmsRecord.required只有systemSn",
+      "evidence": "文档明确只强制传输字段存在。只提供systemSn、不含任何BMS指标的记录可通过文档Schema。",
+      "impact": "可作为增量/分批采集设计，但需要说明缺省字段是否保留原值、是否清空，以及何处执行完整性校验；本次未验证真实服务端行为。",
+      "recommendation": "明确更新与覆盖规则，在护照组装/发布时按类别验证完整快照，而非强制每条增量消息都携带全部护照字段。",
+      "source": "接口OpenAPI.json /components/schemas/BmsRecord/required；API info.description"
+    },
+    {
+      "id": "F08",
+      "priority": "中",
+      "kind": "业务含义表述偏窄",
+      "topic": "negativeEvents中文含义",
+      "evidence": "接口将negativeEvents称为事故信息及多语言事故描述；官方词表定义为Negative events, such as accidents。",
+      "impact": "事故是负面事件的示例，不应将该字段收集范围仅限为事故。",
+      "recommendation": "中文统一为负面事件（如事故），保留多语言文本表达。",
+      "source": "product/batteries/1.0.0/vocabs/battery-vocabulary.ttl:1083"
+    }
+  ],
+  "boundary": [
+    "bcInfo/itData/systemSn是内部传输封装，不要求与欧盟完整护照相同。",
+    "初始internalCellResistance/internalPackResistance属于PUB，不因本动态接口未定义它们而判错。",
+    "动态接口未覆盖全部RES3可属合理分工，但需明确其余字段的数据来源。"
+  ]
+}

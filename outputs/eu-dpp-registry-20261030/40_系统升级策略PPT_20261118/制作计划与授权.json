@@ -1,0 +1,33 @@
+{
+  "authorization": "用户明确要求再补充一页，并提供五步策略；沿用此前授权的可编辑表格及酌情分页。",
+  "source": "../39_注册展示交互割接细化PPT_20261118/护照模型升级4.0_客户配合全环节细化版_20261118.pptx",
+  "output_roster": [
+    {
+      "output_pages": "1–20",
+      "source_pages": "1–20",
+      "action": "referenced",
+      "reason": "保留已有页面"
+    },
+    {
+      "output_page": 21,
+      "source_slide": 20,
+      "svg": "system_upgrade_strategy.svg",
+      "action": "new copy",
+      "reason": "数据割接策略后增加五步升级策略"
+    },
+    {
+      "output_page": 22,
+      "source_slide": 21,
+      "action": "referenced",
+      "reason": "原客户配合事项顺延"
+    }
+  ],
+  "content_source": "本轮用户全部五步原文及SaaS/私有化适用范围",
+  "modules": {
+    "notes": "preserve",
+    "narration": "off",
+    "transitions": "preserve",
+    "object_animation": "preserve",
+    "native_tables": "on"
+  }
+}

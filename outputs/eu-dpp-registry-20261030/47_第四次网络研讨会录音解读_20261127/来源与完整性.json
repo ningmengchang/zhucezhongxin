@@ -1,0 +1,20 @@
+{
+  "taskUuid": "76327569643535303639363437345f363231303734383536365f32",
+  "title": "1126第四次网络研讨会",
+  "url": "https://shanji.dingtalk.com/app/transcribes/76327569643535303639363437345f363231303734383536365f32",
+  "group": "Futris部门群",
+  "sharedBy": "孔瑞霞",
+  "shareTimes": [
+    "2026-11-26 23:00:52 Asia/Shanghai",
+    "2026-11-26 23:14:22 Asia/Shanghai"
+  ],
+  "heKaiInstructionTime": "2026-11-26 23:37:56 Asia/Shanghai",
+  "durationMs": 5377724,
+  "pages": 3,
+  "paragraphs": 294,
+  "firstStartMs": 200,
+  "lastEndMs": 5368410,
+  "explicitCompleteFlagAvailable": false,
+  "paginationStopReason": "第3页未返回hasNext/nextToken；读取至闭幕发言。未将省略标志冒充显式complete=true。",
+  "source": "钉钉听记ASR逐字稿；发言人名称未独立核实；未直接播放音频"
+}

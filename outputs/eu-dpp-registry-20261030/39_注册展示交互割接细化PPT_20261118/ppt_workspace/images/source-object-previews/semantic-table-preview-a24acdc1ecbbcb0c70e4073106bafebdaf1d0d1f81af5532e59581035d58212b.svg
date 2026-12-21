@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="1280" height="720" viewBox="0 0 1280 720"><g id="shape-6" data-pptx-object="graphic-frame" data-pptx-frame="38 158 1204 470" data-pptx-import-source="pptx" data-pptx-replace-with="table" data-pptx-native-authority="json" data-pptx-semantic-object="table">
+<rect x="38" y="158" width="325" height="52" fill="#2D638D" />
+<rect x="363" y="158" width="879" height="52" fill="#2D638D" />
+<rect x="38" y="210" width="325" height="118" fill="#F1F6FB" />
+<rect x="363" y="210" width="879" height="118" fill="#FFFFFF" />
+<rect x="38" y="328" width="325" height="92" fill="#F1F6FB" />
+<rect x="363" y="328" width="879" height="92" fill="#FFFFFF" />
+<rect x="38" y="420" width="325" height="104" fill="#F1F6FB" />
+<rect x="363" y="420" width="879" height="104" fill="#FFFFFF" />
+<rect x="38" y="524" width="325" height="104" fill="#F1F6FB" />
+<rect x="363" y="524" width="879" height="104" fill="#FFFFFF" />
+<text x="52" y="187.33333333" text-anchor="start" xml:space="preserve" font-family="&quot;Microsoft YaHei&quot;, sans-serif" font-size="22" fill="#FFFFFF" font-weight="bold" data-pptx-text-baseline="metrics-v1">实施环节</text>
+<text x="377" y="187.33333333" text-anchor="start" xml:space="preserve" font-family="&quot;Microsoft YaHei&quot;, sans-serif" font-size="22" fill="#FFFFFF" font-weight="bold" data-pptx-text-baseline="metrics-v1">项目清单</text>
+<text x="52" y="239.33333333" text-anchor="start" xml:space="preserve" font-family="&quot;Microsoft YaHei&quot;, sans-serif" font-size="22" fill="#234C6D" font-weight="bold" data-pptx-text-baseline="metrics-v1">02  护照注册</text>
+<text x="377" y="239.33333333" text-anchor="start" xml:space="preserve" font-family="&quot;Microsoft YaHei&quot;, sans-serif" font-size="22" fill="#243447" data-pptx-text-baseline="metrics-v1"><tspan>注册模块、自动化逻辑</tspan><tspan x="377" dy="26.4">Token逻辑、EU Registry凭证管理</tspan></text>
+<text x="52" y="357.33333333" text-anchor="start" xml:space="preserve" font-family="&quot;Microsoft YaHei&quot;, sans-serif" font-size="22" fill="#234C6D" font-weight="bold" data-pptx-text-baseline="metrics-v1">03  数据展示环节</text>
+<text x="377" y="357.33333333" text-anchor="start" xml:space="preserve" font-family="&quot;Microsoft YaHei&quot;, sans-serif" font-size="22" fill="#243447" data-pptx-text-baseline="metrics-v1">二维码展示页改动</text>
+<text x="52" y="449.33333333" text-anchor="start" xml:space="preserve" font-family="&quot;Microsoft YaHei&quot;, sans-serif" font-size="22" fill="#234C6D" font-weight="bold" data-pptx-text-baseline="metrics-v1">04  欧盟注册中心交互</text>
+<text x="377" y="449.33333333" text-anchor="start" xml:space="preserve" font-family="&quot;Microsoft YaHei&quot;, sans-serif" font-size="22" fill="#243447" data-pptx-text-baseline="metrics-v1">语义模型1.0转换逻辑、JTC24接口改动</text>
+<text x="52" y="553.33333333" text-anchor="start" xml:space="preserve" font-family="&quot;Microsoft YaHei&quot;, sans-serif" font-size="22" fill="#234C6D" font-weight="bold" data-pptx-text-baseline="metrics-v1">05  数据割接策略</text>
+<text x="377" y="553.33333333" text-anchor="start" xml:space="preserve" font-family="&quot;Microsoft YaHei&quot;, sans-serif" font-size="22" fill="#243447" data-pptx-text-baseline="metrics-v1">手动补数据、系统割接方案</text>
+<line x1="38" y1="158" x2="363" y2="158" stroke-width="1" stroke="#D5E0EC" />
+<line x1="363" y1="158" x2="363" y2="210" stroke-width="1" stroke="#D5E0EC" />
+<line x1="38" y1="210" x2="363" y2="210" stroke-width="1" stroke="#D5E0EC" />
+<line x1="38" y1="158" x2="38" y2="210" stroke-width="1" stroke="#D5E0EC" />
+<line x1="363" y1="158" x2="1242" y2="158" stroke-width="1" stroke="#D5E0EC" />
+<line x1="1242" y1="158" x2="1242" y2="210" stroke-width="1" stroke="#D5E0EC" />
+<line x1="363" y1="210" x2="1242" y2="210" stroke-width="1" stroke="#D5E0EC" />
+<line x1="363" y1="158" x2="363" y2="210" stroke-width="1" stroke="#D5E0EC" />
+<line x1="38" y1="210" x2="363" y2="210" stroke-width="1" stroke="#D5E0EC" />
+<line x1="363" y1="210" x2="363" y2="328" stroke-width="1" stroke="#D5E0EC" />
+<line x1="38" y1="328" x2="363" y2="328" stroke-width="1" stroke="#D5E0EC" />
+<line x1="38" y1="210" x2="38" y2="328" stroke-width="1" stroke="#D5E0EC" />
+<line x1="363" y1="210" x2="1242" y2="210" stroke-width="1" stroke="#D5E0EC" />
+<line x1="1242" y1="210" x2="1242" y2="328" stroke-width="1" stroke="#D5E0EC" />
+<line x1="363" y1="328" x2="1242" y2="328" stroke-width="1" stroke="#D5E0EC" />
+<line x1="363" y1="210" x2="363" y2="328" stroke-width="1" stroke="#D5E0EC" />
+<line x1="38" y1="328" x2="363" y2="328" stroke-width="1" stroke="#D5E0EC" />
+<line x1="363" y1="328" x2="363" y2="420" stroke-width="1" stroke="#D5E0EC" />
+<line x1="38" y1="420" x2="363" y2="420" stroke-width="1" stroke="#D5E0EC" />
+<line x1="38" y1="328" x2="38" y2="420" stroke-width="1" stroke="#D5E0EC" />
+<line x1="363" y1="328" x2="1242" y2="328" stroke-width="1" stroke="#D5E0EC" />
+<line x1="1242" y1="328" x2="1242" y2="420" stroke-width="1" stroke="#D5E0EC" />
+<line x1="363" y1="420" x2="1242" y2="420" stroke-width="1" stroke="#D5E0EC" />
+<line x1="363" y1="328" x2="363" y2="420" stroke-width="1" stroke="#D5E0EC" />
+<line x1="38" y1="420" x2="363" y2="420" stroke-width="1" stroke="#D5E0EC" />
+<line x1="363" y1="420" x2="363" y2="524" stroke-width="1" stroke="#D5E0EC" />
+<line x1="38" y1="524" x2="363" y2="524" stroke-width="1" stroke="#D5E0EC" />
+<line x1="38" y1="420" x2="38" y2="524" stroke-width="1" stroke="#D5E0EC" />
+<line x1="363" y1="420" x2="1242" y2="420" stroke-width="1" stroke="#D5E0EC" />
+<line x1="1242" y1="420" x2="1242" y2="524" stroke-width="1" stroke="#D5E0EC" />
+<line x1="363" y1="524" x2="1242" y2="524" stroke-width="1" stroke="#D5E0EC" />
+<line x1="363" y1="420" x2="363" y2="524" stroke-width="1" stroke="#D5E0EC" />
+<line x1="38" y1="524" x2="363" y2="524" stroke-width="1" stroke="#D5E0EC" />
+<line x1="363" y1="524" x2="363" y2="628" stroke-width="1" stroke="#D5E0EC" />
+<line x1="38" y1="628" x2="363" y2="628" stroke-width="1" stroke="#D5E0EC" />
+<line x1="38" y1="524" x2="38" y2="628" stroke-width="1" stroke="#D5E0EC" />
+<line x1="363" y1="524" x2="1242" y2="524" stroke-width="1" stroke="#D5E0EC" />
+<line x1="1242" y1="524" x2="1242" y2="628" stroke-width="1" stroke="#D5E0EC" />
+<line x1="363" y1="628" x2="1242" y2="628" stroke-width="1" stroke="#D5E0EC" />
+<line x1="363" y1="524" x2="363" y2="628" stroke-width="1" stroke="#D5E0EC" />
+</g></svg>

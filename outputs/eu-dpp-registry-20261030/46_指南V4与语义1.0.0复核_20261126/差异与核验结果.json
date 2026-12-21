@@ -1,0 +1,375 @@
+{
+  "summary": {
+    "workbook": "指南V4与语义模型1.0.0_重点差异核对_20261126.xlsx",
+    "sheets": [
+      "版本与结论",
+      "V4的15项变更对照",
+      "工程化补充核对",
+      "JSON边界验证",
+      "来源与范围"
+    ],
+    "v4ChangedItemsChecked": 15,
+    "engineeringNotes": 9,
+    "jsonBoundaryCases": 9,
+    "jsonAssertionsPassed": true,
+    "baselineFilesChecked": [
+      {
+        "path": "product/batteries/1.0.0/schemas/pub-batteries.schema.json",
+        "sameAsOriginalZip": true
+      },
+      {
+        "path": "core/1.0.0/schemas/common.schema.json",
+        "sameAsOriginalZip": true
+      },
+      {
+        "path": "product/batteries/1.0.0/schemas/res3-batteries.schema.json",
+        "sameAsOriginalZip": true
+      },
+      {
+        "path": "core/1.0.0/schemas/core.schema.json",
+        "sameAsOriginalZip": true
+      },
+      {
+        "path": "product/batteries/1.0.0/vocabs/battery-chemistry.ttl",
+        "sameAsOriginalZip": true
+      },
+      {
+        "path": "product/batteries/1.0.0/vocabs/battery-vocabulary.ttl",
+        "sameAsOriginalZip": true
+      },
+      {
+        "path": "product/batteries/1.0.0/shapes/pub-batteries-shapes.ttl",
+        "sameAsOriginalZip": true
+      },
+      {
+        "path": "product/batteries/1.0.0/schemas/res1-batteries.schema.json",
+        "sameAsOriginalZip": true
+      },
+      {
+        "path": "product/batteries/1.0.0/schemas/res2-batteries.schema.json",
+        "sameAsOriginalZip": true
+      },
+      {
+        "path": "product/batteries/subgroup/ind/1.0.0/schemas/res3-ind.schema.json",
+        "sameAsOriginalZip": true
+      },
+      {
+        "path": "product/batteries/subgroup/lmt/1.0.0/schemas/res3-lmt.schema.json",
+        "sameAsOriginalZip": true
+      },
+      {
+        "path": "product/batteries/1.0.0/shapes/res3-batteries-shapes.ttl",
+        "sameAsOriginalZip": true
+      }
+    ],
+    "scope": "完整覆盖V4第4页声明的15个受影响数据点；补充9类工程化解释。不是全部71项的全量逐条一致性认证。",
+    "shaclEngineExecuted": false,
+    "liveRegistryValidationExecuted": false
+  },
+  "changedItems": [
+    [
+      8,
+      "制造地点",
+      "第5—6页",
+      "Town改为Locality；地点仍包含地区、国家/司法辖区信息。",
+      "manufacturingPlace.manufacturingCity / manufacturingRegion / manufacturingCountry",
+      "国家必填，城市或地区至少一个；城市/地区均为非空字符串。",
+      "名称/定义口径调整；现有字符串可记录具体地点，JSON字段名仍未改。",
+      "可调整界面字段说明；输出仍使用1.0.0原键名，不擅自新增locality。",
+      "product/batteries/1.0.0/schemas/pub-batteries.schema.json:150；battery-vocabulary.ttl:245"
+    ],
+    [
+      12,
+      "电池化学体系",
+      "第6页",
+      "受控代码表，并允许“其他＋自由文本”。",
+      "batteryChemistry",
+      "URI数组；官方词表10项；无other概念、无自由文本配套字段。",
+      "明确的表达缺口；伪造#other虽可能通过JSON正则，仍不满足SHACL词表成员规则。",
+      "业务系统可预留“其他说明”，与官方输出分开管理。现行1.0.0输出仍按已发布词表；其他化学体系的官方表达需取得澄清或新版结构。",
+      "product/batteries/1.0.0/schemas/pub-batteries.schema.json:206；product/batteries/1.0.0/vocabs/battery-chemistry.ttl:22；product/batteries/1.0.0/shapes/pub-batteries-shapes.ttl:152"
+    ],
+    [
+      17,
+      "碳足迹声明",
+      "第7页",
+      "2027-02-18实施时暂不填/展示；格式待后续实施法案明确。",
+      "1.0.0未提供对应数据项字段",
+      "所有18个JSON Schema的properties与电池词表中未提供该数据项。",
+      "适用时间澄清；1.0.0未提供对应独立字段，属于暂不填/展示项目，不能据此声称技术包新增或删除字段。",
+      "按指南列明的适用日期管理业务需求；不将这些项目增设为2027-02-18首批必填。后续结合适用法规和官方技术资源更新处理。",
+      "V4变更说明第4页；各数据项所在页；1.0.0全部schema/vocab检索"
+    ],
+    [
+      18,
+      "碳足迹标签",
+      "第7页",
+      "2027-02-18实施时暂不填/展示；格式待后续实施法案明确。",
+      "1.0.0未提供对应数据项字段",
+      "所有18个JSON Schema的properties与电池词表中未提供该数据项。",
+      "适用时间澄清；1.0.0未提供对应独立字段，属于暂不填/展示项目，不能据此声称技术包新增或删除字段。",
+      "按指南列明的适用日期管理业务需求；不将这些项目增设为2027-02-18首批必填。后续结合适用法规和官方技术资源更新处理。",
+      "V4变更说明第4页；各数据项所在页；1.0.0全部schema/vocab检索"
+    ],
+    [
+      19,
+      "负责任采购/尽职调查信息",
+      "第7页",
+      "2027-02-18实施时暂不填/展示；指南注明自2028-08-18要求。",
+      "1.0.0未提供对应数据项字段",
+      "所有18个JSON Schema的properties与电池词表中未提供该数据项。",
+      "适用时间澄清；1.0.0未提供对应独立字段，属于暂不填/展示项目，不能据此声称技术包新增或删除字段。",
+      "按指南列明的适用日期管理业务需求；不将这些项目增设为2027-02-18首批必填。后续结合适用法规和官方技术资源更新处理。",
+      "V4变更说明第4页；各数据项所在页；1.0.0全部schema/vocab检索"
+    ],
+    [
+      20,
+      "再生钴份额",
+      "第8页",
+      "2027-02-18实施时暂不填/展示；后续适用按Article 8。",
+      "1.0.0未提供对应数据项字段",
+      "所有18个JSON Schema的properties与电池词表中未提供该数据项。",
+      "适用时间澄清；1.0.0未提供对应独立字段，属于暂不填/展示项目，不能据此声称技术包新增或删除字段。",
+      "按指南列明的适用日期管理业务需求；不将这些项目增设为2027-02-18首批必填。后续结合适用法规和官方技术资源更新处理。",
+      "V4变更说明第4页；各数据项所在页；1.0.0全部schema/vocab检索"
+    ],
+    [
+      21,
+      "再生锂份额",
+      "第8页",
+      "2027-02-18实施时暂不填/展示；后续适用按Article 8。",
+      "1.0.0未提供对应数据项字段",
+      "所有18个JSON Schema的properties与电池词表中未提供该数据项。",
+      "适用时间澄清；1.0.0未提供对应独立字段，属于暂不填/展示项目，不能据此声称技术包新增或删除字段。",
+      "按指南列明的适用日期管理业务需求；不将这些项目增设为2027-02-18首批必填。后续结合适用法规和官方技术资源更新处理。",
+      "V4变更说明第4页；各数据项所在页；1.0.0全部schema/vocab检索"
+    ],
+    [
+      22,
+      "再生镍份额",
+      "第8页",
+      "2027-02-18实施时暂不填/展示；后续适用按Article 8。",
+      "1.0.0未提供对应数据项字段",
+      "所有18个JSON Schema的properties与电池词表中未提供该数据项。",
+      "适用时间澄清；1.0.0未提供对应独立字段，属于暂不填/展示项目，不能据此声称技术包新增或删除字段。",
+      "按指南列明的适用日期管理业务需求；不将这些项目增设为2027-02-18首批必填。后续结合适用法规和官方技术资源更新处理。",
+      "V4变更说明第4页；各数据项所在页；1.0.0全部schema/vocab检索"
+    ],
+    [
+      23,
+      "再生铅份额",
+      "第8页",
+      "2027-02-18实施时暂不填/展示；后续适用按Article 8。",
+      "1.0.0未提供对应数据项字段",
+      "所有18个JSON Schema的properties与电池词表中未提供该数据项。",
+      "适用时间澄清；1.0.0未提供对应独立字段，属于暂不填/展示项目，不能据此声称技术包新增或删除字段。",
+      "按指南列明的适用日期管理业务需求；不将这些项目增设为2027-02-18首批必填。后续结合适用法规和官方技术资源更新处理。",
+      "V4变更说明第4页；各数据项所在页；1.0.0全部schema/vocab检索"
+    ],
+    [
+      43,
+      "欧盟符合性声明",
+      "第12页",
+      "声明文档链接及对应完整性信息。指南未指定完整性算法或JSON键名。",
+      "euDeclarationOfConformity",
+      "单个relatedResource对象；仅contentType、url、resourceTitle、language；无integrity；禁止额外属性；SHACL最大基数1。",
+      "完整性信息存在结构缺口。文档链接已有字段，完整性信息尚无对应字段。",
+      "业务系统可预留完整性信息。官方1.0.0输出暂不能直接新增integrity或改数组；等待官方给出兼容结构。指南未规定算法、编码或JSON键名。",
+      "product/batteries/1.0.0/schemas/pub-batteries.schema.json:355；core/1.0.0/schemas/common.schema.json:15—35"
+    ],
+    [
+      45,
+      "使用说明",
+      "第12页",
+      "2027-02-18实施时暂不填/展示；指南说明适用规定等待Omnibus通过。",
+      "1.0.0未提供对应数据项字段",
+      "所有18个JSON Schema的properties与电池词表中未提供该数据项。",
+      "适用时间澄清；1.0.0未提供对应独立字段，属于暂不填/展示项目，不能据此声称技术包新增或删除字段。",
+      "按指南列明的适用日期管理业务需求；不将这些项目增设为2027-02-18首批必填。后续结合适用法规和官方技术资源更新处理。",
+      "V4变更说明第4页；各数据项所在页；1.0.0全部schema/vocab检索"
+    ],
+    [
+      47,
+      "零部件编号及备件来源",
+      "第12—13页",
+      "单个或多个文档链接及对应完整性信息。指南未指定完整性算法或JSON键名。",
+      "sparePartReplacementDetails",
+      "单个relatedResource对象；仅contentType、url、resourceTitle、language；无integrity；禁止额外属性；SHACL最大基数1。",
+      "完整性信息存在结构缺口。V4允许单个或多个文档，1.0.0只能直接表达一个资源，不能传数组；不是每项强制多文件。",
+      "业务系统可预留完整性信息和多附件。官方1.0.0输出暂不能直接新增integrity或改数组；等待官方给出兼容结构。指南未规定算法、编码或JSON键名。",
+      "product/batteries/1.0.0/schemas/res1-batteries.schema.json:13；core/1.0.0/schemas/common.schema.json:15—35"
+    ],
+    [
+      48,
+      "拆卸信息",
+      "第13页",
+      "单个或多个文档链接及对应完整性信息。指南未指定完整性算法或JSON键名。",
+      "dismantlingInformation",
+      "单个relatedResource对象；仅contentType、url、resourceTitle、language；无integrity；禁止额外属性；SHACL最大基数1。",
+      "完整性信息存在结构缺口。V4允许单个或多个文档，1.0.0只能直接表达一个资源，不能传数组；不是每项强制多文件。",
+      "业务系统可预留完整性信息和多附件。官方1.0.0输出暂不能直接新增integrity或改数组；等待官方给出兼容结构。指南未规定算法、编码或JSON键名。",
+      "product/batteries/1.0.0/schemas/res1-batteries.schema.json:19；core/1.0.0/schemas/common.schema.json:15—35"
+    ],
+    [
+      49,
+      "安全措施",
+      "第13页",
+      "单个或多个文档链接及对应完整性信息。指南未指定完整性算法或JSON键名。",
+      "safetyMeasures",
+      "单个relatedResource对象；仅contentType、url、resourceTitle、language；无integrity；禁止额外属性；SHACL最大基数1。",
+      "完整性信息存在结构缺口。V4允许单个或多个文档，1.0.0只能直接表达一个资源，不能传数组；不是每项强制多文件。",
+      "业务系统可预留完整性信息和多附件。官方1.0.0输出暂不能直接新增integrity或改数组；等待官方给出兼容结构。指南未规定算法、编码或JSON键名。",
+      "product/batteries/1.0.0/schemas/res1-batteries.schema.json:25；core/1.0.0/schemas/common.schema.json:15—35"
+    ],
+    [
+      50,
+      "合规测试报告结果",
+      "第13—14页",
+      "单个或多个文档链接及对应完整性信息。指南未指定完整性算法或JSON键名。",
+      "complianceTestReportResults",
+      "单个relatedResource对象；仅contentType、url、resourceTitle、language；无integrity；禁止额外属性；SHACL最大基数1。",
+      "完整性信息存在结构缺口。V4允许单个或多个文档，1.0.0只能直接表达一个资源，不能传数组；不是每项强制多文件。",
+      "业务系统可预留完整性信息和多附件。官方1.0.0输出暂不能直接新增integrity或改数组；等待官方给出兼容结构。指南未规定算法、编码或JSON键名。",
+      "product/batteries/1.0.0/schemas/res2-batteries.schema.json:7；core/1.0.0/schemas/common.schema.json:15—35"
+    ]
+  ],
+  "engineeringNotes": [
+    [
+      "版本关系",
+      "封面及第3—4页",
+      "业务指南V4与语义模型1.0.0采用独立版本；指南V4不等于语义4.0。",
+      "已下载的官网现行语义ZIP与2026-10-30基线包逐字节一致。",
+      "未观察到此次指南发布同步改变语义包；不代表未来资源不会再更新。",
+      "官网现行文件核验.json"
+    ],
+    [
+      "业务项数与字段数",
+      "第5—18页，第1—71项",
+      "指南列71个业务数据点；语义还包含通用技术元数据。",
+      "Core额外定义digitalProductPassportId、granularity、dppStatus、lastUpdate、contentSpecificationIds并列为必填；UPI对应指南第1项。",
+      "工程化模型不能只按71个业务条目逐行照搬；需要保留Core技术字段。",
+      "core/1.0.0/schemas/core.schema.json:8；required:43"
+    ],
+    [
+      "充放电循环次数",
+      "第17页，第68项",
+      "指南将充放电循环次数合为一个业务项，并概括为number。",
+      "numberOfChargingCycles、numberOfDischargingCycles分别为非负整数数组；没有多元素时间轴或按日历史定义。",
+      "按官方数组类型对接；单元素累计值可作为本系统接口约定，不能说是官方规定maxItems=1。",
+      "product/batteries/1.0.0/schemas/res3-batteries.schema.json:28、38"
+    ],
+    [
+      "SOC及环境直方图",
+      "第17—18页，第70—71项",
+      "指南已明确使用histogram，语义进一步规定工程结构。",
+      "SOC为histogram数组；common.histogram包含binRangeUnit、binValueUnit、bin，以及lowerBound/upperBound/binValue。",
+      "分别处理横轴范围单位和分箱值单位；SOC横轴为百分比，不代表柱值必然也是百分比。",
+      "product/batteries/1.0.0/schemas/res3-batteries.schema.json:54、88；core/1.0.0/schemas/common.schema.json:99"
+    ],
+    [
+      "开始使用后的条件校验",
+      "第17—18页，第68—71项",
+      "指南说明电池开始使用即适用。",
+      "res3-batteries的required仅batteryStatus；循环/事件/环境/SOC非无条件required，SHACL对应minCount为0。",
+      "需应用层结合是否开始使用等状态补充业务校验；不能将Schema通过当成业务适用条件全部满足。",
+      "product/batteries/1.0.0/schemas/res3-batteries.schema.json:100；product/batteries/1.0.0/shapes/res3-batteries-shapes.ttl:79、120"
+    ],
+    [
+      "工业电池的条件适用",
+      "第14—17页，第51—66项",
+      "工业电池有可充电、固定式储能且配BMS等不同适用条件。",
+      "res3-ind定义相关字段，但未根据这些业务条件提供对应的if/then必填逻辑。",
+      "在业务层建立电池子类型与适用条件规则；不能将所有IND相关字段一律必填或一律可选。",
+      "product/batteries/subgroup/ind/1.0.0/schemas/res3-ind.schema.json:9"
+    ],
+    [
+      "动态不等于持续遥测",
+      "第18页，备注A",
+      "第51—60项动态维度是电池状态改变（如再用途、再制造）时参数可能需要更新。",
+      "与语义词汇中的动态说明一致，没有在此定义全部字段的固定刷新频率。",
+      "区分状态变化更新与持续BMS遥测；本指南不能作为“全部实时刷新”的依据。",
+      "product/batteries/1.0.0/vocabs/battery-vocabulary.ttl:827"
+    ],
+    [
+      "LMT where possible措辞",
+      "第16—17页，第63—66项",
+      "名称含where possible，但LMT列同时明确Mandatory。",
+      "res3-lmt的required包含remainingPowerCapability、remainingRoundTripEfficiency、selfDischargingRateSet、ohmicResistance。",
+      "按现行技术文件保留必填校验；不能仅凭where possible就认定技术接口允许省略。确有无法取得的情况应请求官方澄清。",
+      "product/batteries/subgroup/lmt/1.0.0/schemas/res3-lmt.schema.json:123"
+    ],
+    [
+      "披露权限",
+      "第12—18页，第43、47—71项",
+      "43公开，47—49受限于合法利益相关方/NB/成员国主管机关/欧委会，50进一步受限，51—71为个体电池RES3信息。",
+      "对应PUB、RES1、RES2、RES3文件组织；本次核对所涉及字段的权限分组一致。",
+      "沿用各组访问控制，不能因准备扫码展示就把RES3改为公开。未对全部71项作独立逐项认证。",
+      "product/batteries/1.0.0/schemas/res1-batteries.schema.json:4；res2-batteries.schema.json:4；product/batteries/1.0.0/schemas/res3-batteries.schema.json:4"
+    ]
+  ],
+  "tests": [
+    [
+      "现行单文件对象",
+      "{\"url\": \"https://example.com/report.pdf\", \"contentType\": \"application/pdf\"}",
+      "通过",
+      "符合预期",
+      "JSON Schema通过"
+    ],
+    [
+      "单文件对象直接新增integrity",
+      "{\"url\": \"https://example.com/report.pdf\", \"contentType\": \"application/pdf\", \"integrity\": \"example-integrity-value\"}",
+      "不通过",
+      "符合预期",
+      "Additional properties are not allowed ('integrity' was unexpected)"
+    ],
+    [
+      "单文件对象直接替换为数组",
+      "[{\"url\": \"https://example.com/report.pdf\", \"contentType\": \"application/pdf\"}]",
+      "不通过",
+      "符合预期",
+      "[{'url': 'https://example.com/report.pdf', 'contentType': 'application/pdf'}] is not of type 'object'"
+    ],
+    [
+      "化学体系直接填写自由文本",
+      "[\"Other chemistry\"]",
+      "不通过",
+      "符合预期",
+      "'Other chemistry' does not match '^https://repository.product-passport.ec.europa.eu/product/batteries/vocabs/battery-chemistry#[a-zA-Z]+$'"
+    ],
+    [
+      "伪造other URI仅检查JSON正则",
+      "[\"https://repository.product-passport.ec.europa.eu/product/batteries/vocabs/battery-chemistry#other\"]",
+      "通过",
+      "符合预期",
+      "JSON Schema通过；但官方词表无other，按原始SHACL成员规则不满足语义约束（未运行SHACL引擎）。"
+    ],
+    [
+      "用现有City字段记录具体地点",
+      "{\"manufacturingCity\": \"Lingang\", \"manufacturingCountry\": \"CHN\"}",
+      "通过",
+      "符合预期",
+      "JSON Schema通过"
+    ],
+    [
+      "制造地点直接新增locality键",
+      "{\"manufacturingCity\": \"Lingang\", \"manufacturingCountry\": \"CHN\", \"locality\": \"Lingang\"}",
+      "不通过",
+      "符合预期",
+      "Additional properties are not allowed ('locality' was unexpected)"
+    ],
+    [
+      "循环次数使用非负整数数组",
+      "[120]",
+      "通过",
+      "符合预期",
+      "JSON Schema通过"
+    ],
+    [
+      "循环次数使用单个整数",
+      "120",
+      "不通过",
+      "符合预期",
+      "120 is not of type 'array'"
+    ]
+  ]
+}

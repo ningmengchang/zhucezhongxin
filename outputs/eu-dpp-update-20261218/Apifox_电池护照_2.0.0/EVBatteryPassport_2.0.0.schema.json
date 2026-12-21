@@ -1,0 +1,1160 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "title": "EV 电动汽车电池护照 全量 2.0.0",
+  "$comment": "Adapted from © European Union 2026, DPP Semantics 2.0.0, https://repository.product-passport.ec.europa.eu/semantics/README.md – https://creativecommons.org/licenses/by/4.0/",
+  "description": "EV 2.0.0，63 个顶层字段，50 个必填。四视图合并，仅用于内部建模。锁定三层版本与顶层字段，补充词表和单位。改编自 © European Union 2026，CC BY 4.0。",
+  "properties": {
+    "digitalProductPassportId": {"type":"string","title":"电池护照唯一标识符","description":"CORE · 必填。护照本身的标识，与产品 UPI 分开维护。"},
+    "uniqueProductIdentifier": {
+      "type": "string",
+      "format": "uri",
+      "minLength": 8,
+      "pattern": "^[A-Za-z][A-Za-z0-9+.-]*:[^\\s]+$",
+      "title": "唯一产品标识符（UPI）",
+      "description": "CORE · 必填 · V5 #1。至少 8 个字符的 URI，不能含空格。可用 HTTPS 地址或 URN。",
+      "examples": ["https://www.example.org/1234545"]
+    },
+    "granularity": {
+      "type": "string",
+      "pattern": "^[Ii][Tt][Ee][Mm]$",
+      "title": "护照粒度",
+      "description": "CORE · 必填。单件级，建议使用 item。兼容官方 EV 样例中的 Item。",
+      "examples": ["item"]
+    },
+    "dppStatus": {
+      "type": "string",
+      "enum": ["validStatus","invalidStatus"],
+      "title": "电池护照状态",
+      "description": "CORE · 必填。validStatus 表示有效，invalidStatus 表示无效。",
+      "examples": ["validStatus"]
+    },
+    "lastUpdated": {
+      "type": "string",
+      "format": "date-time",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(\\.\\d+)?(Z|[+-]\\d{2}:\\d{2})$",
+      "title": "最后更新时间",
+      "description": "CORE · 必填。使用带时区的日期时间，如 2026-12-18T10:30:00+01:00。",
+      "examples": ["2025-08-22T03:12:00Z"]
+    },
+    "contentSpecificationIds": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "format": "uri",
+        "enum": [
+          "https://repository.product-passport.ec.europa.eu/semantics/core/2.0.0",
+          "https://repository.product-passport.ec.europa.eu/semantics/products/batteries/2.0.0",
+          "https://repository.product-passport.ec.europa.eu/semantics/products/batteries/subgroups/evb/2.0.0"
+        ],
+        "title": "规范 URI",
+        "description": "核心、电池和子类的规范地址各出现一次。"
+      },
+      "uniqueItems": true,
+      "minItems": 3,
+      "maxItems": 3,
+      "examples": [
+        [
+          "https://repository.product-passport.ec.europa.eu/semantics/core/2.0.0",
+          "https://repository.product-passport.ec.europa.eu/semantics/products/batteries/2.0.0",
+          "https://repository.product-passport.ec.europa.eu/semantics/products/batteries/subgroups/evb/2.0.0"
+        ]
+      ],
+      "title": "内容规范标识列表",
+      "description": "CORE · 必填。核心、电池、当前子类的 2.0.0 规范 URI 各一条，顺序不限。"
+    },
+    "registrantIdentity": {"type":"string","minLength":1,"title":"注册人或护照责任方标识","description":"PUB · 必填 · V5 #2。登记人或承担护照责任的主体名称。"},
+    "manufacturerIdentification": {
+      "type": "object",
+      "properties": {
+        "manufacturerName": {"type":"string","minLength":1,"title":"制造商名称","description":"组合填写。名称、商号、商标至少一项。"},
+        "manufacturerTradeName": {"type":"string","minLength":1,"title":"制造商注册商号","description":"组合填写。名称、商号、商标至少一项。"},
+        "manufacturerTrademark": {"type":"string","minLength":1,"title":"制造商注册商标","description":"组合填写。名称、商号、商标至少一项。"}
+      },
+      "anyOf": [
+        {"required":["manufacturerName"],"properties":{"manufacturerName":{"type":"string"}}},
+        {"required":["manufacturerTradeName"],"properties":{"manufacturerTradeName":{"type":"string"}}},
+        {"required":["manufacturerTrademark"],"properties":{"manufacturerTrademark":{"type":"string"}}}
+      ],
+      "additionalProperties": false,
+      "title": "制造商标识",
+      "description": "PUB · 必填 · V5 #3。制造商名称、注册商号、注册商标至少填写一项。"
+    },
+    "manufacturerPostalAddress": {"type":"string","minLength":1,"title":"制造商邮政地址","description":"PUB · 必填 · V5 #4。填写制造商的邮政地址。"},
+    "manufacturerContactDetails": {
+      "type": "object",
+      "properties": {
+        "manufacturerWebsite": {"type":"string","format":"uri","minLength":1,"title":"制造商网址","description":"组合填写。使用完整 URI。网址或邮箱至少一项。"},
+        "manufacturerEmail": {
+          "type": "string",
+          "format": "email",
+          "minLength": 1,
+          "pattern": "^[^@:\\s]+@[^@:\\s]+\\.[^@:\\s]+$",
+          "title": "制造商电子邮箱",
+          "description": "组合填写。直接填写邮箱地址，无需 mailto: 前缀。网址或邮箱至少一项。"
+        }
+      },
+      "anyOf": [
+        {"required":["manufacturerWebsite"],"properties":{"manufacturerWebsite":{"type":"string"}}},
+        {"required":["manufacturerEmail"],"properties":{"manufacturerEmail":{"type":"string"}}}
+      ],
+      "additionalProperties": false,
+      "title": "制造商联系方式",
+      "description": "PUB · 选填 · V5 #5。提供时，网址或邮箱至少填写一项。"
+    },
+    "batteryCategory": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "electricVehicleBattery",
+      "enum": ["electricVehicleBattery"],
+      "title": "电池类别",
+      "description": "PUB · 必填 · V5 #6。本模型固定使用 electricVehicleBattery。",
+      "examples": ["electricVehicleBattery"]
+    },
+    "batteryIdentification": {
+      "type": "object",
+      "properties": {
+        "modelIdentifier": {"type":"string","minLength":1,"title":"电池型号","description":"组合填写。与 batchNumber 成对填写。"},
+        "batchNumber": {"type":"string","minLength":1,"title":"批次号","description":"组合填写。与 modelIdentifier 成对填写。"},
+        "serialNumber": {"type":"string","minLength":1,"title":"电池序列号","description":"组合填写。可作为单独的识别依据。"},
+        "productNumber": {"type":"string","minLength":1,"title":"产品编号","description":"组合填写。可作为单独的识别依据。"},
+        "otherIdentificationElement": {"type":"string","minLength":1,"title":"其他识别要素","description":"组合填写。可作为单独的识别依据。"}
+      },
+      "anyOf": [
+        {
+          "required": ["modelIdentifier","batchNumber"],
+          "properties": {"modelIdentifier":{"type":"string"},"batchNumber":{"type":"string"}}
+        },
+        {"required":["serialNumber"],"properties":{"serialNumber":{"type":"string"}}},
+        {"required":["productNumber"],"properties":{"productNumber":{"type":"string"}}},
+        {"required":["otherIdentificationElement"],"properties":{"otherIdentificationElement":{"type":"string"}}}
+      ],
+      "dependentRequired": {"modelIdentifier":["batchNumber"],"batchNumber":["modelIdentifier"]},
+      "additionalProperties": false,
+      "title": "电池识别信息",
+      "description": "PUB · 必填 · V5 #7。可填型号与批次这一对，或填序列号、产品编号、其他识别要素中的任一项。型号与批次始终成对。"
+    },
+    "manufacturingPlace": {
+      "type": "object",
+      "properties": {
+        "manufacturingLocality": {"type":"string","minLength":1,"title":"生产所在地","description":"组合填写。所在地和地区至少填写一项。"},
+        "manufacturingRegion": {"type":"string","minLength":1,"title":"生产地点（地区）","description":"组合填写。所在地和地区至少填写一项。"},
+        "manufacturingCountry": {"type":"string","pattern":"^[A-Z]{2}$","minLength":1,"title":"生产国家代码","description":"必填。使用两位大写国家代码，如 CN、ES。"}
+      },
+      "required": ["manufacturingCountry"],
+      "anyOf": [
+        {"required":["manufacturingLocality"],"properties":{"manufacturingLocality":{"type":"string"}}},
+        {"required":["manufacturingRegion"],"properties":{"manufacturingRegion":{"type":"string"}}}
+      ],
+      "additionalProperties": false,
+      "title": "生产地点",
+      "description": "PUB · 必填 · V5 #8。国家代码必填，所在地与地区至少提供一项。"
+    },
+    "manufacturingDate": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}$",
+      "minLength": 1,
+      "title": "生产日期",
+      "description": "PUB · 必填 · V5 #9。按 YYYY-MM 填写，如 2026-03。",
+      "examples": ["2026-03"]
+    },
+    "batteryWeight": {
+      "type": "object",
+      "properties": {
+        "unit": {"type":"string","minLength":1,"enum":["gram","kilogram"],"title":"计量单位","description":"必填。gram（克） / kilogram（千克）。"},
+        "value": {"type":"number","title":"数值","description":"必填。使用 JSON 数字，单位另填。"}
+      },
+      "required": ["unit","value"],
+      "additionalProperties": false,
+      "title": "电池重量",
+      "description": "PUB · 必填 · V5 #10。单位为 gram（克） / kilogram（千克）。"
+    },
+    "batteryCapacity": {
+      "type": "object",
+      "properties": {
+        "unit": {
+          "type": "string",
+          "minLength": 1,
+          "enum": ["ampereHour","milliampereHour"],
+          "title": "计量单位",
+          "description": "必填。ampereHour（安时） / milliampereHour（毫安时）。"
+        },
+        "value": {"type":"number","title":"数值","description":"必填。使用 JSON 数字，单位另填。"}
+      },
+      "required": ["unit","value"],
+      "additionalProperties": false,
+      "title": "电池容量",
+      "description": "PUB · 必填 · V5 #11。单位为 ampereHour（安时） / milliampereHour（毫安时）。"
+    },
+    "batteryChemistry": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "enum": [
+              "leadAcid",
+              "nickelCadmium",
+              "nickelMetalHydride",
+              "lithiumIonNMC",
+              "lithiumIonLFP",
+              "lithiumIonLMO",
+              "lithiumIonLCO",
+              "lithiumIonNCA",
+              "lithiumMetal",
+              "sodiumIon",
+              "otherChemistry"
+            ],
+            "title": "化学体系代码",
+            "description": "必填。选择 otherChemistry 时还须给出 otherValue。"
+          },
+          "otherValue": {"type":"string","minLength":1,"title":"其他化学体系名称","description":"条件必填。仅 value 为 otherChemistry 时必填，其他情况禁止提供。"}
+        },
+        "required": ["value"],
+        "additionalProperties": false,
+        "if": {"properties":{"value":{"const":"otherChemistry"}},"required":["value"]},
+        "then": {"required":["otherValue"],"properties":{"otherValue":{"type":"string"}}},
+        "else": {"not":{"required":["otherValue"],"properties":{"otherValue":{"type":"string"}}}},
+        "title": "化学体系条目"
+      },
+      "uniqueItems": true,
+      "title": "电池化学体系",
+      "description": "PUB · 必填 · V5 #12。至少一项。仅 value 为 otherChemistry 时必须填 otherValue，其余情况禁填 otherValue。",
+      "examples": [[{"value":"lithiumIonLFP"}]]
+    },
+    "hazardousSubstances": {
+      "type": "array",
+      "items": {"type":"string","title":"有害物质名称"},
+      "uniqueItems": true,
+      "title": "有害物质",
+      "description": "PUB · 选填 · V5 #13。不含应申报的有害物质时可省略。指南第 13 项不含汞、镉和铅。"
+    },
+    "extinguishingAgent": {
+      "type": "object",
+      "minProperties": 1,
+      "propertyNames": {"pattern":"^[A-Za-z]{2}-[A-Za-z]{2}$"},
+      "additionalProperties": {"type":"string","title":"本地化文本","description":"每个语言标签对应一段文本。"},
+      "title": "灭火剂",
+      "description": "PUB · 必填 · V5 #14。用语言标签作键，如 {\"en-GB\":\"text\"}，可提供多种语言。",
+      "examples": [
+        {
+          "en-IE": "Large quantities of water; dry chemical powder (Class D) for small fires",
+          "es-ES": "Grandes cantidades de agua; polvo químico seco (clase D) para incendios pequeños"
+        }
+      ]
+    },
+    "criticalRawMaterials": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string",
+        "enum": [
+          "antimony",
+          "arsenic",
+          "bauxiteAluminaAluminium",
+          "baryte",
+          "beryllium",
+          "bismuth",
+          "boron",
+          "cobalt",
+          "cokingCoal",
+          "copper",
+          "feldspar",
+          "fluorspar",
+          "gallium",
+          "germanium",
+          "hafnium",
+          "helium",
+          "heavyRareEarthElements",
+          "lightRareEarthElements",
+          "lithium",
+          "magnesium",
+          "manganese",
+          "graphite",
+          "nickelBatteryGrade",
+          "niobium",
+          "phosphateRock",
+          "phosphorus",
+          "platinumGroupMetals",
+          "scandium",
+          "siliconMetal",
+          "strontium",
+          "tantalum",
+          "titaniumMetal",
+          "tungsten",
+          "vanadium",
+          "none"
+        ],
+        "title": "原材料代码"
+      },
+      "uniqueItems": true,
+      "title": "关键原材料",
+      "description": "PUB · 必填 · V5 #15。至少一项。按指南的质量占比阈值填报，无应报材料时填 [\"none\"]。"
+    },
+    "renewableContentShare": {
+      "type": "object",
+      "properties": {
+        "unit": {"type":"string","minLength":1,"enum":["percent"],"title":"计量单位","description":"必填。percent（百分比）。"},
+        "value": {"type":"number","title":"数值","description":"必填。使用 JSON 数字，单位另填。"}
+      },
+      "required": ["unit","value"],
+      "additionalProperties": false,
+      "title": "可再生材料占比",
+      "description": "PUB · 必填 · V5 #24。单位为 percent（百分比）。"
+    },
+    "minimalVoltage": {
+      "type": "object",
+      "properties": {
+        "unit": {"type":"string","minLength":1,"enum":["volt"],"title":"计量单位","description":"必填。volt（伏）。"},
+        "value": {"type":"number","title":"数值","description":"必填。使用 JSON 数字，单位另填。"},
+        "valueRange": {
+          "type": "object",
+          "properties": {
+            "observedCharacteristic": {"type":"string","enum":["temperature"],"title":"观测特性","description":"必填。按当前词表使用 temperature（温度）。"},
+            "lowerBound": {"type":"number","title":"下界","description":"必填。分箱或适用范围的下界。"},
+            "upperBound": {"type":"number","title":"上界","description":"必填。分箱或适用范围的上界。"},
+            "unit": {"type":"string","minLength":1,"enum":["degreeCelsius"],"title":"区间单位","description":"必填。degreeCelsius（摄氏度）。"}
+          },
+          "required": ["observedCharacteristic","lowerBound","upperBound","unit"],
+          "additionalProperties": false,
+          "title": "适用范围",
+          "description": "可选。提供时应同时填写观测特性、上下界和区间单位。"
+        }
+      },
+      "required": ["unit","value"],
+      "additionalProperties": false,
+      "title": "最低电压",
+      "description": "PUB · 必填 · V5 #26。可附适用温度范围 valueRange。单位为 volt（伏）。"
+    },
+    "nominalVoltage": {
+      "type": "object",
+      "properties": {
+        "unit": {"type":"string","minLength":1,"enum":["volt"],"title":"计量单位","description":"必填。volt（伏）。"},
+        "value": {"type":"number","title":"数值","description":"必填。使用 JSON 数字，单位另填。"},
+        "valueRange": {
+          "type": "object",
+          "properties": {
+            "observedCharacteristic": {"type":"string","enum":["temperature"],"title":"观测特性","description":"必填。按当前词表使用 temperature（温度）。"},
+            "lowerBound": {"type":"number","title":"下界","description":"必填。分箱或适用范围的下界。"},
+            "upperBound": {"type":"number","title":"上界","description":"必填。分箱或适用范围的上界。"},
+            "unit": {"type":"string","minLength":1,"enum":["degreeCelsius"],"title":"区间单位","description":"必填。degreeCelsius（摄氏度）。"}
+          },
+          "required": ["observedCharacteristic","lowerBound","upperBound","unit"],
+          "additionalProperties": false,
+          "title": "适用范围",
+          "description": "可选。提供时应同时填写观测特性、上下界和区间单位。"
+        }
+      },
+      "required": ["unit","value"],
+      "additionalProperties": false,
+      "title": "标称电压",
+      "description": "PUB · 必填 · V5 #27。可附适用温度范围 valueRange。单位为 volt（伏）。"
+    },
+    "maximumVoltage": {
+      "type": "object",
+      "properties": {
+        "unit": {"type":"string","minLength":1,"enum":["volt"],"title":"计量单位","description":"必填。volt（伏）。"},
+        "value": {"type":"number","title":"数值","description":"必填。使用 JSON 数字，单位另填。"},
+        "valueRange": {
+          "type": "object",
+          "properties": {
+            "observedCharacteristic": {"type":"string","enum":["temperature"],"title":"观测特性","description":"必填。按当前词表使用 temperature（温度）。"},
+            "lowerBound": {"type":"number","title":"下界","description":"必填。分箱或适用范围的下界。"},
+            "upperBound": {"type":"number","title":"上界","description":"必填。分箱或适用范围的上界。"},
+            "unit": {"type":"string","minLength":1,"enum":["degreeCelsius"],"title":"区间单位","description":"必填。degreeCelsius（摄氏度）。"}
+          },
+          "required": ["observedCharacteristic","lowerBound","upperBound","unit"],
+          "additionalProperties": false,
+          "title": "适用范围",
+          "description": "可选。提供时应同时填写观测特性、上下界和区间单位。"
+        }
+      },
+      "required": ["unit","value"],
+      "additionalProperties": false,
+      "title": "最高电压",
+      "description": "PUB · 必填 · V5 #28。可附适用温度范围 valueRange。单位为 volt（伏）。"
+    },
+    "originalPowerCapability": {
+      "type": "object",
+      "properties": {
+        "unit": {"type":"string","minLength":1,"enum":["watt"],"title":"计量单位","description":"必填。watt（瓦）。"},
+        "value": {"type":"number","title":"数值","description":"必填。使用 JSON 数字，单位另填。"}
+      },
+      "required": ["unit","value"],
+      "additionalProperties": false,
+      "title": "初始功率能力",
+      "description": "PUB · 必填 · V5 #29。单位为 watt（瓦）。"
+    },
+    "powerLimit": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "properties": {
+          "unit": {"type":"string","minLength":1,"enum":["watt"],"title":"计量单位","description":"必填。watt（瓦）。"},
+          "value": {"type":"number","title":"数值","description":"必填。使用 JSON 数字，单位另填。"},
+          "valueRange": {
+            "type": "object",
+            "properties": {
+              "observedCharacteristic": {"type":"string","enum":["temperature"],"title":"观测特性","description":"必填。按当前词表使用 temperature（温度）。"},
+              "lowerBound": {"type":"number","title":"下界","description":"必填。分箱或适用范围的下界。"},
+              "upperBound": {"type":"number","title":"上界","description":"必填。分箱或适用范围的上界。"},
+              "unit": {"type":"string","minLength":1,"enum":["degreeCelsius"],"title":"区间单位","description":"必填。degreeCelsius（摄氏度）。"}
+            },
+            "required": ["observedCharacteristic","lowerBound","upperBound","unit"],
+            "additionalProperties": false,
+            "title": "适用范围",
+            "description": "可选。提供时应同时填写观测特性、上下界和区间单位。"
+          }
+        },
+        "required": ["unit","value"],
+        "additionalProperties": false,
+        "title": "功率限值记录"
+      },
+      "uniqueItems": true,
+      "title": "功率限值",
+      "description": "PUB · 必填 · V5 #30。至少一条记录。每条记录可附温度范围。单位为 watt（瓦）。"
+    },
+    "expectedLifetimeCycles": {"type":"integer","minimum":1,"title":"预期使用寿命（循环次数）","description":"PUB · 必填 · V5 #31。以循环次数表示，至少 1 次。"},
+    "cycleLifeReferenceTest": {
+      "type": "object",
+      "minProperties": 1,
+      "propertyNames": {"pattern":"^[A-Za-z]{2}-[A-Za-z]{2}$"},
+      "additionalProperties": {"type":"string","title":"本地化文本","description":"每个语言标签对应一段文本。"},
+      "title": "循环寿命参考测试",
+      "description": "PUB · 必填 · V5 #32。用语言标签作键，如 {\"en-GB\":\"text\"}，可提供多种语言。",
+      "examples": [{"en-IE":"Test sample","es-ES":"Muestra de prueba"}]
+    },
+    "capacityExhaustionThreshold": {
+      "type": "object",
+      "properties": {
+        "unit": {"type":"string","minLength":1,"enum":["percent"],"title":"计量单位","description":"必填。percent（百分比）。"},
+        "value": {"type":"number","title":"数值","description":"必填。使用 JSON 数字，单位另填。"}
+      },
+      "required": ["unit","value"],
+      "additionalProperties": false,
+      "title": "耗尽容量阈值",
+      "description": "PUB · 必填 · V5 #33。单位为 percent（百分比）。"
+    },
+    "notInUseTemperatureRange": {
+      "type": "object",
+      "properties": {
+        "notInUseTemperatureRangeTest": {
+          "type": "object",
+          "minProperties": 1,
+          "propertyNames": {"pattern":"^[A-Za-z]{2}-[A-Za-z]{2}$"},
+          "additionalProperties": {"type":"string","title":"本地化文本","description":"每个语言标签对应一段文本。"},
+          "title": "非使用温度范围参考测试",
+          "description": "必填。语言标签作键，如 en-GB，对应文本作值。"
+        },
+        "valueRange": {
+          "type": "object",
+          "properties": {
+            "observedCharacteristic": {"type":"string","enum":["temperature"],"title":"观测特性","description":"必填。按当前词表使用 temperature（温度）。"},
+            "lowerBound": {"type":"number","title":"下界","description":"必填。分箱或适用范围的下界。"},
+            "upperBound": {"type":"number","title":"上界","description":"必填。分箱或适用范围的上界。"},
+            "unit": {"type":"string","minLength":1,"enum":["degreeCelsius"],"title":"区间单位","description":"必填。degreeCelsius（摄氏度）。"}
+          },
+          "required": ["observedCharacteristic","lowerBound","upperBound","unit"],
+          "additionalProperties": false,
+          "title": "适用范围",
+          "description": "必填。提供时应同时填写观测特性、上下界和区间单位。"
+        }
+      },
+      "required": ["notInUseTemperatureRangeTest","valueRange"],
+      "additionalProperties": false,
+      "title": "非使用状态下的温度范围",
+      "description": "PUB · 必填 · V5 #34。参考测试和温度范围均必填。单位为 degreeCelsius（摄氏度）。"
+    },
+    "commercialWarrantyPeriod": {
+      "type": "object",
+      "properties": {
+        "unit": {"type":"string","minLength":1,"enum":["month"],"title":"计量单位","description":"必填。month（月）。"},
+        "value": {"type":"number","exclusiveMinimum":0,"title":"数值","description":"必填。必须大于 0，可有小数。"}
+      },
+      "required": ["unit","value"],
+      "additionalProperties": false,
+      "title": "商业质保期",
+      "description": "PUB · 选填 · V5 #35。有商业质保时填写，数值大于 0，可有小数。24 个月写作 {\"value\":24,\"unit\":\"month\"}。单位为 month（月）。",
+      "examples": [{"value":24,"unit":"month"}]
+    },
+    "initialRoundTripEnergyEfficiency": {
+      "type": "object",
+      "properties": {
+        "unit": {"type":"string","minLength":1,"enum":["percent"],"title":"计量单位","description":"必填。percent（百分比）。"},
+        "value": {"type":"number","title":"数值","description":"必填。使用 JSON 数字，单位另填。"}
+      },
+      "required": ["unit","value"],
+      "additionalProperties": false,
+      "title": "初始往返能效",
+      "description": "PUB · 必填 · V5 #36。单位为 percent（百分比）。"
+    },
+    "roundTripEfficiencyAtHalfCycleLife": {
+      "type": "object",
+      "properties": {
+        "unit": {"type":"string","minLength":1,"enum":["percent"],"title":"计量单位","description":"必填。percent（百分比）。"},
+        "value": {"type":"number","title":"数值","description":"必填。使用 JSON 数字，单位另填。"}
+      },
+      "required": ["unit","value"],
+      "additionalProperties": false,
+      "title": "半循环寿命时的往返能效",
+      "description": "PUB · 必填 · V5 #37。单位为 percent（百分比）。"
+    },
+    "internalCellResistance": {
+      "type": "object",
+      "properties": {
+        "unit": {"type":"string","minLength":1,"enum":["ohm"],"title":"计量单位","description":"必填。ohm（欧姆）。"},
+        "value": {"type":"number","title":"数值","description":"必填。使用 JSON 数字，单位另填。"}
+      },
+      "required": ["unit","value"],
+      "additionalProperties": false,
+      "title": "初始电芯内阻",
+      "description": "PUB · 必填 · V5 #38。单位为 ohm（欧姆）。"
+    },
+    "internalPackResistance": {
+      "type": "object",
+      "properties": {
+        "unit": {"type":"string","minLength":1,"enum":["ohm"],"title":"计量单位","description":"必填。ohm（欧姆）。"},
+        "value": {"type":"number","title":"数值","description":"必填。使用 JSON 数字，单位另填。"}
+      },
+      "required": ["unit","value"],
+      "additionalProperties": false,
+      "title": "初始电池包内阻",
+      "description": "PUB · 必填 · V5 #38。单位为 ohm（欧姆）。"
+    },
+    "cycleLifeChargeCRate": {
+      "type": "object",
+      "properties": {
+        "unit": {"type":"string","minLength":1,"enum":["reciprocalHour"],"title":"计量单位","description":"必填。reciprocalHour（每小时）。"},
+        "value": {"type":"number","title":"数值","description":"必填。使用 JSON 数字，单位另填。"}
+      },
+      "required": ["unit","value"],
+      "additionalProperties": false,
+      "title": "循环寿命测试充电倍率",
+      "description": "PUB · 必填 · V5 #39。单位为 reciprocalHour（每小时）。"
+    },
+    "cycleLifeDischargeCRate": {
+      "type": "object",
+      "properties": {
+        "unit": {"type":"string","minLength":1,"enum":["reciprocalHour"],"title":"计量单位","description":"必填。reciprocalHour（每小时）。"},
+        "value": {"type":"number","title":"数值","description":"必填。使用 JSON 数字，单位另填。"}
+      },
+      "required": ["unit","value"],
+      "additionalProperties": false,
+      "title": "循环寿命测试放电倍率",
+      "description": "PUB · 选填 · V5 #40。可选，填写循环寿命测试所用的放电倍率。单位为 reciprocalHour（每小时）。",
+      "examples": [{"value":1,"unit":"reciprocalHour"}]
+    },
+    "separateCollectionSymbol": {
+      "type": "boolean",
+      "const": true,
+      "enum": [true],
+      "title": "分类收集标识确认",
+      "description": "PUB · 必填 · V5 #41。确认分类收集标识，固定为布尔值 true。",
+      "examples": [true]
+    },
+    "chemicalSymbol": {
+      "type": "array",
+      "items": {"type":"string","enum":["cadmiumSymbol","leadSymbol","noneSymbol"],"title":"化学符号代码"},
+      "uniqueItems": true,
+      "title": "化学符号（镉、铅）",
+      "description": "PUB · 选填 · V5 #42。按适用性填写镉、铅符号代码或 noneSymbol。"
+    },
+    "euDeclarationOfConformity": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "contentType": {"type":"string","title":"文件媒体类型","description":"必填。文件的媒体类型，如 application/pdf。"},
+          "url": {"type":"string","format":"uri","title":"文件链接","description":"必填。文件的完整 URI。"},
+          "resourceTitle": {"type":"string","title":"文件标题","description":"可选。用于展示的文件标题。"},
+          "language": {"type":"string","pattern":"^[A-Za-z]{2}-[A-Za-z]{2}$","title":"文件语言","description":"可选。使用地区语言标签，如 en-GB。"},
+          "checksum": {
+            "type": "object",
+            "properties": {
+              "algorithm": {
+                "type": "string",
+                "enum": [
+                  "spdx:checksumAlgorithm_sha256",
+                  "spdx:checksumAlgorithm_sha3_256",
+                  "spdx:checksumAlgorithm_sha3_384",
+                  "spdx:checksumAlgorithm_sha3_512",
+                  "spdx:checksumAlgorithm_blake3",
+                  "spdx:checksumAlgorithm_blake2b256",
+                  "spdx:checksumAlgorithm_blake2b384",
+                  "spdx:checksumAlgorithm_blake2b512"
+                ],
+                "title": "校验算法",
+                "description": "必填。使用列出的 SPDX 算法代码。"
+              },
+              "checksumValue": {"type":"string","title":"文件校验值","description":"必填。填写对应文件的校验结果。"}
+            },
+            "required": ["algorithm","checksumValue"],
+            "title": "文件校验信息",
+            "description": "必填。每个附件单独提供算法和校验值。"
+          }
+        },
+        "required": ["contentType","url","checksum"],
+        "additionalProperties": false,
+        "title": "关联文件"
+      },
+      "minItems": 1,
+      "uniqueItems": true,
+      "title": "欧盟符合性声明",
+      "description": "PUB · 必填 · V5 #43。至少一个文件。每项均须提供媒体类型、链接与校验信息。"
+    },
+    "wasteBatteryPreventionManagementInfo": {
+      "type": "object",
+      "minProperties": 1,
+      "propertyNames": {"pattern":"^[A-Za-z]{2}-[A-Za-z]{2}$"},
+      "additionalProperties": {"type":"string","title":"本地化文本","description":"每个语言标签对应一段文本。"},
+      "title": "废电池预防与管理信息",
+      "description": "PUB · 必填 · V5 #44。用语言标签作键，如 {\"en-GB\":\"text\"}，可提供多种语言。",
+      "examples": [
+        {
+          "en-IE": "End users should avoid mechanical damage and follow the usage instructions.",
+          "es-ES": "Los usuarios finales deben evitar daños mecánicos y seguir las instrucciones de uso."
+        }
+      ]
+    },
+    "voluntaryData": {
+      "type": "object",
+      "additionalProperties": true,
+      "title": "自愿披露数据",
+      "description": "PUB · 选填 · V5 #72。按指南第 72 项填写自定义对象，不得改变标准字段的含义。"
+    },
+    "detailedComposition": {
+      "type": "object",
+      "minProperties": 1,
+      "propertyNames": {"pattern":"^[A-Za-z]{2}-[A-Za-z]{2}$"},
+      "additionalProperties": {"type":"string","title":"本地化文本","description":"每个语言标签对应一段文本。"},
+      "title": "详细组成信息",
+      "description": "RES1 · 必填 · V5 #46。用语言标签作键，如 {\"en-GB\":\"text\"}，可提供多种语言。",
+      "examples": [
+        {
+          "en-IE": "Cathode: LiFePO4; Anode: graphite; Electrolyte: LiPF6 in organic carbonates; Housing: aluminium",
+          "es-ES": "Cátodo: LiFePO4; ánodo: grafito; electrolito: LiPF6 en carbonatos orgánicos; carcasa: aluminio"
+        }
+      ]
+    },
+    "sparePartReplacementDetails": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "contentType": {"type":"string","title":"文件媒体类型","description":"必填。文件的媒体类型，如 application/pdf。"},
+          "url": {"type":"string","format":"uri","title":"文件链接","description":"必填。文件的完整 URI。"},
+          "resourceTitle": {"type":"string","title":"文件标题","description":"可选。用于展示的文件标题。"},
+          "language": {"type":"string","pattern":"^[A-Za-z]{2}-[A-Za-z]{2}$","title":"文件语言","description":"可选。使用地区语言标签，如 en-GB。"},
+          "checksum": {
+            "type": "object",
+            "properties": {
+              "algorithm": {
+                "type": "string",
+                "enum": [
+                  "spdx:checksumAlgorithm_sha256",
+                  "spdx:checksumAlgorithm_sha3_256",
+                  "spdx:checksumAlgorithm_sha3_384",
+                  "spdx:checksumAlgorithm_sha3_512",
+                  "spdx:checksumAlgorithm_blake3",
+                  "spdx:checksumAlgorithm_blake2b256",
+                  "spdx:checksumAlgorithm_blake2b384",
+                  "spdx:checksumAlgorithm_blake2b512"
+                ],
+                "title": "校验算法",
+                "description": "必填。使用列出的 SPDX 算法代码。"
+              },
+              "checksumValue": {"type":"string","title":"文件校验值","description":"必填。填写对应文件的校验结果。"}
+            },
+            "required": ["algorithm","checksumValue"],
+            "title": "文件校验信息",
+            "description": "必填。每个附件单独提供算法和校验值。"
+          }
+        },
+        "required": ["contentType","url","checksum"],
+        "additionalProperties": false,
+        "title": "关联文件"
+      },
+      "minItems": 1,
+      "uniqueItems": true,
+      "title": "零部件编号及备件来源联系方式",
+      "description": "RES1 · 必填 · V5 #47。至少一个文件。每项均须提供媒体类型、链接与校验信息。"
+    },
+    "dismantlingInformation": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "contentType": {"type":"string","title":"文件媒体类型","description":"必填。文件的媒体类型，如 application/pdf。"},
+          "url": {"type":"string","format":"uri","title":"文件链接","description":"必填。文件的完整 URI。"},
+          "resourceTitle": {"type":"string","title":"文件标题","description":"可选。用于展示的文件标题。"},
+          "language": {"type":"string","pattern":"^[A-Za-z]{2}-[A-Za-z]{2}$","title":"文件语言","description":"可选。使用地区语言标签，如 en-GB。"},
+          "checksum": {
+            "type": "object",
+            "properties": {
+              "algorithm": {
+                "type": "string",
+                "enum": [
+                  "spdx:checksumAlgorithm_sha256",
+                  "spdx:checksumAlgorithm_sha3_256",
+                  "spdx:checksumAlgorithm_sha3_384",
+                  "spdx:checksumAlgorithm_sha3_512",
+                  "spdx:checksumAlgorithm_blake3",
+                  "spdx:checksumAlgorithm_blake2b256",
+                  "spdx:checksumAlgorithm_blake2b384",
+                  "spdx:checksumAlgorithm_blake2b512"
+                ],
+                "title": "校验算法",
+                "description": "必填。使用列出的 SPDX 算法代码。"
+              },
+              "checksumValue": {"type":"string","title":"文件校验值","description":"必填。填写对应文件的校验结果。"}
+            },
+            "required": ["algorithm","checksumValue"],
+            "title": "文件校验信息",
+            "description": "必填。每个附件单独提供算法和校验值。"
+          }
+        },
+        "required": ["contentType","url","checksum"],
+        "additionalProperties": false,
+        "title": "关联文件"
+      },
+      "minItems": 1,
+      "uniqueItems": true,
+      "title": "拆卸指南",
+      "description": "RES1 · 必填 · V5 #48。至少一个文件。每项均须提供媒体类型、链接与校验信息。"
+    },
+    "safetyMeasures": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "contentType": {"type":"string","title":"文件媒体类型","description":"必填。文件的媒体类型，如 application/pdf。"},
+          "url": {"type":"string","format":"uri","title":"文件链接","description":"必填。文件的完整 URI。"},
+          "resourceTitle": {"type":"string","title":"文件标题","description":"可选。用于展示的文件标题。"},
+          "language": {"type":"string","pattern":"^[A-Za-z]{2}-[A-Za-z]{2}$","title":"文件语言","description":"可选。使用地区语言标签，如 en-GB。"},
+          "checksum": {
+            "type": "object",
+            "properties": {
+              "algorithm": {
+                "type": "string",
+                "enum": [
+                  "spdx:checksumAlgorithm_sha256",
+                  "spdx:checksumAlgorithm_sha3_256",
+                  "spdx:checksumAlgorithm_sha3_384",
+                  "spdx:checksumAlgorithm_sha3_512",
+                  "spdx:checksumAlgorithm_blake3",
+                  "spdx:checksumAlgorithm_blake2b256",
+                  "spdx:checksumAlgorithm_blake2b384",
+                  "spdx:checksumAlgorithm_blake2b512"
+                ],
+                "title": "校验算法",
+                "description": "必填。使用列出的 SPDX 算法代码。"
+              },
+              "checksumValue": {"type":"string","title":"文件校验值","description":"必填。填写对应文件的校验结果。"}
+            },
+            "required": ["algorithm","checksumValue"],
+            "title": "文件校验信息",
+            "description": "必填。每个附件单独提供算法和校验值。"
+          }
+        },
+        "required": ["contentType","url","checksum"],
+        "additionalProperties": false,
+        "title": "关联文件"
+      },
+      "minItems": 1,
+      "uniqueItems": true,
+      "title": "安全措施",
+      "description": "RES1 · 必填 · V5 #49。至少一个文件。每项均须提供媒体类型、链接与校验信息。"
+    },
+    "complianceTestReportResults": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "contentType": {"type":"string","title":"文件媒体类型","description":"必填。文件的媒体类型，如 application/pdf。"},
+          "url": {"type":"string","format":"uri","title":"文件链接","description":"必填。文件的完整 URI。"},
+          "resourceTitle": {"type":"string","title":"文件标题","description":"可选。用于展示的文件标题。"},
+          "language": {"type":"string","pattern":"^[A-Za-z]{2}-[A-Za-z]{2}$","title":"文件语言","description":"可选。使用地区语言标签，如 en-GB。"},
+          "checksum": {
+            "type": "object",
+            "properties": {
+              "algorithm": {
+                "type": "string",
+                "enum": [
+                  "spdx:checksumAlgorithm_sha256",
+                  "spdx:checksumAlgorithm_sha3_256",
+                  "spdx:checksumAlgorithm_sha3_384",
+                  "spdx:checksumAlgorithm_sha3_512",
+                  "spdx:checksumAlgorithm_blake3",
+                  "spdx:checksumAlgorithm_blake2b256",
+                  "spdx:checksumAlgorithm_blake2b384",
+                  "spdx:checksumAlgorithm_blake2b512"
+                ],
+                "title": "校验算法",
+                "description": "必填。使用列出的 SPDX 算法代码。"
+              },
+              "checksumValue": {"type":"string","title":"文件校验值","description":"必填。填写对应文件的校验结果。"}
+            },
+            "required": ["algorithm","checksumValue"],
+            "title": "文件校验信息",
+            "description": "必填。每个附件单独提供算法和校验值。"
+          }
+        },
+        "required": ["contentType","url","checksum"],
+        "additionalProperties": false,
+        "title": "关联文件"
+      },
+      "minItems": 1,
+      "uniqueItems": true,
+      "title": "合规测试报告结果",
+      "description": "RES2 · 必填 · V5 #50。至少一个文件。每项均须提供媒体类型、链接与校验信息。"
+    },
+    "ratedCapacity": {
+      "type": "object",
+      "properties": {
+        "unit": {
+          "type": "string",
+          "minLength": 1,
+          "enum": ["ampereHour","milliampereHour"],
+          "title": "计量单位",
+          "description": "必填。ampereHour（安时） / milliampereHour（毫安时）。"
+        },
+        "value": {"type":"number","title":"数值","description":"必填。使用 JSON 数字，单位另填。"}
+      },
+      "required": ["unit","value"],
+      "additionalProperties": false,
+      "title": "额定容量",
+      "description": "RES3 · 必填 · V5 #51。单位为 ampereHour（安时） / milliampereHour（毫安时）。"
+    },
+    "capacityFade": {
+      "type": "object",
+      "properties": {
+        "unit": {"type":"string","minLength":1,"enum":["percent"],"title":"计量单位","description":"必填。percent（百分比）。"},
+        "value": {"type":"number","title":"数值","description":"必填。使用 JSON 数字，单位另填。"}
+      },
+      "required": ["unit","value"],
+      "additionalProperties": false,
+      "title": "容量衰减率",
+      "description": "RES3 · 必填 · V5 #52。单位为 percent（百分比）。"
+    },
+    "powerCapability": {
+      "type": "object",
+      "properties": {
+        "unit": {"type":"string","minLength":1,"enum":["watt"],"title":"计量单位","description":"必填。watt（瓦）。"},
+        "value": {"type":"number","title":"数值","description":"必填。使用 JSON 数字，单位另填。"}
+      },
+      "required": ["unit","value"],
+      "additionalProperties": false,
+      "title": "功率能力",
+      "description": "RES3 · 必填 · V5 #53。单位为 watt（瓦）。"
+    },
+    "powerFade": {
+      "type": "object",
+      "properties": {
+        "unit": {"type":"string","minLength":1,"enum":["percent"],"title":"计量单位","description":"必填。percent（百分比）。"},
+        "value": {"type":"number","title":"数值","description":"必填。使用 JSON 数字，单位另填。"}
+      },
+      "required": ["unit","value"],
+      "additionalProperties": false,
+      "title": "功率衰减率",
+      "description": "RES3 · 必填 · V5 #54。单位为 percent（百分比）。"
+    },
+    "internalResistance": {
+      "type": "object",
+      "properties": {
+        "unit": {"type":"string","minLength":1,"enum":["ohm"],"title":"计量单位","description":"必填。ohm（欧姆）。"},
+        "value": {"type":"number","title":"数值","description":"必填。使用 JSON 数字，单位另填。"}
+      },
+      "required": ["unit","value"],
+      "additionalProperties": false,
+      "title": "内阻",
+      "description": "RES3 · 必填 · V5 #55。单位为 ohm（欧姆）。"
+    },
+    "internalResistanceIncrease": {
+      "type": "object",
+      "properties": {
+        "unit": {"type":"string","minLength":1,"enum":["percent"],"title":"计量单位","description":"必填。percent（百分比）。"},
+        "value": {"type":"number","title":"数值","description":"必填。使用 JSON 数字，单位另填。"}
+      },
+      "required": ["unit","value"],
+      "additionalProperties": false,
+      "title": "内阻增长率",
+      "description": "RES3 · 必填 · V5 #56。单位为 percent（百分比）。"
+    },
+    "roundTripEnergyEfficiency": {
+      "type": "object",
+      "properties": {
+        "unit": {"type":"string","minLength":1,"enum":["percent"],"title":"计量单位","description":"必填。percent（百分比）。"},
+        "value": {"type":"number","title":"数值","description":"必填。使用 JSON 数字，单位另填。"}
+      },
+      "required": ["unit","value"],
+      "additionalProperties": false,
+      "title": "往返能效",
+      "description": "RES3 · 选填 · V5 #57。适用时填写。单位为 percent（百分比）。"
+    },
+    "roundTripEnergyEfficiencyFade": {
+      "type": "object",
+      "properties": {
+        "unit": {"type":"string","minLength":1,"enum":["percent"],"title":"计量单位","description":"必填。percent（百分比）。"},
+        "value": {"type":"number","title":"数值","description":"必填。使用 JSON 数字，单位另填。"}
+      },
+      "required": ["unit","value"],
+      "additionalProperties": false,
+      "title": "往返能效衰减率",
+      "description": "RES3 · 选填 · V5 #58。适用时填写。单位为 percent（百分比）。"
+    },
+    "expectedLifetimeCyclesRest": {"type":"integer","minimum":1,"title":"参考条件下预期寿命（循环次数）","description":"RES3 · 必填 · V5 #59。按参考条件填报，至少 1 次。"},
+    "expectedLifetimeYears": {
+      "type": "object",
+      "properties": {
+        "unit": {"type":"string","minLength":1,"enum":["year"],"title":"计量单位","description":"必填。year（年）。"},
+        "value": {"type":"number","exclusiveMinimum":0,"title":"数值","description":"必填。必须大于 0，可有小数。"}
+      },
+      "required": ["unit","value"],
+      "additionalProperties": false,
+      "title": "预期使用寿命（年）",
+      "description": "RES3 · 必填 · V5 #60。以年为单位，数值必须大于 0，允许小数。单位为 year（年）。",
+      "examples": [{"value":3,"unit":"year"}]
+    },
+    "stateOfCertifiedEnergy": {
+      "type": "object",
+      "properties": {
+        "unit": {"type":"string","minLength":1,"enum":["percent"],"title":"计量单位","description":"必填。percent（百分比）。"},
+        "value": {"type":"number","title":"数值","description":"必填。使用 JSON 数字，单位另填。"}
+      },
+      "required": ["unit","value"],
+      "additionalProperties": false,
+      "title": "认证能量状态（SOCE）",
+      "description": "RES3 · 选填 · V5 #61。新电池可暂缺，开始使用后应提供。单位为 percent（百分比）。"
+    },
+    "batteryStatus": {
+      "type": "string",
+      "minLength": 1,
+      "enum": ["original","reused","repurposed","remanufactured","waste"],
+      "title": "电池状态",
+      "description": "RES3 · 必填 · V5 #67。按实际生命周期阶段填报，如原始状态 original。",
+      "examples": ["original"]
+    },
+    "numberOfChargingAndDischargingCycles": {
+      "type": "integer",
+      "minimum": 0,
+      "title": "充放电循环次数",
+      "description": "RES3 · 选填 · V5 #68。启用后应填。累计充放电循环次数，使用非负整数。",
+      "examples": [42]
+    },
+    "negativeEvents": {
+      "type": "object",
+      "minProperties": 1,
+      "propertyNames": {"pattern":"^[A-Za-z]{2}-[A-Za-z]{2}$"},
+      "additionalProperties": {"type":"string","title":"本地化文本","description":"每个语言标签对应一段文本。"},
+      "title": "负面事件（含事故）",
+      "description": "RES3 · 选填 · V5 #69。新电池可暂缺，开始使用后应填。用语言标签作键，如 {\"en-GB\":\"text\"}，可提供多种语言。",
+      "examples": [{"en-IE":"None recorded","es-ES":"Ninguno registro"}]
+    },
+    "environmentalConditionHistogramSet": {
+      "type": "object",
+      "properties": {
+        "environmentalConditionHistogram": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "properties": {
+              "binRangeUnit": {
+                "type": "string",
+                "minLength": 1,
+                "enum": [
+                  "kilogram",
+                  "gram",
+                  "ampereHour",
+                  "milliampereHour",
+                  "percent",
+                  "volt",
+                  "degreeCelsius",
+                  "watt",
+                  "ohm",
+                  "reciprocalHour",
+                  "hour",
+                  "percentPerYear",
+                  "month",
+                  "year"
+                ],
+                "title": "区间单位",
+                "description": "必填。示例用 degreeCelsius。"
+              },
+              "binValueUnit": {
+                "type": "string",
+                "minLength": 1,
+                "enum": [
+                  "kilogram",
+                  "gram",
+                  "ampereHour",
+                  "milliampereHour",
+                  "percent",
+                  "volt",
+                  "degreeCelsius",
+                  "watt",
+                  "ohm",
+                  "reciprocalHour",
+                  "hour",
+                  "percentPerYear",
+                  "month",
+                  "year"
+                ],
+                "title": "分箱统计单位",
+                "description": "必填。示例用 hour（小时）。"
+              },
+              "bin": {
+                "type": "array",
+                "minItems": 1,
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "lowerBound": {"type":"number","title":"下界","description":"必填。分箱或适用范围的下界。"},
+                    "upperBound": {"type":"number","title":"上界","description":"必填。分箱或适用范围的上界。"},
+                    "binValue": {"type":"number","minimum":0,"title":"分箱统计值","description":"必填。数值不得小于 0。"}
+                  },
+                  "required": ["lowerBound","upperBound","binValue"],
+                  "title": "分箱记录"
+                },
+                "title": "分箱明细",
+                "description": "必填。至少一条分箱记录。"
+              },
+              "observedCharacteristic": {"type":"string","minLength":1,"enum":["temperature"],"title":"观测特性","description":"必填。按当前词表使用 temperature（温度）。"}
+            },
+            "required": ["binRangeUnit","binValueUnit","bin","observedCharacteristic"],
+            "title": "环境直方图"
+          },
+          "title": "环境条件直方图",
+          "description": "必填。至少一个直方图。"
+        }
+      },
+      "required": ["environmentalConditionHistogram"],
+      "title": "环境条件直方图组",
+      "description": "RES3 · 选填 · V5 #70。启用后应填。包含一个或多个环境条件直方图。"
+    },
+    "stateOfChargeHistogram": {
+      "type": "object",
+      "properties": {
+        "binRangeUnit": {
+          "type": "string",
+          "minLength": 1,
+          "enum": [
+            "kilogram",
+            "gram",
+            "ampereHour",
+            "milliampereHour",
+            "percent",
+            "volt",
+            "degreeCelsius",
+            "watt",
+            "ohm",
+            "reciprocalHour",
+            "hour",
+            "percentPerYear",
+            "month",
+            "year"
+          ],
+          "title": "区间单位",
+          "description": "必填。示例用 percent。"
+        },
+        "binValueUnit": {
+          "type": "string",
+          "minLength": 1,
+          "enum": [
+            "kilogram",
+            "gram",
+            "ampereHour",
+            "milliampereHour",
+            "percent",
+            "volt",
+            "degreeCelsius",
+            "watt",
+            "ohm",
+            "reciprocalHour",
+            "hour",
+            "percentPerYear",
+            "month",
+            "year"
+          ],
+          "title": "分箱统计单位",
+          "description": "必填。示例用 hour（小时）。"
+        },
+        "bin": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "properties": {
+              "lowerBound": {"type":"number","title":"下界","description":"必填。分箱或适用范围的下界。"},
+              "upperBound": {"type":"number","title":"上界","description":"必填。分箱或适用范围的上界。"},
+              "binValue": {"type":"number","minimum":0,"title":"分箱统计值","description":"必填。数值不得小于 0。"}
+            },
+            "required": ["lowerBound","upperBound","binValue"],
+            "title": "分箱记录"
+          },
+          "title": "分箱明细",
+          "description": "必填。至少一条分箱记录。"
+        }
+      },
+      "required": ["binRangeUnit","binValueUnit","bin"],
+      "title": "荷电状态直方图",
+      "description": "RES3 · 选填 · V5 #71。启用后应填。使用单个直方图对象，bin 为分箱数组。"
+    }
+  },
+  "required": [
+    "digitalProductPassportId",
+    "uniqueProductIdentifier",
+    "granularity",
+    "dppStatus",
+    "lastUpdated",
+    "contentSpecificationIds",
+    "registrantIdentity",
+    "manufacturerIdentification",
+    "manufacturerPostalAddress",
+    "batteryCategory",
+    "batteryIdentification",
+    "manufacturingPlace",
+    "manufacturingDate",
+    "batteryWeight",
+    "batteryCapacity",
+    "batteryChemistry",
+    "extinguishingAgent",
+    "criticalRawMaterials",
+    "renewableContentShare",
+    "minimalVoltage",
+    "nominalVoltage",
+    "maximumVoltage",
+    "originalPowerCapability",
+    "powerLimit",
+    "expectedLifetimeCycles",
+    "cycleLifeReferenceTest",
+    "capacityExhaustionThreshold",
+    "notInUseTemperatureRange",
+    "initialRoundTripEnergyEfficiency",
+    "roundTripEfficiencyAtHalfCycleLife",
+    "internalCellResistance",
+    "internalPackResistance",
+    "cycleLifeChargeCRate",
+    "separateCollectionSymbol",
+    "euDeclarationOfConformity",
+    "wasteBatteryPreventionManagementInfo",
+    "detailedComposition",
+    "sparePartReplacementDetails",
+    "dismantlingInformation",
+    "safetyMeasures",
+    "complianceTestReportResults",
+    "ratedCapacity",
+    "capacityFade",
+    "powerCapability",
+    "powerFade",
+    "internalResistance",
+    "internalResistanceIncrease",
+    "expectedLifetimeCyclesRest",
+    "expectedLifetimeYears",
+    "batteryStatus"
+  ],
+  "additionalProperties": false
+}

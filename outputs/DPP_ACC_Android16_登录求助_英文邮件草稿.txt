@@ -1,0 +1,17 @@
+To: EC-HELPDESK-DPP@ec.europa.eu
+Subject: DPP Registry ACC - Unable to register a passkey on Android 16
+
+Dear DPP Helpdesk,
+
+I am an external user trying to access the DPP Registry test environment at https://registry.acc.product-passport.ec.europa.eu/. I have activated my EU Login Acceptance account and can sign in to My Account with my password.
+
+On a nubia Z60 Ultra running Android 16 (Nebula AIOS 2.0.15), I selected Add a passkey in Microsoft Edge. Immediately after I selected Submit, before any prompt to save the passkey or unlock the device, EU Login displayed the following error.
+
+"Unable to create a credential. (NotReadableError - An unknown error occurred while talking to the credential manager.)"
+
+I currently only have access to this phone. Could you please confirm which second-factor methods external users can set up directly on Android for the DPP Registry ACC environment? If an Acceptance version of the EU Login mobile app is available to external users, could you share the official installation and enrolment instructions?
+
+Thank you for your assistance.
+
+Kind regards,
+Mengchang Ning

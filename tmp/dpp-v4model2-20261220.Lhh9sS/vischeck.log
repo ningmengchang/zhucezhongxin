@@ -1,0 +1,15 @@
+display
+0 0 Counter() []
+headers []
+1 0 Counter() []
+headers []
+2 0 Counter() []
+headers []
+3 0 Counter() []
+headers []
+4 0 Counter() []
+headers []
+rule bad 0 []
+rules csv 653
+machine Counter({'M': 35, 'C': 21, 'EV/LMT：M\nIND：C': 13, 'LMT/IND-BESS：C\nEV/IND-other：N/A': 6, 'V': 6, 'EV：C\nLMT/IND：N/A': 1, 'EV：M\nLMT/IND：N/A': 1})
+ids [(88, '额定容量', 'EV/LMT/IND-other/IND-BESS', 'M', 'Public'), (99, '功率', 'EV/LMT/IND-other/IND-BESS', 'M', 'Public'), (104, '往返能效', 'EV/LMT/IND-other/IND-BESS', 'V', 'Public')]

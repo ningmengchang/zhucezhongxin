@@ -1,0 +1,16 @@
+{
+  "file": "/home/ningmengchang/Desktop/注册中心/outputs/eu-dpp-registry-20261030/36_4.0客户告知函_精简版_20261117/复创电池护照语义模型4.0升级告知函_客户精简版_20261117.docx",
+  "sha256": "e3507aa98a6a6fa06a7f51092716c0ea0d931e4f8b6678c4b8e6b520749a2e94",
+  "preview_pages": 1,
+  "body_characters": 435,
+  "source_original_unchanged": true,
+  "template_font_styles_watermark_headers_footers_preserved": true,
+  "protected_parts": 23,
+  "independent_cover": false,
+  "detailed_tables": false,
+  "duplicate_short_version": false,
+  "XML_and_ZIP": "passed",
+  "PDF_CJK_coverage": "passed",
+  "visual_review": "单页逐段检查，无溢出、空白页或落款拆页。",
+  "font_note": "沿用原模板字体声明与嵌入字体；本地预览存在前版已记录的字体回退。"
+}

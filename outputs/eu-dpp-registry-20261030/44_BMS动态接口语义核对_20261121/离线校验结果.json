@@ -1,0 +1,281 @@
+{
+  "official_version": "1.0.0",
+  "scope": "逐字段子结构及四组示例离线核对，非完整护照验证，未调用运行中接口；接口标注OAS3.0.1，对其中JSONSchema2020-12关键词另行识别兼容性问题。",
+  "field_checks": [
+    {
+      "example": "EVB",
+      "category": "EVB",
+      "field": "stateOfCertifiedEnergy",
+      "official_field_schema_pass": true,
+      "errors": []
+    },
+    {
+      "example": "EVB",
+      "category": "EVB",
+      "field": "stateOfChargeHistogram",
+      "official_field_schema_pass": true,
+      "errors": []
+    },
+    {
+      "example": "EVB",
+      "category": "EVB",
+      "field": "numberOfChargingCycles",
+      "official_field_schema_pass": true,
+      "errors": []
+    },
+    {
+      "example": "EVB",
+      "category": "EVB",
+      "field": "numberOfDischargingCycles",
+      "official_field_schema_pass": true,
+      "errors": []
+    },
+    {
+      "example": "EVB",
+      "category": "EVB",
+      "field": "environmentalConditionHistogramSet",
+      "official_field_schema_pass": true,
+      "errors": []
+    },
+    {
+      "example": "EVB",
+      "category": "EVB",
+      "field": "negativeEvents",
+      "official_field_schema_pass": true,
+      "errors": []
+    },
+    {
+      "example": "LMT",
+      "category": "LMT",
+      "field": "remainingCapacity",
+      "official_field_schema_pass": true,
+      "errors": []
+    },
+    {
+      "example": "LMT",
+      "category": "LMT",
+      "field": "remainingPowerCapability",
+      "official_field_schema_pass": true,
+      "errors": []
+    },
+    {
+      "example": "LMT",
+      "category": "LMT",
+      "field": "remainingRoundTripEfficiency",
+      "official_field_schema_pass": true,
+      "errors": []
+    },
+    {
+      "example": "LMT",
+      "category": "LMT",
+      "field": "selfDischargingRateSet",
+      "official_field_schema_pass": true,
+      "errors": []
+    },
+    {
+      "example": "LMT",
+      "category": "LMT",
+      "field": "ohmicResistance",
+      "official_field_schema_pass": true,
+      "errors": []
+    },
+    {
+      "example": "LMT",
+      "category": "LMT",
+      "field": "stateOfChargeHistogram",
+      "official_field_schema_pass": true,
+      "errors": []
+    },
+    {
+      "example": "LMT",
+      "category": "LMT",
+      "field": "numberOfChargingCycles",
+      "official_field_schema_pass": true,
+      "errors": []
+    },
+    {
+      "example": "LMT",
+      "category": "LMT",
+      "field": "numberOfDischargingCycles",
+      "official_field_schema_pass": true,
+      "errors": []
+    },
+    {
+      "example": "LMT",
+      "category": "LMT",
+      "field": "environmentalConditionHistogramSet",
+      "official_field_schema_pass": true,
+      "errors": []
+    },
+    {
+      "example": "LMT",
+      "category": "LMT",
+      "field": "negativeEvents",
+      "official_field_schema_pass": true,
+      "errors": []
+    },
+    {
+      "example": "IND-BESS",
+      "category": "IND",
+      "field": "remainingCapacity",
+      "official_field_schema_pass": true,
+      "errors": []
+    },
+    {
+      "example": "IND-BESS",
+      "category": "IND",
+      "field": "remainingPowerCapability",
+      "official_field_schema_pass": true,
+      "errors": []
+    },
+    {
+      "example": "IND-BESS",
+      "category": "IND",
+      "field": "remainingRoundTripEfficiency",
+      "official_field_schema_pass": true,
+      "errors": []
+    },
+    {
+      "example": "IND-BESS",
+      "category": "IND",
+      "field": "selfDischargingRateSet",
+      "official_field_schema_pass": true,
+      "errors": []
+    },
+    {
+      "example": "IND-BESS",
+      "category": "IND",
+      "field": "ohmicResistance",
+      "official_field_schema_pass": true,
+      "errors": []
+    },
+    {
+      "example": "IND-BESS",
+      "category": "IND",
+      "field": "stateOfChargeHistogram",
+      "official_field_schema_pass": true,
+      "errors": []
+    },
+    {
+      "example": "IND-BESS",
+      "category": "IND",
+      "field": "numberOfChargingCycles",
+      "official_field_schema_pass": true,
+      "errors": []
+    },
+    {
+      "example": "IND-BESS",
+      "category": "IND",
+      "field": "numberOfDischargingCycles",
+      "official_field_schema_pass": true,
+      "errors": []
+    },
+    {
+      "example": "IND-BESS",
+      "category": "IND",
+      "field": "environmentalConditionHistogramSet",
+      "official_field_schema_pass": true,
+      "errors": []
+    },
+    {
+      "example": "IND-BESS",
+      "category": "IND",
+      "field": "negativeEvents",
+      "official_field_schema_pass": true,
+      "errors": []
+    },
+    {
+      "example": "IND-other",
+      "category": "IND",
+      "field": "stateOfChargeHistogram",
+      "official_field_schema_pass": true,
+      "errors": []
+    },
+    {
+      "example": "IND-other",
+      "category": "IND",
+      "field": "numberOfChargingCycles",
+      "official_field_schema_pass": true,
+      "errors": []
+    },
+    {
+      "example": "IND-other",
+      "category": "IND",
+      "field": "numberOfDischargingCycles",
+      "official_field_schema_pass": true,
+      "errors": []
+    },
+    {
+      "example": "IND-other",
+      "category": "IND",
+      "field": "environmentalConditionHistogramSet",
+      "official_field_schema_pass": true,
+      "errors": []
+    },
+    {
+      "example": "IND-other",
+      "category": "IND",
+      "field": "negativeEvents",
+      "official_field_schema_pass": true,
+      "errors": []
+    }
+  ],
+  "field_check_count": 31,
+  "field_check_pass_count": 31,
+  "request_examples": [
+    {
+      "example": "EVB",
+      "schema_interpretation": "JSON Schema 2020-12 interpretation, not OAS3.0 conformance",
+      "request_pass": true,
+      "errors": []
+    },
+    {
+      "example": "LMT",
+      "schema_interpretation": "JSON Schema 2020-12 interpretation, not OAS3.0 conformance",
+      "request_pass": true,
+      "errors": []
+    },
+    {
+      "example": "IND-BESS",
+      "schema_interpretation": "JSON Schema 2020-12 interpretation, not OAS3.0 conformance",
+      "request_pass": true,
+      "errors": []
+    },
+    {
+      "example": "IND-other",
+      "schema_interpretation": "JSON Schema 2020-12 interpretation, not OAS3.0 conformance",
+      "request_pass": true,
+      "errors": []
+    }
+  ],
+  "counterexamples": [
+    {
+      "case": "只含路由SN，无BMS值",
+      "api_schema_accepts": true,
+      "explanation": "采集接口允许；不能据此认定完整EV RES3已满足SOCE等required"
+    },
+    {
+      "case": "剩余容量错误使用功率单位",
+      "api_schema_accepts": true,
+      "explanation": "官方LMT SHACL限定ampereHour/milliampereHour；通用JSON Schema仅检查URI形式"
+    },
+    {
+      "case": "事故多语言值为数字",
+      "api_schema_accepts": true,
+      "explanation": "通用JSON Schema也未限制值类型；官方SHACL要求rdf:langString"
+    },
+    {
+      "case": "EV混入LMT剩余容量字段",
+      "api_schema_accepts": true,
+      "explanation": "BmsRecord不识别类别；EV SHACL对remainingCapacity设置maxCount0，需按SN类别校验"
+    },
+    {
+      "case": "SOC直方图顶层增加未知字段",
+      "api_schema_accepts": true,
+      "official_json_schema_accepts": false,
+      "official_json_schema_errors": [
+        "Unevaluated properties are not allowed ('unrecognisedField' was unexpected)"
+      ]
+    }
+  ]
+}

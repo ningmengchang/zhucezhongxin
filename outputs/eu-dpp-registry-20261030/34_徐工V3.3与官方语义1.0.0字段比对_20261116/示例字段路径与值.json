@@ -1,0 +1,263 @@
+[
+  {
+    "path": "$.batteryBasicInfo.identification.batteryBarcode",
+    "type": "str",
+    "example": "2233053A0666"
+  },
+  {
+    "path": "$.batteryBasicInfo.identification.separateCollectionSymbol",
+    "type": "str",
+    "example": "https://public_cloud_address/separateCollectionSymbol/"
+  },
+  {
+    "path": "$.batteryBasicInfo.identification.meaningOfLabelsAndSymbols",
+    "type": "str",
+    "example": "https://public_cloud_address/meaningOfLabelsAndSymbols/"
+  },
+  {
+    "path": "$.batteryBasicInfo.identification.cadmiumLeadSymbols",
+    "type": "str",
+    "example": "https://public_cloud_address/cadmiumLeadSymbols/"
+  },
+  {
+    "path": "$.batteryBasicInfo.identification.batteryCarbonFootprintLabel",
+    "type": "str",
+    "example": ""
+  },
+  {
+    "path": "$.batteryBasicInfo.manufacturing.responsibleEconomicOperatorId",
+    "type": "str",
+    "example": "15"
+  },
+  {
+    "path": "$.batteryBasicInfo.manufacturing.manufacturerName",
+    "type": "str",
+    "example": "Contemporary Amperex Technology Co., Limited"
+  },
+  {
+    "path": "$.batteryBasicInfo.manufacturing.trademark",
+    "type": "str",
+    "example": "https://public_cloud_address/trademark/"
+  },
+  {
+    "path": "$.batteryBasicInfo.manufacturing.manufacturerPostalAddress",
+    "type": "str",
+    "example": "福建省宁德市蕉城区漳湾镇新港路2号"
+  },
+  {
+    "path": "$.batteryBasicInfo.manufacturing.manufacturerWebAddress",
+    "type": "str",
+    "example": "www.catl.com"
+  },
+  {
+    "path": "$.batteryBasicInfo.manufacturing.manufacturerEmail",
+    "type": "str",
+    "example": "CATL-MKT-PR-GLOBAL5@catl.com"
+  },
+  {
+    "path": "$.batteryBasicInfo.manufacturing.manufacturingDate",
+    "type": "str",
+    "example": "2026-02-05"
+  },
+  {
+    "path": "$.batteryBasicInfo.manufacturing.manufacturingPlace",
+    "type": "str",
+    "example": "福建省宁德市蕉城区漳湾镇新港路2号"
+  },
+  {
+    "path": "$.batteryBasicInfo.manufacturing.batteryCategory",
+    "type": "str",
+    "example": "电动汽车电池"
+  },
+  {
+    "path": "$.batteryBasicInfo.manufacturing.batteryStatus",
+    "type": "str",
+    "example": "Original"
+  },
+  {
+    "path": "$.batteryBasicInfo.manufacturing.batteryChemistry",
+    "type": "str",
+    "example": "LFP"
+  },
+  {
+    "path": "$.batteryBasicInfo.manufacturing.componentPartNumbers",
+    "type": "str",
+    "example": "{\"data\":{\"bomLevel\":\"1\",\"childObjects\":[{\"bomLevel\":\"2\",\"childObjects\":[{\"bomLevel\":\"3\",\"childObjects\":[{\"bomLevel\":\"4\",\"partName\":\"密封圈垫\",\"partNumber\":\"530100-00497\"},{\"bomLevel\":\"4\",\"partName\":\"密封圈垫\",\"partNumber\":\"530100-00498\"},{\"bomLevel\":\"4\",\"partName\":\"缓冲垫_02\",\"partNumber\":\"580200-01012\"}],\"partName\":\"密封、缓冲、绝缘虚拟组件\",\"partNumber\":\"991100-00301\"}…"
+  },
+  {
+    "path": "$.batteryBasicInfo.criticalRawMaterials.criticalRawMaterials",
+    "type": "array",
+    "example": [
+      "copper",
+      "graphite",
+      "phosphorus"
+    ]
+  },
+  {
+    "path": "$.batteryBasicInfo.criticalRawMaterials.detailedComposition",
+    "type": "str",
+    "example": "https://public_cloud_address/detailedComposition/"
+  },
+  {
+    "path": "$.batteryBasicInfo.afterSales.disassemblyManual",
+    "type": "str",
+    "example": "https://public_cloud_address/disassemblyManual/"
+  },
+  {
+    "path": "$.batteryBasicInfo.afterSales.sparePartsWebAddress",
+    "type": "str",
+    "example": "https://www.catl.com/en/service/"
+  },
+  {
+    "path": "$.batteryBasicInfo.afterSales.sparePartsEmail",
+    "type": "str",
+    "example": "GSS-CustomerCenter@catl.com"
+  },
+  {
+    "path": "$.batteryBasicInfo.afterSales.sparePartsList",
+    "type": "str",
+    "example": "{\"data\":[{\"parentNumber\":\"\",\"partDescribe\":\"系统产品_DFM_52.57kWh_148Ah_1P96S\",\"standardDosage\":\"\",\"unit\":\"set\",\"version\":\"5.3\"},{\"parentNumber\":\"PCAR01-00071\",\"partDescribe\":\"电池包总成\",\"standardDosage\":\"1.0\",\"unit\":\"pcs\",\"version\":\"2.3\"},{\"parentNumber\":\"770252-00125\",\"partDescribe\":\"密封、缓冲、绝缘虚拟组件\",\"standardDosage\":\"1.0\",\"unit\":\"pcs\",\"version\":\"2.2\"},{\"pa…"
+  },
+  {
+    "path": "$.batteryBasicInfo.afterSales.wastePrevention",
+    "type": "str",
+    "example": "https://public_cloud_address/wastePrevention/"
+  },
+  {
+    "path": "$.batteryBasicInfo.afterSales.separateCollection",
+    "type": "str",
+    "example": "https://public_cloud_address/separateCollection/"
+  },
+  {
+    "path": "$.batteryBasicInfo.afterSales.recyclingOperations",
+    "type": "str",
+    "example": "https://public_cloud_address/recyclingOperations/"
+  },
+  {
+    "path": "$.performanceAndSafety.performanceParams.batteryWeight",
+    "type": "str",
+    "example": "535kg"
+  },
+  {
+    "path": "$.performanceAndSafety.performanceParams.ratedCapacity",
+    "type": "str",
+    "example": "75MWh"
+  },
+  {
+    "path": "$.performanceAndSafety.performanceParams.capacityFade",
+    "type": "str",
+    "example": "12@3239cycle@25℃"
+  },
+  {
+    "path": "$.performanceAndSafety.performanceParams.nominalVoltage",
+    "type": "str",
+    "example": "367V"
+  },
+  {
+    "path": "$.performanceAndSafety.performanceParams.minimumVoltage",
+    "type": "str",
+    "example": "228.00V"
+  },
+  {
+    "path": "$.performanceAndSafety.performanceParams.maximumVoltage",
+    "type": "str",
+    "example": "433.2V"
+  },
+  {
+    "path": "$.performanceAndSafety.performanceParams.originalPowerCapability",
+    "type": "str",
+    "example": "275kw"
+  },
+  {
+    "path": "$.performanceAndSafety.performanceParams.powerCapabilityFade",
+    "type": "str",
+    "example": "0@3239cycle@25℃"
+  },
+  {
+    "path": "$.performanceAndSafety.performanceParams.maxPermittedBatteryPower",
+    "type": "str",
+    "example": "550kw"
+  },
+  {
+    "path": "$.performanceAndSafety.performanceParams.powerToEnergyRatio",
+    "type": "str",
+    "example": "7.3"
+  },
+  {
+    "path": "$.performanceAndSafety.performanceParams.initialRoundTripEfficiency",
+    "type": "str",
+    "example": "93.5±0.9@BOL@0.5P@25℃"
+  },
+  {
+    "path": "$.performanceAndSafety.performanceParams.roundTripEfficiencyAt50Percent",
+    "type": "str",
+    "example": "93.5±0.9@BOL@0.5P@25℃"
+  },
+  {
+    "path": "$.performanceAndSafety.performanceParams.remainingRoundTripEfficiency",
+    "type": "str",
+    "example": "2.2@3239cycle@25℃"
+  },
+  {
+    "path": "$.performanceAndSafety.performanceParams.initialInternalResistanceCell",
+    "type": "str",
+    "example": "80mΩ"
+  },
+  {
+    "path": "$.performanceAndSafety.performanceParams.initialInternalResistancePack",
+    "type": "str",
+    "example": "80mΩ"
+  },
+  {
+    "path": "$.performanceAndSafety.performanceParams.irIncrease",
+    "type": "str",
+    "example": "0"
+  },
+  {
+    "path": "$.performanceAndSafety.performanceParams.expectedLifetime",
+    "type": "str",
+    "example": "10years"
+  },
+  {
+    "path": "$.performanceAndSafety.performanceParams.cycleLifeReferenceTest",
+    "type": "str",
+    "example": "25℃ FC/1C"
+  },
+  {
+    "path": "$.performanceAndSafety.performanceParams.cRateCycleLife",
+    "type": "str",
+    "example": "1.35"
+  },
+  {
+    "path": "$.performanceAndSafety.performanceParams.capacityThresholdForExhaustion",
+    "type": "str",
+    "example": "70"
+  },
+  {
+    "path": "$.performanceAndSafety.performanceParams.warrantyPeriod",
+    "type": "str",
+    "example": "10"
+  },
+  {
+    "path": "$.performanceAndSafety.performanceParams.tempRangeIdleLower",
+    "type": "str",
+    "example": "30℃"
+  },
+  {
+    "path": "$.performanceAndSafety.performanceParams.tempRangeIdleUpper",
+    "type": "str",
+    "example": "60℃"
+  },
+  {
+    "path": "$.performanceAndSafety.safetyInstructions.extinguishingAgent",
+    "type": "array",
+    "example": [
+      "CO2 or dry chemical extinguisher"
+    ]
+  },
+  {
+    "path": "$.performanceAndSafety.safetyInstructions.safetyInstructions",
+    "type": "str",
+    "example": "https://public_cloud_address/safetyInstructions/"
+  }
+]

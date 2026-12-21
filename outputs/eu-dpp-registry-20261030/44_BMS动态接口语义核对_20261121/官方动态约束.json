@@ -1,0 +1,954 @@
+{
+  "baseline": "Official semantic artifacts 1.0.0",
+  "source_integrity": [
+    {
+      "file": "core/1.0.0/schemas/common.schema.json",
+      "official_zip_identical": true
+    },
+    {
+      "file": "product/batteries/1.0.0/schemas/res3-batteries.schema.json",
+      "official_zip_identical": true
+    },
+    {
+      "file": "product/batteries/1.0.0/shapes/res3-batteries-shapes.ttl",
+      "official_zip_identical": true
+    },
+    {
+      "file": "product/batteries/1.0.0/vocabs/battery-vocabulary.ttl",
+      "official_zip_identical": true
+    },
+    {
+      "file": "product/batteries/1.0.0/vocabs/battery-status.ttl",
+      "official_zip_identical": true
+    },
+    {
+      "file": "product/batteries/subgroup/evb/1.0.0/schemas/res3-evb.schema.json",
+      "official_zip_identical": true
+    },
+    {
+      "file": "product/batteries/subgroup/evb/1.0.0/shapes/res3-evb-shapes.ttl",
+      "official_zip_identical": true
+    },
+    {
+      "file": "product/batteries/subgroup/lmt/1.0.0/schemas/res3-lmt.schema.json",
+      "official_zip_identical": true
+    },
+    {
+      "file": "product/batteries/subgroup/lmt/1.0.0/shapes/res3-lmt-shapes.ttl",
+      "official_zip_identical": true
+    },
+    {
+      "file": "product/batteries/subgroup/ind/1.0.0/schemas/res3-ind.schema.json",
+      "official_zip_identical": true
+    },
+    {
+      "file": "product/batteries/subgroup/ind/1.0.0/shapes/res3-ind-shapes.ttl",
+      "official_zip_identical": true
+    }
+  ],
+  "schema_files": {
+    "battery": "product/batteries/1.0.0/schemas/res3-batteries.schema.json",
+    "evb": "product/batteries/subgroup/evb/1.0.0/schemas/res3-evb.schema.json",
+    "lmt": "product/batteries/subgroup/lmt/1.0.0/schemas/res3-lmt.schema.json",
+    "ind": "product/batteries/subgroup/ind/1.0.0/schemas/res3-ind.schema.json"
+  },
+  "fields": [
+    {
+      "field": "roundTripEnergyEfficiency",
+      "schema_file": "product/batteries/1.0.0/schemas/res3-batteries.schema.json",
+      "schema_line": 7,
+      "json_contract": {
+        "$ref": "https://repository.product-passport.ec.europa.eu/core/1.0.0/schemas/common.schema.json#/$defs/unitValue",
+        "message": {
+          "type": "SEM-BAT-MSG-070"
+        }
+      },
+      "required_by_category": {
+        "evb": {
+          "declared_in_json_schema": true,
+          "required_in_json_schema": false
+        },
+        "lmt": {
+          "declared_in_json_schema": true,
+          "required_in_json_schema": false
+        },
+        "ind": {
+          "declared_in_json_schema": true,
+          "required_in_json_schema": false
+        }
+      },
+      "shacl_unit_local_names": [
+        "percent"
+      ],
+      "vocabulary_definition": "Where applicable, energy round trip efficiency [%]",
+      "vocabulary_scope_note": "Regulation (EU) 2023/1542 - Annex XIII 4 (a) - as defined in Annex IV (6) for the batteries in the scope of the Annex. Restricted: Only to persons with legitimate interest (individual battery). EV: If applicable, LMT: If applicable, Industrial: Only for rechargeable batteries, if applicable.The dynamic dimension of this item is to reflect that the parameters may need to be updated where there is a status change of the battery."
+    },
+    {
+      "field": "roundTripEnergyEfficiencyFade",
+      "schema_file": "product/batteries/1.0.0/schemas/res3-batteries.schema.json",
+      "schema_line": 13,
+      "json_contract": {
+        "$ref": "https://repository.product-passport.ec.europa.eu/core/1.0.0/schemas/common.schema.json#/$defs/unitValue",
+        "message": {
+          "type": "SEM-BAT-MSG-071"
+        }
+      },
+      "required_by_category": {
+        "evb": {
+          "declared_in_json_schema": true,
+          "required_in_json_schema": false
+        },
+        "lmt": {
+          "declared_in_json_schema": true,
+          "required_in_json_schema": false
+        },
+        "ind": {
+          "declared_in_json_schema": true,
+          "required_in_json_schema": false
+        }
+      },
+      "shacl_unit_local_names": [
+        "percent"
+      ],
+      "vocabulary_definition": "Where applicable, energy round trip efficiency fade [%]",
+      "vocabulary_scope_note": "Regulation (EU) 2023/1542 - Annex XIII 4 (a). Restricted: Only to persons with legitimate interest (individual battery). EV: If applicable, LMT: If applicable, Industrial: Only for rechargeable batteries, if applicable.The dynamic dimension of this item is to reflect that the parameters may need to be updated where there is a status change of the battery."
+    },
+    {
+      "field": "batteryStatus",
+      "schema_file": "product/batteries/1.0.0/schemas/res3-batteries.schema.json",
+      "schema_line": 19,
+      "json_contract": {
+        "type": "string",
+        "$comment": "Controlled vocabulary: https://repository.product-passport.ec.europa.eu/product/batteries/vocabs/battery-status#.",
+        "pattern": "^https://repository.product-passport.ec.europa.eu/product/batteries/vocabs/battery-status#[a-zA-Z]+$",
+        "minLength": 1,
+        "message": {
+          "type": "SEM-BAT-MSG-082"
+        }
+      },
+      "required_by_category": {
+        "evb": {
+          "declared_in_json_schema": true,
+          "required_in_json_schema": true
+        },
+        "lmt": {
+          "declared_in_json_schema": true,
+          "required_in_json_schema": true
+        },
+        "ind": {
+          "declared_in_json_schema": true,
+          "required_in_json_schema": true
+        }
+      },
+      "shacl_unit_local_names": [],
+      "vocabulary_definition": "Information on the status of the battery, defined as ‘original’, ‘repurposed’, ‘re-used’, ‘remanufactured’ or ‘waste’ [code list]",
+      "vocabulary_scope_note": "Regulation (EU) 2023/1542 - Annex XIII 4 (c) - as defined in Article 3 (1) (32) for “remanufacturing” and 3 (2) (2)(a) for “waste”. Restricted: Only to persons with legitimate interest (individual battery). EV: Mandatory, LMT: Mandatory, Industrial: Mandatory."
+    },
+    {
+      "field": "numberOfChargingCycles",
+      "schema_file": "product/batteries/1.0.0/schemas/res3-batteries.schema.json",
+      "schema_line": 28,
+      "json_contract": {
+        "type": "array",
+        "items": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "message": {
+          "type": "SEM-BAT-MSG-083"
+        }
+      },
+      "required_by_category": {
+        "evb": {
+          "declared_in_json_schema": true,
+          "required_in_json_schema": false
+        },
+        "lmt": {
+          "declared_in_json_schema": true,
+          "required_in_json_schema": false
+        },
+        "ind": {
+          "declared_in_json_schema": true,
+          "required_in_json_schema": false
+        }
+      },
+      "shacl_unit_local_names": [],
+      "vocabulary_definition": "The number of charging cycles [number]",
+      "vocabulary_scope_note": "Regulation (EU) 2023/1542 - Annex XIII 4 (d) . Restricted: Only to persons with legitimate interest (individual battery). EV: Applicable as soon as the battery starts to be used, LMT: Applicable as soon as the battery starts to be used, Industrial: Applicable as soon as the battery starts to be used."
+    },
+    {
+      "field": "numberOfDischargingCycles",
+      "schema_file": "product/batteries/1.0.0/schemas/res3-batteries.schema.json",
+      "schema_line": 38,
+      "json_contract": {
+        "type": "array",
+        "items": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "message": {
+          "type": "SEM-BAT-MSG-084"
+        }
+      },
+      "required_by_category": {
+        "evb": {
+          "declared_in_json_schema": true,
+          "required_in_json_schema": false
+        },
+        "lmt": {
+          "declared_in_json_schema": true,
+          "required_in_json_schema": false
+        },
+        "ind": {
+          "declared_in_json_schema": true,
+          "required_in_json_schema": false
+        }
+      },
+      "shacl_unit_local_names": [],
+      "vocabulary_definition": "The number of discharging cycles [number]",
+      "vocabulary_scope_note": "Regulation (EU) 2023/1542 - Annex XIII 4 (d) . Restricted: Only to persons with legitimate interest (individual battery). EV: Applicable as soon as the battery starts to be used, LMT: Applicable as soon as the battery starts to be used, Industrial: Applicable as soon as the battery starts to be used."
+    },
+    {
+      "field": "negativeEvents",
+      "schema_file": "product/batteries/1.0.0/schemas/res3-batteries.schema.json",
+      "schema_line": 48,
+      "json_contract": {
+        "$ref": "https://repository.product-passport.ec.europa.eu/core/1.0.0/schemas/common.schema.json#/$defs/multiLanguage",
+        "message": {
+          "type": "SEM-BAT-MSG-085"
+        }
+      },
+      "required_by_category": {
+        "evb": {
+          "declared_in_json_schema": true,
+          "required_in_json_schema": false
+        },
+        "lmt": {
+          "declared_in_json_schema": true,
+          "required_in_json_schema": false
+        },
+        "ind": {
+          "declared_in_json_schema": true,
+          "required_in_json_schema": false
+        }
+      },
+      "shacl_unit_local_names": [],
+      "vocabulary_definition": "Negative events, such as accidents [multiple free texts]",
+      "vocabulary_scope_note": "Regulation (EU) 2023/1542 - Annex XIII 4 (d) . Restricted: Only to persons with legitimate interest (individual battery). EV: Applicable as soon as the battery starts to be used, LMT: Applicable as soon as the battery starts to be used, Industrial: Applicable as soon as the battery starts to be used."
+    },
+    {
+      "field": "environmentalConditionHistogramSet",
+      "schema_file": "product/batteries/1.0.0/schemas/res3-batteries.schema.json",
+      "schema_line": 54,
+      "json_contract": {
+        "type": "object",
+        "properties": {
+          "environmentalConditionHistogram": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "allOf": [
+                {
+                  "$ref": "https://repository.product-passport.ec.europa.eu/core/1.0.0/schemas/common.schema.json#/$defs/histogram"
+                },
+                {
+                  "properties": {
+                    "observedCharacteristic": {
+                      "type": "string",
+                      "minLength": 1,
+                      "$comment": "Controlled vocabulary: https://repository.product-passport.ec.europa.eu/core/vocabs/observed-characteristic#.",
+                      "pattern": "^https://repository.product-passport.ec.europa.eu/core/vocabs/observed-characteristic#[a-zA-Z]+$"
+                    }
+                  },
+                  "required": [
+                    "observedCharacteristic"
+                  ]
+                }
+              ],
+              "unevaluatedProperties": false
+            },
+            "message": {
+              "type": "SEM-BAT-MSG-087"
+            },
+            "additionalProperties": false
+          }
+        },
+        "required": [
+          "environmentalConditionHistogram"
+        ],
+        "message": {
+          "type": "SEM-BAT-MSG-086"
+        }
+      },
+      "required_by_category": {
+        "evb": {
+          "declared_in_json_schema": true,
+          "required_in_json_schema": false
+        },
+        "lmt": {
+          "declared_in_json_schema": true,
+          "required_in_json_schema": false
+        },
+        "ind": {
+          "declared_in_json_schema": true,
+          "required_in_json_schema": false
+        }
+      },
+      "shacl_unit_local_names": [],
+      "vocabulary_definition": "Periodically recorded information on the operating environmental conditions, including temperature [code list, histogram, related units]",
+      "vocabulary_scope_note": "Regulation (EU) 2023/1542 - Annex XIII 4 (d) . Restricted: Only to persons with legitimate interest (individual battery). EV: Applicable as soon as the battery starts to be used, LMT: Applicable as soon as the battery starts to be used, Industrial: Applicable as soon as the battery starts to be used."
+    },
+    {
+      "field": "stateOfChargeHistogram",
+      "schema_file": "product/batteries/1.0.0/schemas/res3-batteries.schema.json",
+      "schema_line": 88,
+      "json_contract": {
+        "type": "array",
+        "minItems": 1,
+        "items": {
+          "$ref": "https://repository.product-passport.ec.europa.eu/core/1.0.0/schemas/common.schema.json#/$defs/histogram",
+          "unevaluatedProperties": false
+        },
+        "message": {
+          "type": "SEM-BAT-MSG-088"
+        }
+      },
+      "required_by_category": {
+        "evb": {
+          "declared_in_json_schema": true,
+          "required_in_json_schema": false
+        },
+        "lmt": {
+          "declared_in_json_schema": true,
+          "required_in_json_schema": false
+        },
+        "ind": {
+          "declared_in_json_schema": true,
+          "required_in_json_schema": false
+        }
+      },
+      "shacl_unit_local_names": [],
+      "vocabulary_definition": "Periodically recorded information on the state of charge [histogram, %]",
+      "vocabulary_scope_note": "Regulation (EU) 2023/1542 - Annex XIII 4 (d) . Restricted: Only to persons with legitimate interest (individual battery). EV: Applicable as soon as the battery starts to be used, LMT: Applicable as soon as the battery starts to be used, Industrial: Applicable as soon as the battery starts to be used."
+    },
+    {
+      "field": "ratedCapacity",
+      "schema_file": "product/batteries/subgroup/evb/1.0.0/schemas/res3-evb.schema.json",
+      "schema_line": 10,
+      "json_contract": {
+        "$ref": "https://repository.product-passport.ec.europa.eu/core/1.0.0/schemas/common.schema.json#/$defs/unitValue",
+        "message": {
+          "type": "SEM-BAT-MSG-064"
+        }
+      },
+      "required_by_category": {
+        "evb": {
+          "declared_in_json_schema": true,
+          "required_in_json_schema": true
+        },
+        "lmt": {
+          "declared_in_json_schema": true,
+          "required_in_json_schema": true
+        },
+        "ind": {
+          "declared_in_json_schema": true,
+          "required_in_json_schema": false
+        }
+      },
+      "shacl_unit_local_names": [
+        "ampereHour",
+        "milliampereHour"
+      ],
+      "vocabulary_definition": "Rated capacity (Ah)",
+      "vocabulary_scope_note": "Regulation (EU) 2023/1542 - Annex XIII 4 (a) - as defined in Annex IV (1) for the batteries in the scope of the Annex. Restricted: Only to persons with legitimate interest (individual battery). EV: Same as data point 11 (capacity), LMT: Same as data point 11 (capacity), Industrial: Same as data point 11 (capacity); only for rechargeable batteries.The dynamic dimension of this item is to reflect that the parameters may need to be updated where there is a status change of the battery."
+    },
+    {
+      "field": "capacityFade",
+      "schema_file": "product/batteries/subgroup/evb/1.0.0/schemas/res3-evb.schema.json",
+      "schema_line": 16,
+      "json_contract": {
+        "$ref": "https://repository.product-passport.ec.europa.eu/core/1.0.0/schemas/common.schema.json#/$defs/unitValue",
+        "message": {
+          "type": "SEM-BAT-MSG-065"
+        }
+      },
+      "required_by_category": {
+        "evb": {
+          "declared_in_json_schema": true,
+          "required_in_json_schema": true
+        },
+        "lmt": {
+          "declared_in_json_schema": true,
+          "required_in_json_schema": true
+        },
+        "ind": {
+          "declared_in_json_schema": true,
+          "required_in_json_schema": false
+        }
+      },
+      "shacl_unit_local_names": [
+        "percent"
+      ],
+      "vocabulary_definition": "Capacity fade [%]",
+      "vocabulary_scope_note": "Regulation (EU) 2023/1542 - Annex XIII 4 (a) - as defined in Annex III B (1) and Annex IV (2) for the batteries in the scope of the Annex. Restricted: Only to persons with legitimate interest (individual battery). EV: Mandatory, LMT: Mandatory, Industrial: Only for rechargeable batteries.The dynamic dimension of this item is to reflect that the parameters may need to be updated where there is a status change of the battery."
+    },
+    {
+      "field": "powerCapability",
+      "schema_file": "product/batteries/subgroup/evb/1.0.0/schemas/res3-evb.schema.json",
+      "schema_line": 22,
+      "json_contract": {
+        "$ref": "https://repository.product-passport.ec.europa.eu/core/1.0.0/schemas/common.schema.json#/$defs/unitValue",
+        "message": {
+          "type": "SEM-BAT-MSG-066"
+        }
+      },
+      "required_by_category": {
+        "evb": {
+          "declared_in_json_schema": true,
+          "required_in_json_schema": true
+        },
+        "lmt": {
+          "declared_in_json_schema": true,
+          "required_in_json_schema": true
+        },
+        "ind": {
+          "declared_in_json_schema": true,
+          "required_in_json_schema": false
+        }
+      },
+      "shacl_unit_local_names": [
+        "watt"
+      ],
+      "vocabulary_definition": "Power [unit W]",
+      "vocabulary_scope_note": "Regulation (EU) 2023/1542 - Annex XIII 4 (a) - as defined in Annex IV (3) for the batteries in the scope of the Annex. Restricted: Only to persons with legitimate interest (individual battery). EV: Mandatory, LMT: Mandatory, Industrial: Only for rechargeable batteries.The dynamic dimension of this item is to reflect that the parameters may need to be updated where there is a status change of the battery."
+    },
+    {
+      "field": "powerFade",
+      "schema_file": "product/batteries/subgroup/evb/1.0.0/schemas/res3-evb.schema.json",
+      "schema_line": 28,
+      "json_contract": {
+        "$ref": "https://repository.product-passport.ec.europa.eu/core/1.0.0/schemas/common.schema.json#/$defs/unitValue",
+        "message": {
+          "type": "SEM-BAT-MSG-067"
+        }
+      },
+      "required_by_category": {
+        "evb": {
+          "declared_in_json_schema": true,
+          "required_in_json_schema": true
+        },
+        "lmt": {
+          "declared_in_json_schema": true,
+          "required_in_json_schema": true
+        },
+        "ind": {
+          "declared_in_json_schema": true,
+          "required_in_json_schema": false
+        }
+      },
+      "shacl_unit_local_names": [
+        "percent"
+      ],
+      "vocabulary_definition": "Power fade [%]",
+      "vocabulary_scope_note": "Regulation (EU) 2023/1542 - Annex XIII 4 (a) - as defined in Annex IV (4) for the batteries in the scope of the Annex. Restricted: Only to persons with legitimate interest (individual battery). EV: Mandatory, LMT: Mandatory, Industrial: Only for rechargeable batteries.The dynamic dimension of this item is to reflect that the parameters may need to be updated where there is a status change of the battery."
+    },
+    {
+      "field": "internalResistance",
+      "schema_file": "product/batteries/subgroup/evb/1.0.0/schemas/res3-evb.schema.json",
+      "schema_line": 34,
+      "json_contract": {
+        "$ref": "https://repository.product-passport.ec.europa.eu/core/1.0.0/schemas/common.schema.json#/$defs/unitValue",
+        "message": {
+          "type": "SEM-BAT-MSG-068"
+        }
+      },
+      "required_by_category": {
+        "evb": {
+          "declared_in_json_schema": true,
+          "required_in_json_schema": true
+        },
+        "lmt": {
+          "declared_in_json_schema": true,
+          "required_in_json_schema": true
+        },
+        "ind": {
+          "declared_in_json_schema": true,
+          "required_in_json_schema": false
+        }
+      },
+      "shacl_unit_local_names": [
+        "ohm"
+      ],
+      "vocabulary_definition": "Internal resistance [unit Ω]",
+      "vocabulary_scope_note": "Regulation (EU) 2023/1542 - Annex XIII 4 (a) - as defined in Annex IV (5) for the batteries in the scope of the Annex. Restricted: Only to persons with legitimate interest (individual battery). EV: Mandatory, LMT: Mandatory, Industrial: Only for rechargeable batteries.The dynamic dimension of this item is to reflect that the parameters may need to be updated where there is a status change of the battery."
+    },
+    {
+      "field": "internalResistanceIncrease",
+      "schema_file": "product/batteries/subgroup/evb/1.0.0/schemas/res3-evb.schema.json",
+      "schema_line": 40,
+      "json_contract": {
+        "$ref": "https://repository.product-passport.ec.europa.eu/core/1.0.0/schemas/common.schema.json#/$defs/unitValue",
+        "message": {
+          "type": "SEM-BAT-MSG-069"
+        }
+      },
+      "required_by_category": {
+        "evb": {
+          "declared_in_json_schema": true,
+          "required_in_json_schema": true
+        },
+        "lmt": {
+          "declared_in_json_schema": true,
+          "required_in_json_schema": true
+        },
+        "ind": {
+          "declared_in_json_schema": true,
+          "required_in_json_schema": false
+        }
+      },
+      "shacl_unit_local_names": [
+        "percent"
+      ],
+      "vocabulary_definition": "Internal resistance increase [%]",
+      "vocabulary_scope_note": "Regulation (EU) 2023/1542 - Annex XIII 4 (a). Restricted: Only to persons with legitimate interest (individual battery). EV: Mandatory, LMT: Mandatory, Industrial: Only for rechargeable batteries.The dynamic dimension of this item is to reflect that the parameters may need to be updated where there is a status change of the battery."
+    },
+    {
+      "field": "expectedLifetimeCyclesRest",
+      "schema_file": "product/batteries/subgroup/evb/1.0.0/schemas/res3-evb.schema.json",
+      "schema_line": 46,
+      "json_contract": {
+        "type": "integer",
+        "minimum": 1,
+        "message": {
+          "type": "SEM-BAT-MSG-072"
+        }
+      },
+      "required_by_category": {
+        "evb": {
+          "declared_in_json_schema": true,
+          "required_in_json_schema": true
+        },
+        "lmt": {
+          "declared_in_json_schema": true,
+          "required_in_json_schema": true
+        },
+        "ind": {
+          "declared_in_json_schema": true,
+          "required_in_json_schema": false
+        }
+      },
+      "shacl_unit_local_names": [],
+      "vocabulary_definition": "The expected lifetime of the battery under the reference conditions for which it has been designed, in terms of cycles, except for non-cycle applications [number]",
+      "vocabulary_scope_note": "Regulation (EU) 2023/1542 - Annex XIII 4 (a) - as defined in Art 3 (1) (59) for lifetime. Restricted: Only to persons with legitimate interest (individual battery). EV: Mandatory, LMT: Mandatory, Industrial: Only for rechargeable batteries and except for non-cycle applications.The dynamic dimension of this item is to reflect that the parameters may need to be updated where there is a status change of the battery."
+    },
+    {
+      "field": "expectedLifetimeYears",
+      "schema_file": "product/batteries/subgroup/evb/1.0.0/schemas/res3-evb.schema.json",
+      "schema_line": 53,
+      "json_contract": {
+        "type": "integer",
+        "minimum": 1,
+        "message": {
+          "type": "SEM-BAT-MSG-073"
+        }
+      },
+      "required_by_category": {
+        "evb": {
+          "declared_in_json_schema": true,
+          "required_in_json_schema": true
+        },
+        "lmt": {
+          "declared_in_json_schema": true,
+          "required_in_json_schema": true
+        },
+        "ind": {
+          "declared_in_json_schema": true,
+          "required_in_json_schema": false
+        }
+      },
+      "shacl_unit_local_names": [],
+      "vocabulary_definition": "The expected lifetime of the battery under the reference conditions for which it has been designed [years]",
+      "vocabulary_scope_note": "Regulation (EU) 2023/1542 - Annex XIII 4 (a) - as defined in Art 3 (1) (59) for lifetime. Restricted: Only to persons with legitimate interest (individual battery). EV: Mandatory, LMT: Mandatory, Industrial: Only for rechargeable batteries.The dynamic dimension of this item is to reflect that the parameters may need to be updated where there is a status change of the battery."
+    },
+    {
+      "field": "stateOfCertifiedEnergy",
+      "schema_file": "product/batteries/subgroup/evb/1.0.0/schemas/res3-evb.schema.json",
+      "schema_line": 60,
+      "json_contract": {
+        "$ref": "https://repository.product-passport.ec.europa.eu/core/1.0.0/schemas/common.schema.json#/$defs/unitValue",
+        "message": {
+          "type": "SEM-BAT-MSG-074"
+        }
+      },
+      "required_by_category": {
+        "evb": {
+          "declared_in_json_schema": true,
+          "required_in_json_schema": true
+        },
+        "lmt": {
+          "declared_in_json_schema": false,
+          "required_in_json_schema": false,
+          "shacl_forbidden": true
+        },
+        "ind": {
+          "declared_in_json_schema": false,
+          "required_in_json_schema": false,
+          "shacl_forbidden": true
+        }
+      },
+      "shacl_unit_local_names": [
+        "percent"
+      ],
+      "vocabulary_definition": "Information on the state of health of the battery pursuant to Article 14: state of certified energy (SOCE) [%]",
+      "vocabulary_scope_note": "Regulation (EU) 2023/1542 - Annex XIII 4 (b). Restricted: Only to persons with legitimate interest (individual battery). EV: Mandatory, LMT: Not to be filled/displayed, Industrial: Not to be filled/displayed."
+    },
+    {
+      "field": "remainingCapacity",
+      "schema_file": "product/batteries/subgroup/lmt/1.0.0/schemas/res3-lmt.schema.json",
+      "schema_line": 60,
+      "json_contract": {
+        "$ref": "https://repository.product-passport.ec.europa.eu/core/1.0.0/schemas/common.schema.json#/$defs/unitValue",
+        "message": {
+          "type": "SEM-BAT-MSG-075"
+        }
+      },
+      "required_by_category": {
+        "evb": {
+          "declared_in_json_schema": false,
+          "required_in_json_schema": false,
+          "shacl_forbidden": true
+        },
+        "lmt": {
+          "declared_in_json_schema": true,
+          "required_in_json_schema": true
+        },
+        "ind": {
+          "declared_in_json_schema": true,
+          "required_in_json_schema": false
+        }
+      },
+      "shacl_unit_local_names": [
+        "ampereHour",
+        "milliampereHour"
+      ],
+      "vocabulary_definition": "Information on the state of health of the battery pursuant to Article 14: remaining capacity [unit Ah]",
+      "vocabulary_scope_note": "Regulation (EU) 2023/1542 - Annex XIII 4 (b). Restricted: Only to persons with legitimate interest (individual battery). EV: Not to be filled/displayed, LMT: Mandatory, Industrial: Only for stationary battery energy storage systems and if they have a battery management system."
+    },
+    {
+      "field": "remainingPowerCapability",
+      "schema_file": "product/batteries/subgroup/lmt/1.0.0/schemas/res3-lmt.schema.json",
+      "schema_line": 66,
+      "json_contract": {
+        "$ref": "https://repository.product-passport.ec.europa.eu/core/1.0.0/schemas/common.schema.json#/$defs/unitValue",
+        "message": {
+          "type": "SEM-BAT-MSG-076"
+        }
+      },
+      "required_by_category": {
+        "evb": {
+          "declared_in_json_schema": false,
+          "required_in_json_schema": false,
+          "shacl_forbidden": true
+        },
+        "lmt": {
+          "declared_in_json_schema": true,
+          "required_in_json_schema": true
+        },
+        "ind": {
+          "declared_in_json_schema": true,
+          "required_in_json_schema": false
+        }
+      },
+      "shacl_unit_local_names": [
+        "watt"
+      ],
+      "vocabulary_definition": "Information on the state of health of the battery pursuant to Article 14: where possible, the remaining power capability [unit W]",
+      "vocabulary_scope_note": "Regulation (EU) 2023/1542 - Annex XIII 4 (b). Restricted: Only to persons with legitimate interest (individual battery). EV: Not to be filled/displayed, LMT: Mandatory, Industrial: Only for stationary battery energy storage systems and if they have a battery management system."
+    },
+    {
+      "field": "remainingRoundTripEfficiency",
+      "schema_file": "product/batteries/subgroup/lmt/1.0.0/schemas/res3-lmt.schema.json",
+      "schema_line": 72,
+      "json_contract": {
+        "$ref": "https://repository.product-passport.ec.europa.eu/core/1.0.0/schemas/common.schema.json#/$defs/unitValue",
+        "message": {
+          "type": "SEM-BAT-MSG-077"
+        }
+      },
+      "required_by_category": {
+        "evb": {
+          "declared_in_json_schema": false,
+          "required_in_json_schema": false,
+          "shacl_forbidden": true
+        },
+        "lmt": {
+          "declared_in_json_schema": true,
+          "required_in_json_schema": true
+        },
+        "ind": {
+          "declared_in_json_schema": true,
+          "required_in_json_schema": false
+        }
+      },
+      "shacl_unit_local_names": [
+        "percent"
+      ],
+      "vocabulary_definition": "Information on the state of health of the battery pursuant to Article 14: where possible, the remaining round-trip efficiency [%]",
+      "vocabulary_scope_note": "Regulation (EU) 2023/1542 - Annex XIII 4 (b). Restricted: Only to persons with legitimate interest (individual battery). EV: Not to be filled/displayed, LMT: Mandatory, Industrial: Only for stationary battery energy storage systems and if they have a battery management system."
+    },
+    {
+      "field": "selfDischargingRateSet",
+      "schema_file": "product/batteries/subgroup/lmt/1.0.0/schemas/res3-lmt.schema.json",
+      "schema_line": 78,
+      "json_contract": {
+        "type": "object",
+        "properties": {
+          "selfDischargingRate": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "$ref": "https://repository.product-passport.ec.europa.eu/core/1.0.0/schemas/common.schema.json#/$defs/unitValue"
+            },
+            "message": {
+              "type": "SEM-BAT-MSG-080"
+            }
+          },
+          "recordedTime": {
+            "type": "string",
+            "format": "date-time",
+            "message": {
+              "type": "SEM-COM-MSG-011"
+            }
+          }
+        },
+        "required": [
+          "selfDischargingRate",
+          "recordedTime"
+        ],
+        "message": {
+          "type": "SEM-BAT-MSG-078"
+        }
+      },
+      "required_by_category": {
+        "evb": {
+          "declared_in_json_schema": false,
+          "required_in_json_schema": false,
+          "shacl_forbidden": true
+        },
+        "lmt": {
+          "declared_in_json_schema": true,
+          "required_in_json_schema": true
+        },
+        "ind": {
+          "declared_in_json_schema": true,
+          "required_in_json_schema": false
+        }
+      },
+      "shacl_unit_local_names": [
+        "percent"
+      ],
+      "vocabulary_definition": "Information on the state of health of the battery pursuant to Article 14: where possible, the evolution of self-discharging rates [timestamp, decrease % per year]",
+      "vocabulary_scope_note": "Regulation (EU) 2023/1542 - Annex XIII 4 (b). Restricted: Only to persons with legitimate interest (individual battery). EV: Not to be filled/displayed, LMT: Mandatory, Industrial: Only for stationary battery energy storage systems and if they have a battery management system."
+    },
+    {
+      "field": "ohmicResistance",
+      "schema_file": "product/batteries/subgroup/lmt/1.0.0/schemas/res3-lmt.schema.json",
+      "schema_line": 106,
+      "json_contract": {
+        "$ref": "https://repository.product-passport.ec.europa.eu/core/1.0.0/schemas/common.schema.json#/$defs/unitValue",
+        "message": {
+          "type": "SEM-BAT-MSG-081"
+        }
+      },
+      "required_by_category": {
+        "evb": {
+          "declared_in_json_schema": false,
+          "required_in_json_schema": false,
+          "shacl_forbidden": true
+        },
+        "lmt": {
+          "declared_in_json_schema": true,
+          "required_in_json_schema": true
+        },
+        "ind": {
+          "declared_in_json_schema": true,
+          "required_in_json_schema": false
+        }
+      },
+      "shacl_unit_local_names": [
+        "ohm"
+      ],
+      "vocabulary_definition": "Information on the state of health of the battery pursuant to Article 14: where possible, the ohmic resistance [unit Ω]",
+      "vocabulary_scope_note": "Regulation (EU) 2023/1542 - Annex XIII 4 (b). Restricted: Only to persons with legitimate interest (individual battery). EV: Not to be filled/displayed, LMT: Mandatory, Industrial: Only for stationary battery energy storage systems and if they have a battery management system."
+    }
+  ],
+  "common_defs": {
+    "multiLanguage": {
+      "type": "object",
+      "minProperties": 1,
+      "propertyNames": {
+        "pattern": "^[A-Za-z]{2}-[A-Za-z]{2}$"
+      }
+    },
+    "relatedResource": {
+      "type": "object",
+      "properties": {
+        "contentType": {
+          "type": "string"
+        },
+        "url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "resourceTitle": {
+          "type": "string"
+        },
+        "language": {
+          "type": "string",
+          "pattern": "^[A-Za-z]{2}-[A-Za-z]{2}$"
+        }
+      },
+      "required": [
+        "contentType",
+        "url"
+      ],
+      "additionalProperties": false
+    },
+    "unitValue": {
+      "type": "object",
+      "properties": {
+        "unit": {
+          "type": "string",
+          "minLength": 1,
+          "$comment": "Controlled vocabulary: https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#.",
+          "pattern": "^https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#[a-zA-Z0-9_-]+$"
+        },
+        "value": {
+          "type": "number"
+        }
+      },
+      "required": [
+        "unit",
+        "value"
+      ],
+      "additionalProperties": false
+    },
+    "unitValueWithRange": {
+      "type": "object",
+      "properties": {
+        "unit": {
+          "type": "string",
+          "minLength": 1,
+          "$comment": "Controlled vocabulary: https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#.",
+          "pattern": "^https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#[a-zA-Z0-9_-]+$"
+        },
+        "value": {
+          "type": "number"
+        },
+        "valueRange": {
+          "$ref": "#/$defs/valueRange"
+        }
+      },
+      "required": [
+        "unit",
+        "value"
+      ],
+      "additionalProperties": false
+    },
+    "valueRange": {
+      "type": "object",
+      "properties": {
+        "observedCharacteristic": {
+          "type": "string",
+          "format": "uri"
+        },
+        "lowerBound": {
+          "type": "number"
+        },
+        "upperBound": {
+          "type": "number"
+        },
+        "unit": {
+          "type": "string",
+          "minLength": 1,
+          "$comment": "Controlled vocabulary: https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#.",
+          "pattern": "^https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#[a-zA-Z0-9_-]+$"
+        }
+      },
+      "required": [
+        "observedCharacteristic",
+        "lowerBound",
+        "upperBound",
+        "unit"
+      ],
+      "additionalProperties": false
+    },
+    "histogram": {
+      "type": "object",
+      "properties": {
+        "binRangeUnit": {
+          "type": "string",
+          "minLength": 1,
+          "$comment": "Controlled vocabulary: https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#.",
+          "pattern": "^https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#[a-zA-Z0-9_-]+$"
+        },
+        "binValueUnit": {
+          "type": "string",
+          "minLength": 1,
+          "$comment": "Controlled vocabulary: https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#.",
+          "pattern": "^https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#[a-zA-Z0-9_-]+$"
+        },
+        "bin": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "properties": {
+              "lowerBound": {
+                "type": "number"
+              },
+              "upperBound": {
+                "type": "number"
+              },
+              "binValue": {
+                "type": "number",
+                "minimum": 0
+              }
+            },
+            "required": [
+              "lowerBound",
+              "upperBound",
+              "binValue"
+            ]
+          }
+        }
+      },
+      "required": [
+        "binRangeUnit",
+        "binValueUnit",
+        "bin"
+      ]
+    }
+  },
+  "battery_status_concept_local_names": [
+    "original",
+    "reused",
+    "repurposed",
+    "remanufactured",
+    "waste"
+  ],
+  "review_notes": [
+    "接口正文尚未读取，本文件仅为官方对照基线，不能据此对该接口作符合或不符合结论。",
+    "RES3为有合法利益主体访问的个体电池受限视图；不是扫码公开信息。",
+    "JSON Schema的required与法规/词表中的有条件适用需同时核对，不能把IND全部字段无条件强制。",
+    "EV JSON Schema未声明remainingCapacity等字段，不等于允许其作为EV官方字段；EV SHACL明确maxCount 0。LMT/IND SOCE亦有相应禁止约束。",
+    "unitValue为对象，unit为受控词表完整URI、value为JSON number；字符串数字或裸数不能直接视为官方unitValue。",
+    "numberOfChargingCycles与numberOfDischargingCycles在1.0.0 JSON Schema中均为非负整数数组，不是单个标量。",
+    "SOC为stateOfChargeHistogram数组，元素包含binRangeUnit、binValueUnit、bin数组；bin内lowerBound/upperBound/binValue为数值，binValue>=0；不能用单个SOC百分数替代。",
+    "environmentalConditionHistogramSet为对象，内environmentalConditionHistogram为非空数组；每项另需observedCharacteristic。",
+    "selfDischargingRateSet内selfDischargingRate为unitValue非空数组，recordedTime为date-time，二者均required。",
+    "negativeEvents为xx-XX语言标签键的对象，不是单个中文/英文自由字符串。",
+    "Annex XIII 4(a)相关词表明确dynamic dimension用于电池状态改变时参数可能需更新；不能仅凭归入RES3推断每次充放电或实时上报频率。",
+    "官方1.0.0 JSON Schema与SHACL并非所有约束等强：JSON单位多为URI正则，具体单位取值还要核SHACL；受控枚举同理。"
+  ]
+}

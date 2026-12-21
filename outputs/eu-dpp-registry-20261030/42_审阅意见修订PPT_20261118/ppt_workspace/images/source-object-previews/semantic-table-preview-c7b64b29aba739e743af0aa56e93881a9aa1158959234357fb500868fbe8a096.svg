@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="1280" height="720" viewBox="0 0 1280 720"><g id="shape-3" data-pptx-object="graphic-frame" data-pptx-frame="45.85 203.43 1156.3 385.99" data-pptx-import-source="pptx" data-pptx-replace-with="table" data-pptx-native-authority="json" data-pptx-semantic-object="table">
+<rect x="45.85" y="203.43" width="175.57" height="68.75" fill="#4E95D9" />
+<rect x="221.42" y="203.43" width="171.35" height="68.75" fill="#4E95D9" />
+<rect x="392.77" y="203.43" width="809.37" height="68.75" fill="#4E95D9" />
+<rect x="45.85" y="272.18" width="175.57" height="111.82" fill="none" />
+<rect x="221.42" y="272.18" width="171.35" height="111.82" fill="none" />
+<rect x="392.77" y="272.18" width="809.37" height="111.82" fill="none" />
+<rect x="45.85" y="384" width="175.57" height="111.48" fill="none" />
+<rect x="221.42" y="384" width="171.35" height="111.48" fill="none" />
+<rect x="392.77" y="384" width="809.37" height="111.48" fill="none" />
+<rect x="45.85" y="495.48" width="175.57" height="93.94" fill="none" />
+<rect x="221.42" y="495.48" width="171.35" height="93.94" fill="none" />
+<rect x="392.77" y="495.48" width="809.37" height="93.94" fill="none" />
+<text x="133.64" y="225.55968504" text-anchor="middle" xml:space="preserve" font-family="&quot;微软雅黑&quot;, &quot;等线&quot;, sans-serif" font-size="18.67" fill="#FFFFFF" font-weight="bold" data-pptx-text-baseline="metrics-v1">护照模型版本</text>
+<text x="307.1" y="225.55968504" text-anchor="middle" xml:space="preserve" font-family="&quot;微软雅黑&quot;, &quot;等线&quot;, sans-serif" font-size="18.67" fill="#FFFFFF" font-weight="bold" data-pptx-text-baseline="metrics-v1">更新时间</text>
+<text x="797.46" y="225.55968504" text-anchor="middle" xml:space="preserve" font-family="&quot;微软雅黑&quot;, &quot;等线&quot;, sans-serif" font-size="18.67" fill="#FFFFFF" font-weight="bold" data-pptx-text-baseline="metrics-v1">说明</text>
+<text x="133.64" y="292.97952756" text-anchor="middle" xml:space="preserve" font-family="&quot;微软雅黑&quot;, &quot;等线&quot;, sans-serif" font-size="16" fill="#000000" font-weight="bold" data-pptx-text-baseline="metrics-v1">V3.3.2</text>
+<text x="307.1" y="292.97952756" text-anchor="middle" xml:space="preserve" font-family="&quot;微软雅黑&quot;, &quot;等线&quot;, sans-serif" font-size="16" fill="#000000" data-pptx-text-baseline="metrics-v1">2026-05</text>
+<text x="402.37" y="292.97952756" text-anchor="start" xml:space="preserve" font-family="&quot;微软雅黑&quot;, &quot;等线&quot;, sans-serif" font-size="16" fill="#000000" data-pptx-text-baseline="metrics-v1"><tspan>基于</tspan><tspan>欧盟电池法附录</tspan><tspan>13</tspan><tspan>、</tspan><tspan>DIN99100</tspan><tspan>和</tspan><tspan>Batterypass</tspan><tspan> V1.3</tspan><tspan>版本发布</tspan></text>
+<text x="133.64" y="404.8" text-anchor="middle" xml:space="preserve" font-family="&quot;微软雅黑&quot;, &quot;等线&quot;, sans-serif" font-size="16" fill="#000000" font-weight="bold" data-pptx-text-baseline="metrics-v1">V3.4</text>
+<text x="307.1" y="404.8" text-anchor="middle" xml:space="preserve" font-family="&quot;微软雅黑&quot;, &quot;等线&quot;, sans-serif" font-size="16" fill="#000000" data-pptx-text-baseline="metrics-v1">2026-09</text>
+<text x="402.37" y="404.8" text-anchor="start" xml:space="preserve" font-family="&quot;微软雅黑&quot;, &quot;等线&quot;, sans-serif" font-size="16" fill="#000000" data-pptx-text-baseline="metrics-v1"><tspan>基于欧盟电池法、欧盟官方数据项指南</tspan><tspan>2.0</tspan><tspan>版本和</tspan><tspan>Batterypass</tspan><tspan> 2.0</tspan><tspan>版本发布</tspan></text>
+<text x="133.64" y="516.28388451" text-anchor="middle" xml:space="preserve" font-family="&quot;微软雅黑&quot;, &quot;等线&quot;, sans-serif" font-size="16" fill="#E97132" font-weight="bold" data-pptx-text-baseline="metrics-v1">V4.0</text>
+<text x="307.1" y="516.28388451" text-anchor="middle" xml:space="preserve" font-family="&quot;微软雅黑&quot;, &quot;等线&quot;, sans-serif" font-size="16" fill="#000000" data-pptx-text-baseline="metrics-v1">2026-11</text>
+<text x="402.37" y="516.28388451" text-anchor="start" xml:space="preserve" font-family="&quot;微软雅黑&quot;, &quot;等线&quot;, sans-serif" font-size="16" fill="#000000" data-pptx-text-baseline="metrics-v1"><tspan>基于</tspan><tspan>欧盟电池法、</tspan><tspan>官方</tspan><tspan>欧盟官方数据项指南</tspan><tspan>3.2</tspan><tspan>和欧盟官方语义库</tspan><tspan>1.0.0</tspan><tspan>版本</tspan><tspan>内容发布</tspan></text>
+<line x1="45.85" y1="203.43" x2="221.42" y2="203.43" stroke-width="1.33333" stroke-linecap="butt" stroke="#000000" stroke-linejoin="round" />
+<line x1="221.42" y1="203.43" x2="221.42" y2="272.18" stroke-width="1.33333" stroke-linecap="butt" stroke="#000000" stroke-linejoin="round" />
+<line x1="45.85" y1="272.18" x2="221.42" y2="272.18" stroke-width="1.33333" stroke-linecap="butt" stroke="#000000" stroke-linejoin="round" />
+<line x1="45.85" y1="203.43" x2="45.85" y2="272.18" stroke-width="1.33333" stroke-linecap="butt" stroke="#000000" stroke-linejoin="round" />
+<line x1="221.42" y1="203.43" x2="392.77" y2="203.43" stroke-width="1.33333" stroke-linecap="butt" stroke="#000000" stroke-linejoin="round" />
+<line x1="392.77" y1="203.43" x2="392.77" y2="272.18" stroke-width="1.33333" stroke-linecap="butt" stroke="#000000" stroke-linejoin="round" />
+<line x1="221.42" y1="272.18" x2="392.77" y2="272.18" stroke-width="1.33333" stroke-linecap="butt" stroke="#000000" stroke-linejoin="round" />
+<line x1="221.42" y1="203.43" x2="221.42" y2="272.18" stroke-width="1.33333" stroke-linecap="butt" stroke="#000000" stroke-linejoin="round" />
+<line x1="392.77" y1="203.43" x2="1202.15" y2="203.43" stroke-width="1.33333" stroke-linecap="butt" stroke="#000000" stroke-linejoin="round" />
+<line x1="1202.15" y1="203.43" x2="1202.15" y2="272.18" stroke-width="1.33333" stroke-linecap="butt" stroke="#000000" stroke-linejoin="round" />
+<line x1="392.77" y1="272.18" x2="1202.15" y2="272.18" stroke-width="1.33333" stroke-linecap="butt" stroke="#000000" stroke-linejoin="round" />
+<line x1="392.77" y1="203.43" x2="392.77" y2="272.18" stroke-width="1.33333" stroke-linecap="butt" stroke="#000000" stroke-linejoin="round" />
+<line x1="45.85" y1="272.18" x2="221.42" y2="272.18" stroke-width="1.33333" stroke-linecap="butt" stroke="#000000" stroke-linejoin="round" />
+<line x1="221.42" y1="272.18" x2="221.42" y2="384" stroke-width="1.33333" stroke-linecap="butt" stroke="#000000" stroke-linejoin="round" />
+<line x1="45.85" y1="384" x2="221.42" y2="384" stroke-width="1.33333" stroke-linecap="butt" stroke="#000000" stroke-linejoin="round" />
+<line x1="45.85" y1="272.18" x2="45.85" y2="384" stroke-width="1.33333" stroke-linecap="butt" stroke="#000000" stroke-linejoin="round" />
+<line x1="221.42" y1="272.18" x2="392.77" y2="272.18" stroke-width="1.33333" stroke-linecap="butt" stroke="#000000" stroke-linejoin="round" />
+<line x1="392.77" y1="272.18" x2="392.77" y2="384" stroke-width="1.33333" stroke-linecap="butt" stroke="#000000" stroke-linejoin="round" />
+<line x1="221.42" y1="384" x2="392.77" y2="384" stroke-width="1.33333" stroke-linecap="butt" stroke="#000000" stroke-linejoin="round" />
+<line x1="221.42" y1="272.18" x2="221.42" y2="384" stroke-width="1.33333" stroke-linecap="butt" stroke="#000000" stroke-linejoin="round" />
+<line x1="392.77" y1="272.18" x2="1202.15" y2="272.18" stroke-width="1.33333" stroke-linecap="butt" stroke="#000000" stroke-linejoin="round" />
+<line x1="1202.15" y1="272.18" x2="1202.15" y2="384" stroke-width="1.33333" stroke-linecap="butt" stroke="#000000" stroke-linejoin="round" />
+<line x1="392.77" y1="384" x2="1202.15" y2="384" stroke-width="1.33333" stroke-linecap="butt" stroke="#000000" stroke-linejoin="round" />
+<line x1="392.77" y1="272.18" x2="392.77" y2="384" stroke-width="1.33333" stroke-linecap="butt" stroke="#000000" stroke-linejoin="round" />
+<line x1="45.85" y1="384" x2="221.42" y2="384" stroke-width="1.33333" stroke-linecap="butt" stroke="#000000" stroke-linejoin="round" />
+<line x1="221.42" y1="384" x2="221.42" y2="495.48" stroke-width="1.33333" stroke-linecap="butt" stroke="#000000" stroke-linejoin="round" />
+<line x1="45.85" y1="495.48" x2="221.42" y2="495.48" stroke-width="1.33333" stroke-linecap="butt" stroke="#000000" stroke-linejoin="round" />
+<line x1="45.85" y1="384" x2="45.85" y2="495.48" stroke-width="1.33333" stroke-linecap="butt" stroke="#000000" stroke-linejoin="round" />
+<line x1="221.42" y1="384" x2="392.77" y2="384" stroke-width="1.33333" stroke-linecap="butt" stroke="#000000" stroke-linejoin="round" />
+<line x1="392.77" y1="384" x2="392.77" y2="495.48" stroke-width="1.33333" stroke-linecap="butt" stroke="#000000" stroke-linejoin="round" />
+<line x1="221.42" y1="495.48" x2="392.77" y2="495.48" stroke-width="1.33333" stroke-linecap="butt" stroke="#000000" stroke-linejoin="round" />
+<line x1="221.42" y1="384" x2="221.42" y2="495.48" stroke-width="1.33333" stroke-linecap="butt" stroke="#000000" stroke-linejoin="round" />
+<line x1="392.77" y1="384" x2="1202.15" y2="384" stroke-width="1.33333" stroke-linecap="butt" stroke="#000000" stroke-linejoin="round" />
+<line x1="1202.15" y1="384" x2="1202.15" y2="495.48" stroke-width="1.33333" stroke-linecap="butt" stroke="#000000" stroke-linejoin="round" />
+<line x1="392.77" y1="495.48" x2="1202.15" y2="495.48" stroke-width="1.33333" stroke-linecap="butt" stroke="#000000" stroke-linejoin="round" />
+<line x1="392.77" y1="384" x2="392.77" y2="495.48" stroke-width="1.33333" stroke-linecap="butt" stroke="#000000" stroke-linejoin="round" />
+<line x1="45.85" y1="495.48" x2="221.42" y2="495.48" stroke-width="1.33333" stroke-linecap="butt" stroke="#000000" stroke-linejoin="round" />
+<line x1="221.42" y1="495.48" x2="221.42" y2="589.42" stroke-width="1.33333" stroke-linecap="butt" stroke="#000000" stroke-linejoin="round" />
+<line x1="45.85" y1="589.42" x2="221.42" y2="589.42" stroke-width="1.33333" stroke-linecap="butt" stroke="#000000" stroke-linejoin="round" />
+<line x1="45.85" y1="495.48" x2="45.85" y2="589.42" stroke-width="1.33333" stroke-linecap="butt" stroke="#000000" stroke-linejoin="round" />
+<line x1="221.42" y1="495.48" x2="392.77" y2="495.48" stroke-width="1.33333" stroke-linecap="butt" stroke="#000000" stroke-linejoin="round" />
+<line x1="392.77" y1="495.48" x2="392.77" y2="589.42" stroke-width="1.33333" stroke-linecap="butt" stroke="#000000" stroke-linejoin="round" />
+<line x1="221.42" y1="589.42" x2="392.77" y2="589.42" stroke-width="1.33333" stroke-linecap="butt" stroke="#000000" stroke-linejoin="round" />
+<line x1="221.42" y1="495.48" x2="221.42" y2="589.42" stroke-width="1.33333" stroke-linecap="butt" stroke="#000000" stroke-linejoin="round" />
+<line x1="392.77" y1="495.48" x2="1202.15" y2="495.48" stroke-width="1.33333" stroke-linecap="butt" stroke="#000000" stroke-linejoin="round" />
+<line x1="1202.15" y1="495.48" x2="1202.15" y2="589.42" stroke-width="1.33333" stroke-linecap="butt" stroke="#000000" stroke-linejoin="round" />
+<line x1="392.77" y1="589.42" x2="1202.15" y2="589.42" stroke-width="1.33333" stroke-linecap="butt" stroke="#000000" stroke-linejoin="round" />
+<line x1="392.77" y1="495.48" x2="392.77" y2="589.42" stroke-width="1.33333" stroke-linecap="butt" stroke="#000000" stroke-linejoin="round" />
+</g>
+</svg>

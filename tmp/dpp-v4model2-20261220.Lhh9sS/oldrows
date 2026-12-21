@@ -1,0 +1,92 @@
+2 V4-0003|电池护照颗粒度|granularity|granularity|M|string|Static|$.granularity|4 
+3 V4-0004|最新更新时间|lastUpdate|lastUpdate|M|string / date-time|Dynamic|$.lastUpdate|5 只在护照更新的时候做更新，BMS不更新此字段
+4 V4-0005|电池护照唯一标识符|digitalProductPassportId|digitalProductPassportId|M|string|Static|$.digitalProductPassportId|6 
+5 V4-0006|电池唯一标识符|uniqueProductIdentifier|uniqueProductIdentifier|M|string|Static|$.uniqueProductIdentifier|7 
+6 V4-0009|参考标准ID|contentSpecificationIds|contentSpecificationIds|M|array<string>|Static|$.contentSpecificationIds|10 
+7 V4-0012|电池型号|modelIdentifier|modelIdentifier|C|string|Static|$.batteryIdentification.modelIdentifier|11 
+8 V4-0013|电池序列号|serialNumber|serialNumber|C|string|Static|$.batteryIdentification.serialNumber|12 
+9 V4-0141|批次号|batchNumber|batchNumber|C|string|Static|$.batteryIdentification.batchNumber|- 批次号不论系统有没有录入，直接不体现到语义模型
+10 V4-0142|其他识别要素|otherIdentificationElement|otherIdentificationElement|C|string|Static|$.batteryIdentification.otherIdentificationElement|- 
+11 V4-0143|产品编号|productNumber|productNumber|C|string|Static|$.batteryIdentification.productNumber|- 
+12 V4-0022|制造商名称|manufacturerName|manufacturerName|C|string|Static|$.manufacturerIdentification.manufacturerName|21  系统：名称必填，另外二个选填 语义模型：不做商标的转换
+13 V4-0023|制造商注册商号|manufacturerTradeName|manufacturerTradeName|C|string|Static|$.manufacturerIdentification.manufacturerTradeName|22  系统：名称必填，另外二个选填 语义模型：不做商标的转换
+14 V4-0024|制造商注册商标|manufacturerTrademark|manufacturerTrademark|C|string|Static|$.manufacturerIdentification.manufacturerTrademark|23  系统：名称必填，另外二个选填 语义模型：不做商标的转换
+15 V4-0025|制造商邮政地址|manufacturerPostalAddress|manufacturerPostalAddress|M|string|Static|$.manufacturerPostalAddress|24 系统交互：不变 语义模型：给英文
+16 V4-0026|制造商网址|manufacturerWebsite|manufacturerWebsite|C|string / uri|Static|$.manufacturerContactDetails.manufacturerWebsite|25 
+17 V4-0027|制造商网址电子邮箱|manufacturerEmail|manufacturerEmail|C|string / uri|Static|$.manufacturerContactDetails.manufacturerEmail|26 
+18 V4-0029|生产日期|manufacturingDate|manufacturingDate|M|string|Static|$.manufacturingDate|28 
+19 V4-0031|质保期|commercialWarrantyPeriod|commercialWarrantyPeriod|C|integer|Static|$.commercialWarrantyPeriod|30 系统交互：固定填数字，单位月
+20 V4-0032|电池类型|batteryCategory|batteryCategory|M|string|Static|$.batteryCategory|31 IND（no bms）如何处理
+21 V4-0033|电池重量|batteryWeight|batteryWeight|M|number|Static|$.batteryWeight.value|32 
+22 V4-0034|电池状态|batteryStatus|batteryStatus|M|string|Dynamic|$.batteryStatus|33 
+23 V4-0035|分类收集标识确认|separateCollectionSymbol|separateCollectionSymbol|M|boolean|Static|$.separateCollectionSymbol|34 语义模型：给此字段 系统：详情，扫码页不体现
+24 V4-0037|灭火剂|extinguishingAgent|extinguishingAgent|M|object（多语言）|Static|$.extinguishingAgent|36 语义模型：给英文对应的字典值
+25 V4-0039|欧盟符合性声明|euDeclarationOfConformity|euDeclarationOfConformity|M|object|Static|$.euDeclarationOfConformity|38 
+26 V4-0057|化学体系|batteryChemistry|batteryChemistry|M|array<string>|Static|$.batteryChemistry|56 上汽半固态电池，选择其他如何转换
+27 V4-0058|关键原材料|criticalRawMaterials|criticalRawMaterials|M|array<string>|Static|$.criticalRawMaterials|57 
+28 V4-0065|有害物质|hazardousSubstances|hazardousSubstances|M|array<string>|Static|$.hazardousSubstances|64 语义模型：转
+29 V4-0071|拆卸指南|dismantlingInformation|dismantlingInformation|M|object|Static|$.dismantlingInformation|70 系统：2个字段合成一个；
+30 V4-0076|安全措施|safetyMeasures|safetyMeasures|M|object|Static|$.safetyMeasures|75 
+31 V4-0081|可再生材料含量|renewableContentShare|renewableContentShare|M|number|Static|$.renewableContentShare.value|80 
+32 V4-0085|额定容量|batteryCapacity|batteryCapacity|M|number|Static|$.batteryCapacity.value|84 
+33 V4-0086|剩余容量|remainingCapacity|remainingCapacity|EV：N/A//LMT：M//IND：C|number|Dynamic|$.remainingCapacity.value|85 
+34 V4-0089|容量衰减率|capacityFade|capacityFade|EV/LMT：M//IND：C|number|Dynamic|$.capacityFade.value|86 
+35 V4-0093|认证能源状态|stateOfCertifiedEnergy|stateOfCertifiedEnergy|M|number|Dynamic|$.stateOfCertifiedEnergy.value|89 
+36 V4-0099|剩余功率|remainingPowerCapability|remainingPowerCapability|EV：N/A//LMT：M//IND：C|number|Dynamic|$.remainingPowerCapability.value|95 
+37 V4-0102|功率衰减率|powerFade|powerFade|EV/LMT：M//IND：C|number|Dynamic|$.powerFade.value|96 
+38 V4-0105|初始往返能效|initialRoundTripEnergyEfficiency|initialRoundTripEnergyEfficiency|EV/LMT：M//IND：C|number|Static|$.initialRoundTripEnergyEfficiency.value|98 
+39 V4-0107|往返能效（循环寿命达50%时）|roundTripEfficiencyAtHalfCycleLife|roundTripEfficiencyAtHalfCycleLife|EV/LMT：M//IND：C|number|Static|$.roundTripEfficiencyAtHalfCycleLife.value|99 
+40 V4-0109|剩余往返能效|remainingRoundTripEfficiency|remainingRoundTripEfficiency|LMT：M//IND：C|number|Dynamic|$.remainingRoundTripEfficiency.value|100 
+41 V4-0111|往返能效衰减率|roundTripEnergyEfficiencyFade|roundTripEnergyEfficiencyFade|C|number|Dynamic|$.roundTripEnergyEfficiencyFade.value|101 
+42 V4-0124|预期使用寿命（年）|expectedLifetimeYears|expectedLifetimeYears|EV/LMT：M//IND：C|integer|Dynamic|$.expectedLifetimeYears|111 
+43 V4-0126|预期使用寿命（圈）|expectedLifetimeCycles|expectedLifetimeCycles|EV/LMT：M//IND：C|integer|Static|$.expectedLifetimeCycles|112 
+44 V4-0129|循环寿命测试方法|cycleLifeReferenceTest|cycleLifeReferenceTest|EV/LMT：M//IND：C|object（多语言）|Static|$.cycleLifeReferenceTest|114 
+45 V4-0131|循环寿命测试C率-充电|cycleLifeChargeCRate|cycleLifeChargeCRate|EV/LMT：M//IND：C|number|Static|$.cycleLifeChargeCRate.value|115 
+46 V4-0133|循环寿命测试C率-放电|cycleLifeDischargeCRate|cycleLifeDischargeCRate|V|number|Static|$.cycleLifeDischargeCRate.value|116 
+47 V4-0134|耗尽容量阈值|capacityExhaustionThreshold|capacityExhaustionThreshold|M|number|Static|$.capacityExhaustionThreshold.value|117 
+48 V4-0144|镉和铅符号|chemicalSymbol|chemicalSymbol|C|array<string>|Static|$.chemicalSymbol|- 
+49 V4-0145|合规测试报告结果|complianceTestReportResults|complianceTestReportResults|M|object|Static|$.complianceTestReportResults|- 系统：新增字段，原来的5个检测报告废掉
+50 V4-0146|详细组成信息|detailedComposition|detailedComposition|M|object（多语言）|Static|$.detailedComposition|- 语义模型：名称+;
+51 V4-0147|电池护照状态|dppStatus|dppStatus|M|string|Dynamic|$.dppStatus|- 代办@宁
+52 V4-0149|运行环境温度信息|environmentalConditionHistogram|environmentalConditionHistogram|C|array<object>|Dynamic|$.environmentalConditionHistogramSet.environmentalConditionHistogram|- 找客户沟通看看能不能传
+53 V4-0150|使用寿命（圈）|expectedLifetimeCyclesRest|expectedLifetimeCyclesRest|EV/LMT：M//IND：C|integer|Dynamic|$.expectedLifetimeCyclesRest|- 
+54 V4-0152|电芯内阻|internalCellResistance|internalCellResistance|M|number|Static|$.internalCellResistance.value|- 找莱茵聊一下，@孔 
+55 V4-0153|电池包内阻|internalPackResistance|internalPackResistance|M|number|Static|$.internalPackResistance.value|- 找莱茵聊一下，@孔 
+56 V4-0154|内阻|internalResistance|internalResistance|EV/LMT：M//IND：C|number|Dynamic|$.internalResistance.value|- 系统：新增一个
+57 V4-0156|电池包内阻增长|internalResistanceIncrease|internalResistanceIncrease|EV/LMT：M//IND：C|number|Dynamic|$.internalResistanceIncrease.value|- 
+58 V4-0160|生产地点（城市）|manufacturingCity|manufacturingCity|C|string|Static|$.manufacturingPlace.manufacturingCity|- 
+59 V4-0161|生产地点（国家）|manufacturingCountry|manufacturingCountry|M|string|Static|$.manufacturingPlace.manufacturingCountry|- 
+60 V4-0162|生产地点（地区）|manufacturingRegion|manufacturingRegion|C|string|Static|$.manufacturingPlace.manufacturingRegion|- 
+61 V4-0163|最高电压|maximumVoltage|maximumVoltage|M|number|Static|$.maximumVoltage.value|- 系统：该页面交互
+62 V4-0164|最高电压适用温度范围|maximumVoltage.valueRange|maximumVoltage|M|object|Static|$.maximumVoltage.valueRange|- 系统：该页面交互
+63 V4-0165|最低电压|minimalVoltage|minimalVoltage|M|number|Static|$.minimalVoltage.value|- 系统：该页面交互
+64 V4-0166|最低电压适用温度范围|minimalVoltage.valueRange|minimalVoltage|M|object|Static|$.minimalVoltage.valueRange|- 系统：该页面交互，迟婷玉说过带有问题 确认温度是否是一样的温度测试条件
+65 V4-0095|标称电压|nominalVoltage|nominalVoltage|M|number|Static|$.nominalVoltage.value|91 系统：该页面交互
+66 V4-0168|标称电压适用温度范围|nominalVoltage.valueRange|nominalVoltage|M|object|Static|$.nominalVoltage.valueRange|- 系统：该页面交互
+67 V4-0167|事故信息|negativeEvents|negativeEvents|C|object（多语言）|Dynamic|$.negativeEvents|- 
+68 V4-0136|空闲状态温度范围|notInUseTemperatureRange.valueRange|notInUseTemperatureRange|M|object|Static|$.notInUseTemperatureRange.valueRange|119 
+69 V4-0170|空闲状态温度范围的参考测试|notInUseTemperatureRangeTest|notInUseTemperatureRangeTest|M|object（多语言）|Static|$.notInUseTemperatureRange.notInUseTemperatureRangeTest|- 系统：加字段
+70 V4-0171|充电循环次数|numberOfChargingCycles|numberOfChargingCycles|C|array<integer>|Dynamic|$.numberOfChargingCycles|- 系统：加字段，废掉老的字段 当前完全循环次数
+71 V4-0172|放电循环次数|numberOfDischargingCycles|numberOfDischargingCycles|C|array<integer>|Dynamic|$.numberOfDischargingCycles|- 系统：加字段，废掉老的字段 当前完全循环次数
+72 V4-0173|当前内阻|ohmicResistance|ohmicResistance|LMT：M//IND：C|number|Dynamic|$.ohmicResistance.value|- 
+73 V4-0175|初始功率|originalPowerCapability|originalPowerCapability|M|number|Static|$.originalPowerCapability.value|- 
+74 V4-0176|功率|powerCapability|powerCapability|EV/LMT：M//IND：C|number|Dynamic|$.powerCapability.value|- 
+75 V4-0178|允许最大电池功率|powerLimit|powerLimit|M|array<object>|Static|$.powerLimit.value|- 
+76 V4-0179|允许最大电池功率-温度范围|powerLimit.valueRange|powerLimit|C|object|Static|$.powerLimit[].valueRange|- 系统：新增字段
+77 V4-0180|容量|ratedCapacity|ratedCapacity|EV/LMT：M//IND：C|number|Dynamic|$.ratedCapacity.value|- 电池状态变化时可能需要更新
+78 V4-0182|经济运营商名称|registrantIdentity|registrantIdentity|M|string|Static|$.registrantIdentity|- 
+79 V4-0183|往返能效|roundTripEnergyEfficiency|roundTripEnergyEfficiency|C|number|Dynamic|$.roundTripEnergyEfficiency.value|- 
+80 V4-0187|自放电率变化记录时间|recordedTime|recordedTime|LMT：M//IND：C|string / date-time|Dynamic|$.selfDischargingRateSet.recordedTime|- 系统：新增
+81 V4-0189|自放电率变化记录|selfDischargingRate|selfDischargingRate|LMT：M//IND：C|array<object>|Dynamic|$.selfDischargingRateSet.selfDischargingRate|- 找莱茵聊一下，@孔 
+82 V4-0191|备件来源信息|sparePartReplacementDetails|sparePartReplacementDetails|M|object|Static|$.sparePartReplacementDetails|- 看看支持不支持网页，先按照文档 系统：该交互
+83 V4-0192|荷电状态|stateOfChargeHistogram|stateOfChargeHistogram|C|array<object>|Dynamic|$.stateOfChargeHistogram|- 
+84 V4-0038|标识说明|batteryLabelSymbolMeaning|batteryLabelSymbolMeaning|M|object（多语言）|Static|$.wasteBatteryPreventionManagementInfo.batteryLabelSymbolMeaning|37 找莱茵聊一下，@孔 
+85 V4-0070|有害物质影响|batterySubstancesImpact|batterySubstancesImpact|M|object（多语言）|Static|$.wasteBatteryPreventionManagementInfo.batterySubstancesImpact|69 
+86 V4-0082|终端用户预防电池报废指导|endUserRoleInWastePrevention|endUserRoleInWastePrevention|M|object（多语言）|Static|$.wasteBatteryPreventionManagementInfo.endUserRoleInWastePrevention|81 
+87 V4-0083|终端用户分类回收指导|endUserRoleInSeparateCollection|endUserRoleInSeparateCollection|M|object（多语言）|Static|$.wasteBatteryPreventionManagementInfo.endUserRoleInSeparateCollection|82 
+88 V4-0194|准备改变用途的处理设施|preparationForRepurposingFacilities|preparationForRepurposingFacilities|M|object（多语言）|Static|$.wasteBatteryPreventionManagementInfo.preparationForRepurposingFacilities|- 系统：新增字段
+89 V4-0195|准备再使用的处理设施|preparationForReuseFacilities|preparationForReuseFacilities|M|object（多语言）|Static|$.wasteBatteryPreventionManagementInfo.preparationForReuseFacilities|- 系统：新增字段
+90 V4-0196|分类收集点信息|separateCollectionPoints|separateCollectionPoints|M|object（多语言）|Static|$.wasteBatteryPreventionManagementInfo.separateCollectionPoints|- 系统：新增字段
+91 V4-0197|回收接收点信息|takeBackCollectionPoints|takeBackCollectionPoints|M|object（多语言）|Static|$.wasteBatteryPreventionManagementInfo.takeBackCollectionPoints|- 系统：新增字段
+92 V4-0198|废电池安全说明|wasteBatterySafetyInstructions|wasteBatterySafetyInstructions|M|object（多语言）|Static|$.wasteBatteryPreventionManagementInfo.wasteBatterySafetyInstructions|- 系统：新增字段
+93 V4-0199|废电池处理设施|wasteBatteryTreatmentFacilities|wasteBatteryTreatmentFacilities|M|object（多语言）|Static|$.wasteBatteryPreventionManagementInfo.wasteBatteryTreatmentFacilities|- 系统：新增字段

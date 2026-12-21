@@ -1,0 +1,38 @@
+{
+  "conclusion": "指南2.0的LMT摘录为基础，加Sport Holding供应商问卷和字段映射；不是欧委会官方原版Excel，不能据此认定逐项与2.0原PDF完全一致。",
+  "version_cell": "LMT Data Points!B1",
+  "declared_version": "Version 2.0 - 15 August 2026",
+  "compiler_self_declaration_cell": "Instructions!B2",
+  "data_point_count": 71,
+  "numbers_complete": true,
+  "mapping_first_4_columns_compared_cells": 284,
+  "mapping_first_4_columns_differences": [],
+  "supplier_question_count": 41,
+  "additional_fields": [
+    "Access class",
+    "Data level",
+    "Supplier value / answer",
+    "Evidence / source document",
+    "System / source owner",
+    "Sport Holding comment"
+  ],
+  "incomplete_text_examples": [
+    {
+      "cell": "LMT Data Points!B68",
+      "item": 66,
+      "text": "Information on the state of health of the battery pursuant to Article 14:"
+    },
+    {
+      "cell": "LMT Data Points!B24",
+      "item": 22,
+      "text": "Percentage share of nickel that is present in active materials and that has been recovered from battery manufacturing"
+    }
+  ],
+  "official_current_guidance": "3.2 — 19 October 2026",
+  "official_current_guidance_url": "https://single-market-economy.ec.europa.eu/document/download/cd1e5e6c-4a4a-4b99-995a-49eb6916187e_en",
+  "current_version_structural_differences": [
+    "3.2 item40 is Discharge C-rate, workbook item40 is Article13(4) marking",
+    "3.2 item47 combines part numbers and spare sources; workbook items46/47 are separate"
+  ],
+  "original_workbook_modified": false
+}

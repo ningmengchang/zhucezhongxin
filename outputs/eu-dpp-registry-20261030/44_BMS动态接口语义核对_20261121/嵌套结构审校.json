@@ -1,0 +1,56 @@
+{
+  "scope": "BmsRecord的11个指标字段子结构、四组请求示例；不把传输封装视为完整护照",
+  "source_files_verified_identical_to_official_zip": 6,
+  "examples": {
+    "groups": 4,
+    "provided_metric_fields_checked": 31,
+    "official_field_json_schema_failures": 0,
+    "report": "子结构示例核对.json"
+  },
+  "confirmed_json_schema_difference": [
+    {
+      "field": "stateOfChargeHistogram.items",
+      "interface_source": "接口OpenAPI.json:841",
+      "official_source": "03_语义资源/product/batteries/1.0.0/schemas/res3-batteries.schema.json:88",
+      "difference": "缺少官方items的unevaluatedProperties:false",
+      "evidence": "直方图对象顶层增加wrongExtra时，接口通过而官方字段JSON Schema拒绝",
+      "recommendation": "在支持JSON Schema 2020-12的校验层恢复此限制；或者将直方图完整属性合并后关闭额外字段"
+    }
+  ],
+  "semantic_validation_gaps_inherited_from_official_json_schema": [
+    {
+      "field": "unitValue.unit",
+      "interface_source": "接口OpenAPI.json:795",
+      "official_shacl_source": "03_语义资源/product/batteries/subgroup/lmt/1.0.0/shapes/res3-lmt-shapes.ttl:141",
+      "evidence": "remainingCapacity的单位填ohm，接口与官方JSON Schema均通过；官方SHACL只允许ampereHour或milliampereHour",
+      "recommendation": "按指标绑定允许单位或做SHACL语义校验；不要只验URI正则"
+    },
+    {
+      "field": "negativeEvents.*",
+      "interface_source": "接口OpenAPI.json:1141",
+      "official_shacl_source": "03_语义资源/product/batteries/1.0.0/shapes/res3-batteries-shapes.ttl:94",
+      "evidence": "en-GB的值为数字123时，接口与官方JSON均通过；SHACL要求rdf:langString",
+      "recommendation": "补充语言值必须为字符串的校验"
+    }
+  ],
+  "wording_refinement": [
+    {
+      "field": "negativeEvents",
+      "interface_wording": "事故信息",
+      "official_source": "03_语义资源/product/batteries/1.0.0/vocabs/battery-vocabulary.ttl:1083",
+      "official_meaning": "Negative events, such as accidents",
+      "recommendation": "改为负面事件（如事故），避免仅收集事故"
+    }
+  ],
+  "correct_points": [
+    "数值对象unit/value均必填，value为number，禁额外属性",
+    "SOC为直方图数组，保留binRangeUnit/binValueUnit/bin和lowerBound/upperBound/binValue",
+    "环境直方图集合及observedCharacteristic结构正确，示例温度和小时单位为官方词汇URI",
+    "循环次数是独立非负整数数组，没有误用单个数值或数组下标代表pack",
+    "selfDischargingRateSet含非空selfDischargingRate数组和recordedTime；示例Z时间合法",
+    "负面事件多语言键格式与官方xx-XX约束一致，示例语言值为文本",
+    "文档明确示例不规定24小时上报周期，未把示例8+16小时误写为强制日周期"
+  ],
+  "additional_contract_observation": "OpenAPI声明3.0.1，内部却有propertyNames与unevaluatedProperties等后期JSON Schema关键词；严格OpenAPI3.0工具对这些关键词的支持需另行确认。此为工具契约兼容性问题，与四组示例字段结构是否符合官方模型不同。",
+  "uncertain": "文档不能证明服务端已实施具体单位、语言值类型、分类适用性等语义校验；当前结论仅针对文档和样例。"
+}

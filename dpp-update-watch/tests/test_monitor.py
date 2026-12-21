@@ -217,6 +217,53 @@ class MonitorIntegrationTests(unittest.TestCase):
         events = self.store.all('events')
         self.assertEqual([e['kind'] for e in events], ['page_changed'])
         self.assertEqual([a['status'] for a in run['artifacts']], ['unchanged', 'unchanged'])
+        event = events[0]
+        self.assertIn('Semantic Data Artifacts', event['summary'])
+        self.assertIn('Semantic Data Guide', event['summary'])
+        self.assertIn('30 October 2026 → 6 November 2026', event['summary'])
+        self.assertEqual(event['counts']['documents_modified'], 2)
+        self.assertEqual(len(event['changes']), 2)
+        for change in event['changes']:
+            self.assertEqual(change['field'], 'date')
+            self.assertEqual(change['old'], '30 October 2026')
+            self.assertEqual(change['new'], '6 November 2026')
+        report = self.root / 'data' / event['report_url'].lstrip('/')
+        self.assertIn('发布日期变化', report.read_text())
+        self.assertIn('Semantic Data Guide', report.read_text())
+
+    def test_dated_battery_card_change_names_actual_document_without_inventing_version(self):
+        title = 'Digital Batteries Passport - data point by category'
+        self.config['watch'] = [dict(key='battery', title=title, kind='pdf')]
+        before = page(include_guide=False, date='19 October 2026', zip_title=title, zip_url=PDF)
+        after = page(include_guide=False, date='19 November 2026', zip_title=title, zip_url=PDF)
+        self.fetch.values[PAGE] = before
+        check(self.store, self.config, fetch=self.fetch)
+        old_event_count = len(self.store.all('events'))
+        self.fetch.values[PAGE] = after
+        run = check(self.store, self.config, fetch=self.fetch)
+        self.assertEqual(run['status'], 'changed')
+        events = self.store.all('events')
+        self.assertEqual(len(events), old_event_count + 1)
+        changed = next(event for event in events if event['kind'] == 'page_changed')
+        self.assertIn(title, changed['summary'])
+        self.assertIn('19 October 2026 → 19 November 2026', changed['summary'])
+        self.assertNotIn('V4', changed['summary'])
+        self.assertNotIn('4.0', changed['summary'])
+        self.assertNotIn('versions_after', changed)
+        self.assertEqual(changed['changes'][0]['path'], title + ' / 发布日期')
+
+    def test_friendly_artifact_title_is_kept_separate_from_official_match_title(self):
+        self.setup_baseline_and_inventory()
+        self.config['watch'][1]['display_title'] = '语义说明指南'
+        self.fetch.values[PDF] = b'%PDF-1.7\nupdated fixture guide\n%%EOF'
+        run = check(self.store, self.config, fetch=self.fetch)
+        self.assertEqual(run['status'], 'changed')
+        event = next(event for event in self.store.all('events') if event['kind'] == 'resource_changed')
+        self.assertEqual(event['title'], '语义说明指南 内容更新')
+        artifact = self.store.get('artifacts', 'guide')
+        self.assertEqual(artifact['title'], 'DPP Registry – Semantic Data Guide')
+        self.assertIn('document_date', artifact)
+        self.assertIn('metadata_status', artifact)
 
     def test_interrupted_check_marked_failed_on_next_run(self):
         self.setup_baseline_and_inventory()

@@ -1,0 +1,7509 @@
+{
+  "Instructions": [
+    {
+      "row": 1,
+      "cells": [
+        {
+          "cell": "A1",
+          "value": "BATTERY COMPLIANCE – E-BIKE / LMT BATTERIES",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 2,
+      "cells": [
+        {
+          "cell": "A2",
+          "value": "Purpose",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B2",
+          "value": "This workbook is Sport Holding's supplier questionnaire for documenting current battery compliance and readiness for the Digital Product Passport (DPP), with particular focus on Light Means of Transport (LMT) batteries used in e-bikes and similar products.",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 3,
+      "cells": [
+        {
+          "cell": "A3",
+          "value": "Regulatory basis",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B3",
+          "value": "The questionnaire is primarily based on Regulation (EU) 2023/1542 concerning batteries and waste batteries, including product compliance, labelling, performance and durability, removability/replaceability, due diligence and Battery Passport requirements.",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 4,
+      "cells": [
+        {
+          "cell": "A4",
+          "value": "Battery Passport scope",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B4",
+          "value": "Battery passports become mandatory in the EU from 18 February 2027 for relevant categories, including LMT batteries used in e-bikes, e-mopeds and e-scooters.",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 5,
+      "cells": [
+        {
+          "cell": "A5",
+          "value": "Individual battery level",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B5",
+          "value": "The Battery Passport is not limited to model/SKU data. The Regulation requires both model-level information and information linked to the individual battery. Each relevant battery must therefore be associated with a unique identifier and, where applicable, individual/dynamic battery data.",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 6,
+      "cells": [
+        {
+          "cell": "A6",
+          "value": "Supplier responsibility",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B6",
+          "value": "The economic operator placing the finished battery on the EU market is responsible for creating and maintaining the Battery Passport. Sport Holding nevertheless requires suppliers and manufacturers to provide the data and evidence needed to verify compliance and support downstream product data processes.",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 7,
+      "cells": [
+        {
+          "cell": "A7",
+          "value": "Norway / EEA",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B7",
+          "value": "As of September 2026, Regulation (EU) 2023/1542 has not yet been incorporated into the EEA Agreement / Norwegian law. Sport Holding uses these requirements as supplier requirements in preparation for EEA implementation and to support compliance for products and value chains operating in the EU/EEA market.",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 8,
+      "cells": [
+        {
+          "cell": "A8",
+          "value": "How to complete the Supplier Questionnaire",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B8",
+          "value": "Complete columns G–J. Any answer marked 'No', 'Partly' or 'Planned' must include an explanation, corrective action and expected completion date. Supporting evidence should be referenced or attached.",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 9,
+      "cells": [
+        {
+          "cell": "A9",
+          "value": "How to complete the DPP Data Mapping",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B9",
+          "value": "Complete all applicable data points marked Mandatory / applicable. Provide the source system, responsible data owner and supporting documentation. Data points which the Commission guidance states are not yet to be displayed may remain open, but suppliers should confirm readiness where future requirements are expected.",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 10,
+      "cells": [
+        {
+          "cell": "A10",
+          "value": "Change notification",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B10",
+          "value": "Suppliers must notify Sport Holding of material changes affecting battery compliance, safety, cell chemistry, BMS, manufacturing location, conformity assessment, test basis, labelling or Battery Passport data.",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 11,
+      "cells": [
+        {
+          "cell": "A11",
+          "value": "Data format",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B11",
+          "value": "Where data is required for DPP or system integration, Sport Holding expects structured, machine-readable data and appropriate export/API capability without unnecessary vendor lock-in.",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 12,
+      "cells": [
+        {
+          "cell": "A12",
+          "value": "Main EU sources",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B12",
+          "value": "https://eur-lex.europa.eu/eli/reg/2023/1542/oj/eng",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 13,
+      "cells": [
+        {
+          "cell": "B13",
+          "value": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/batteries_en",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 14,
+      "cells": [
+        {
+          "cell": "A14",
+          "value": "Norwegian EEA status",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B14",
+          "value": "https://www.regjeringen.no/no/sub/eos-notatbasen/notatene/2021/jan/batteriforordningen/id2828700/",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    }
+  ],
+  "Supplier Information": [
+    {
+      "row": 1,
+      "cells": [
+        {
+          "cell": "A1",
+          "value": "SPORT HOLDING – BATTERY COMPLIANCE & DIGITAL BATTERY PASSPORT",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 2,
+      "cells": [
+        {
+          "cell": "A2",
+          "value": "Purpose",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B2",
+          "value": "Sport Holding is strengthening its battery compliance requirements for suppliers and manufacturers, with particular focus on batteries used in e-bikes and other Light Means of Transport (LMT).",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 3,
+      "cells": [
+        {
+          "cell": "A3",
+          "value": "Why this is required",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B3",
+          "value": "The EU Batteries Regulation introduces a broad set of requirements covering battery safety and conformity, substance restrictions, technical documentation, labelling, performance and durability, replaceability, responsible sourcing, waste information and digital product information.",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 4,
+      "cells": [
+        {
+          "cell": "A4",
+          "value": "Digital Battery Passport",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B4",
+          "value": "From 18 February 2027, relevant batteries placed on the EU market – including LMT batteries for e-bikes, e-mopeds and e-scooters – must have a Digital Battery Passport linked to the physical battery through a QR code and unique identifier.",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 5,
+      "cells": [
+        {
+          "cell": "A5",
+          "value": "Data requirements",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B5",
+          "value": "The Battery Passport includes both static/model-level information and, for certain data points, information linked to the individual battery and its lifecycle. Suppliers must therefore ensure that required information can be generated, maintained and made available in the required format.",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 6,
+      "cells": [
+        {
+          "cell": "A6",
+          "value": "What Sport Holding requires",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B6",
+          "value": "All relevant suppliers and manufacturers are required to complete the attached Battery Compliance & DPP Supplier Questionnaire and the applicable DPP data mapping. Supporting evidence must be provided or referenced.",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 7,
+      "cells": [
+        {
+          "cell": "A7",
+          "value": "Evidence expected",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B7",
+          "value": "Examples include EU Declaration of Conformity, technical documentation, test reports, UN 38.3 test summary where relevant, label/QR artwork, user and safety instructions, performance/durability data, replaceability/service documentation, and DPP/IT architecture information.",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 8,
+      "cells": [
+        {
+          "cell": "A8",
+          "value": "Open gaps",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B8",
+          "value": "Where a requirement is not yet fulfilled, the supplier must describe the gap, planned corrective action, responsible owner and expected completion date.",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 9,
+      "cells": [
+        {
+          "cell": "A9",
+          "value": "Ongoing obligation",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B9",
+          "value": "Information must be kept accurate and up to date. Sport Holding must be informed of material product, compliance, safety, manufacturing or data changes affecting supplied batteries.",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 10,
+      "cells": [
+        {
+          "cell": "A10",
+          "value": "Timing",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B10",
+          "value": "Suppliers should begin the assessment immediately. Battery Passport readiness is particularly time-critical because the EU requirement applies from 18 February 2027.",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 11,
+      "cells": [
+        {
+          "cell": "A11",
+          "value": "Norway / EEA",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B11",
+          "value": "The EU Batteries Regulation has not yet been incorporated into the EEA Agreement / Norwegian law as of September 2026. Sport Holding nevertheless uses the EU requirements as a supplier standard to prepare for EEA implementation and support compliance across the relevant market.",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 12,
+      "cells": [
+        {
+          "cell": "A12",
+          "value": "Contact",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B12",
+          "value": "Please return the completed questionnaire and supporting documentation to your Sport Holding contact person.",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    }
+  ],
+  "LMT Data Points": [
+    {
+      "row": 1,
+      "cells": [
+        {
+          "cell": "B1",
+          "value": "Version 2.0 - 15 August 2026",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 2,
+      "cells": [
+        {
+          "cell": "A2",
+          "value": "Number",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B2",
+          "value": "Data point name",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C2",
+          "value": "Data point source",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D2",
+          "value": "Light means of transport (LMT)",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 3,
+      "cells": [
+        {
+          "cell": "A3",
+          "value": "1",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B3",
+          "value": "Unique identifier",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C3",
+          "value": "BR Article 77\n(3)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D3",
+          "value": "Mandatory",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 4,
+      "cells": [
+        {
+          "cell": "A4",
+          "value": "2",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B4",
+          "value": "Identity of who is registering and/or is responsible for the battery passport",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C4",
+          "value": "BR Article 77\n(3)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D4",
+          "value": "Mandatory",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 5,
+      "cells": [
+        {
+          "cell": "A5",
+          "value": "3",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B5",
+          "value": "Manufacturer name, registered trade name or registered trademark",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C5",
+          "value": "BR Annex VI A (1)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D5",
+          "value": "Mandatory",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 6,
+      "cells": [
+        {
+          "cell": "A6",
+          "value": "4",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B6",
+          "value": "Manufacturer postal address, indicating a single contact point",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C6",
+          "value": "BR Annex VI A (1)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D6",
+          "value": "Mandatory",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 7,
+      "cells": [
+        {
+          "cell": "A7",
+          "value": "5",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B7",
+          "value": "If available, manufacturer web and email address",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C7",
+          "value": "BR Annex VI A (1)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D7",
+          "value": "optional, to be filled if such data is available",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 8,
+      "cells": [
+        {
+          "cell": "A8",
+          "value": "6",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B8",
+          "value": "Battery category",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C8",
+          "value": "BR Annex VI A (2)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D8",
+          "value": "Mandatory",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 9,
+      "cells": [
+        {
+          "cell": "A9",
+          "value": "7",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B9",
+          "value": "Model identification and batch or serial number, or product number or another element allowing their identification",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C9",
+          "value": "BR Annex VI A (2)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D9",
+          "value": "Mandatory",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 10,
+      "cells": [
+        {
+          "cell": "A10",
+          "value": "8",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B10",
+          "value": "The place of manufacturer (geographical location of a battery manufacturing plant)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C10",
+          "value": "BR Annex VI A (3)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D10",
+          "value": "Mandatory",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 11,
+      "cells": [
+        {
+          "cell": "A11",
+          "value": "9",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B11",
+          "value": "The date of manufacturing (month and year)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C11",
+          "value": "BR Annex VI A (4)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D11",
+          "value": "Mandatory",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 12,
+      "cells": [
+        {
+          "cell": "A12",
+          "value": "10",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B12",
+          "value": "The weight",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C12",
+          "value": "BR Annex VI A (5)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D12",
+          "value": "Mandatory",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 13,
+      "cells": [
+        {
+          "cell": "A13",
+          "value": "11",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B13",
+          "value": "The capacity",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C13",
+          "value": "BR Annex VI A (6)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D13",
+          "value": "Mandatory",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 14,
+      "cells": [
+        {
+          "cell": "A14",
+          "value": "12",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B14",
+          "value": "The chemistry",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C14",
+          "value": "BR Annex VI A (7)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D14",
+          "value": "Mandatory",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 15,
+      "cells": [
+        {
+          "cell": "A15",
+          "value": "13",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B15",
+          "value": "The hazardous substances present in the battery, other than mercury, cadmium or lead",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C15",
+          "value": "BR Annex VI A (8)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D15",
+          "value": "Mandatory",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 16,
+      "cells": [
+        {
+          "cell": "A16",
+          "value": "14",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B16",
+          "value": "Usable extinguishing agent",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C16",
+          "value": "BR Annex VI A (9)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D16",
+          "value": "Mandatory",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 17,
+      "cells": [
+        {
+          "cell": "A17",
+          "value": "15",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B17",
+          "value": "Critical raw materials present in the battery in a concentration of more than 0,1 % weight by weight",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C17",
+          "value": "BR Annex VI A (10)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D17",
+          "value": "Mandatory",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 18,
+      "cells": [
+        {
+          "cell": "A18",
+          "value": "16",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B18",
+          "value": "The material composition of the battery, including its chemistry, hazardous substances present in the battery, other than mercury, cadmium or lead, and critical raw materials present in the battery",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C18",
+          "value": "BR Annex XIII 1 (b)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D18",
+          "value": "Not to be filled/displayed - repetition, same data already required under previous data points",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 19,
+      "cells": [
+        {
+          "cell": "A19",
+          "value": "17",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B19",
+          "value": "The carbon footprint declaration",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C19",
+          "value": "BR Annex XIII 1 (c)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D19",
+          "value": "Not to be filled/displayed as of February 2027- format still to be specified in the upcoming",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 20,
+      "cells": [
+        {
+          "cell": "A20",
+          "value": "18",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B20",
+          "value": "The carbon footprint label",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C20",
+          "value": "BR Annex XIII 1 (c)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D20",
+          "value": "Not to be filled/displayed as of February 2027- format still to be specified in the upcoming implementing act",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 21,
+      "cells": [
+        {
+          "cell": "A21",
+          "value": "19",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B21",
+          "value": "Information on responsible sourcing as indicated in the report on battery due diligence policy referred to in Article 52(3)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C21",
+          "value": "BR Annex XIII 1 (d)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D21",
+          "value": "Not to be filled/displayed as of February 2027- as provided in Article 48(1), required from August 2027",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 22,
+      "cells": [
+        {
+          "cell": "A22",
+          "value": "20",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B22",
+          "value": "Percentage share of cobalt that is present in active materials and that has been recovered from battery manufacturing waste or post-consumer waste",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C22",
+          "value": "BR Annex XIII 1 (e)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D22",
+          "value": "Not to be filled/displayed as of February 2027- to be applied in line with Article 8 and the relevant delegated act",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 23,
+      "cells": [
+        {
+          "cell": "A23",
+          "value": "21",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B23",
+          "value": "Percentage share of lithium that is present in active materials and that has been recovered from battery manufacturing waste or post-consumer waste",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C23",
+          "value": "BR Annex XIII 1 (e)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D23",
+          "value": "Not to be filled/displayed as of February 2027- to be applied in line with Article 8 and the relevant delegated act",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 24,
+      "cells": [
+        {
+          "cell": "A24",
+          "value": "22",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B24",
+          "value": "Percentage share of nickel that is present in active materials and that has been recovered from battery manufacturing",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C24",
+          "value": "BR Annex XIII 1 (e)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D24",
+          "value": "Not to be filled/displayed as of February 2027- to be applied in line with Article 8 and the relevant delegated act",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 25,
+      "cells": [
+        {
+          "cell": "A25",
+          "value": "23",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B25",
+          "value": "The percentage share of lead that is present in the battery and that has been recovered from waste",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C25",
+          "value": "BR Annex XIII 1 (e)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D25",
+          "value": "Not to be filled/displayed as of February 2027- to be applied in line with Article 8 and the relevant delegated act",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 26,
+      "cells": [
+        {
+          "cell": "A26",
+          "value": "24",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B26",
+          "value": "The share of renewable content",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C26",
+          "value": "BR Annex XIII 1 (f)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D26",
+          "value": "Mandatory",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 27,
+      "cells": [
+        {
+          "cell": "A27",
+          "value": "25",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B27",
+          "value": "Rated capacity (in Ah)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C27",
+          "value": "BR Annex XIII 1 (g)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D27",
+          "value": "Not to be filled/displayed - repetition, same data required under data point 11",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 28,
+      "cells": [
+        {
+          "cell": "A28",
+          "value": "26",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B28",
+          "value": "Minimal voltage, with temperature range when relevant",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C28",
+          "value": "BR Annex XIII 1 (h)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D28",
+          "value": "Mandatory",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 29,
+      "cells": [
+        {
+          "cell": "A29",
+          "value": "27",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B29",
+          "value": "Nominal voltage, with temperature range when relevant",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C29",
+          "value": "BR Annex XIII 1 (h)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D29",
+          "value": "Mandatory",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 30,
+      "cells": [
+        {
+          "cell": "A30",
+          "value": "28",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B30",
+          "value": "Maximum voltage, with temperature range when relevant",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C30",
+          "value": "BR Annex XIII 1 (h)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D30",
+          "value": "Mandatory",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 31,
+      "cells": [
+        {
+          "cell": "A31",
+          "value": "29",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B31",
+          "value": "Original power capability (in Watts)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C31",
+          "value": "BR Annex XIII 1 (i)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D31",
+          "value": "Mandatory",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 32,
+      "cells": [
+        {
+          "cell": "A32",
+          "value": "30",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B32",
+          "value": "Power limits, with temperature range when relevant",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C32",
+          "value": "BR Annex XIII 1 (i)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D32",
+          "value": "Mandatory",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 33,
+      "cells": [
+        {
+          "cell": "A33",
+          "value": "31",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B33",
+          "value": "Expected battery lifetime",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C33",
+          "value": "BR Annex XIII",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D33",
+          "value": "Mandatory",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 34,
+      "cells": [
+        {
+          "cell": "A34",
+          "value": "32",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B34",
+          "value": "Reference test used for expected battery lifetime expressed in cycles",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C34",
+          "value": "BR Annex XIII 1 (j)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D34",
+          "value": "Mandatory",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 35,
+      "cells": [
+        {
+          "cell": "A35",
+          "value": "33",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B35",
+          "value": "Capacity threshold for exhaustion",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C35",
+          "value": "BR Annex XIII 1 (k)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D35",
+          "value": "Not to be filled/displayed",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 36,
+      "cells": [
+        {
+          "cell": "A36",
+          "value": "34",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B36",
+          "value": "Temperature range the battery can withstand when not in use (reference test)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C36",
+          "value": "BR Annex XIII 1 (l)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D36",
+          "value": "Mandatory",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 37,
+      "cells": [
+        {
+          "cell": "A37",
+          "value": "35",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B37",
+          "value": "Period for which the commercial warranty for the calendar life applies",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C37",
+          "value": "BR Annex XIII 1 (m)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D37",
+          "value": "if applicable (if commercial warranty envisaged)",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 38,
+      "cells": [
+        {
+          "cell": "A38",
+          "value": "36",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B38",
+          "value": "Initial round trip energy efficiency",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C38",
+          "value": "BR Annex XIII 1 (n)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D38",
+          "value": "Mandatory",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 39,
+      "cells": [
+        {
+          "cell": "A39",
+          "value": "37",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B39",
+          "value": "Round trip energy efficiency at 50 % of cycle-life",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C39",
+          "value": "BR Annex XIII 1 (n)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D39",
+          "value": "Mandatory",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 40,
+      "cells": [
+        {
+          "cell": "A40",
+          "value": "38",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B40",
+          "value": "Internal battery cell and pack resistance",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C40",
+          "value": "BR Annex XIII 1 (o)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D40",
+          "value": "Mandatory",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 41,
+      "cells": [
+        {
+          "cell": "A41",
+          "value": "39",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B41",
+          "value": "C-rate of relevant cycle-life test",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C41",
+          "value": "BR Annex XIII 1 (p)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D41",
+          "value": "Mandatory",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 42,
+      "cells": [
+        {
+          "cell": "A42",
+          "value": "40",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B42",
+          "value": "The marking requirements laid down in Article 13(4)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C42",
+          "value": "BR Annex XIII 1 (q)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D42",
+          "value": "Mandatory",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 43,
+      "cells": [
+        {
+          "cell": "A43",
+          "value": "41",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B43",
+          "value": "The marking requirements laid down in Article 13(5)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C43",
+          "value": "BR Annex XIII 1 (q)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D43",
+          "value": "cadmium or lead symbol if applicable",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 44,
+      "cells": [
+        {
+          "cell": "A44",
+          "value": "42",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B44",
+          "value": "The EU declaration of conformity referred to in Article 18",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C44",
+          "value": "BR Annex XIII 1 (r)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D44",
+          "value": "Mandatory",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 45,
+      "cells": [
+        {
+          "cell": "A45",
+          "value": "43",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B45",
+          "value": "The information regarding the prevention and management of waste batteries laid down in Article 74(1), points (a) to (f).",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C45",
+          "value": "BR Annex XIII 1 (s)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D45",
+          "value": "Mandatory",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 46,
+      "cells": [
+        {
+          "cell": "A46",
+          "value": "44",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B46",
+          "value": "Clear, understandable and readable instructions for use in a format that makes it possible to print, download and save them on an electronic device so that the user can access them at all times, in particular during a breakdown of the battery",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C46",
+          "value": "BR Annex XIII 1 (t)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D46",
+          "value": "Not to be filled/displayed as of February 2027 - application provisions on hold pending Omnibus adoption",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 47,
+      "cells": [
+        {
+          "cell": "A47",
+          "value": "45",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B47",
+          "value": "Detailed composition, including materials used in the cathode, anode and electrolyte",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C47",
+          "value": "BR Annex XIII 2 (a)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D47",
+          "value": "Mandatory",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 48,
+      "cells": [
+        {
+          "cell": "A48",
+          "value": "46",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B48",
+          "value": "Part numbers for components",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C48",
+          "value": "BR Annex XIII 2 (b)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D48",
+          "value": "Mandatory",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 49,
+      "cells": [
+        {
+          "cell": "A49",
+          "value": "47",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B49",
+          "value": "Contact details of sources for replacement spares",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C49",
+          "value": "BR Annex XIII 2 (b)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D49",
+          "value": "Mandatory",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 50,
+      "cells": [
+        {
+          "cell": "A50",
+          "value": "48",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B50",
+          "value": "Dismantling information, including at least: - exploded diagrams of the battery system/pack showing the location of battery cells, - disassembly sequences, - type and number of fastening techniques to be unlocked, - tools required for disassembly,\n- warnings if risk of damaging parts exist, - amount of cells used and layout",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C50",
+          "value": "BR Annex XIII 2 (c)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D50",
+          "value": "Mandatory",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 51,
+      "cells": [
+        {
+          "cell": "A51",
+          "value": "49",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B51",
+          "value": "Safety measures",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C51",
+          "value": "BR Annex XIII 2 (d)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D51",
+          "value": "Mandatory",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 52,
+      "cells": [
+        {
+          "cell": "A52",
+          "value": "50",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B52",
+          "value": "Results of test reports proving compliance with the requirements laid down in this Regulation or any delegated or implementing act adopted pursuant to this Regulation",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C52",
+          "value": "BR Annex XIII 3",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D52",
+          "value": "Mandatory",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 53,
+      "cells": [
+        {
+          "cell": "A53",
+          "value": "51",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B53",
+          "value": "Rated capacity (in Ah)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C53",
+          "value": "BR Annex XIII 4 (a)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D53",
+          "value": "same as data point 11 (capacity). but now dynamic",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 54,
+      "cells": [
+        {
+          "cell": "A54",
+          "value": "52",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B54",
+          "value": "Capacity fade (in %)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C54",
+          "value": "BR Annex XIII",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D54",
+          "value": "Mandatory",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 55,
+      "cells": [
+        {
+          "cell": "A55",
+          "value": "53",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B55",
+          "value": "Power (in W)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C55",
+          "value": "BR Annex XIII 4 (a)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D55",
+          "value": "Mandatory",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 56,
+      "cells": [
+        {
+          "cell": "A56",
+          "value": "54",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B56",
+          "value": "Power fade (in %)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C56",
+          "value": "BR Annex XIII 4 (a)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D56",
+          "value": "Mandatory",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 57,
+      "cells": [
+        {
+          "cell": "A57",
+          "value": "55",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B57",
+          "value": "Internal resistance (in Ω)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C57",
+          "value": "BR Annex XIII 4 (a)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D57",
+          "value": "Mandatory",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 58,
+      "cells": [
+        {
+          "cell": "A58",
+          "value": "56",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B58",
+          "value": "Internal resistance increase (in %)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C58",
+          "value": "BR Annex XIII 4 (a)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D58",
+          "value": "Mandatory",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 59,
+      "cells": [
+        {
+          "cell": "A59",
+          "value": "57",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B59",
+          "value": "Where applicable, energy round trip efficiency (in\n%)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C59",
+          "value": "BR Annex XIII 4 (a)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D59",
+          "value": "if applicable",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 60,
+      "cells": [
+        {
+          "cell": "A60",
+          "value": "58",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B60",
+          "value": "Where applicable, energy round trip efficiency fade (in %)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C60",
+          "value": "BR Annex XIII 4 (a)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D60",
+          "value": "if applicable",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 61,
+      "cells": [
+        {
+          "cell": "A61",
+          "value": "59",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B61",
+          "value": "The expected life-time of the battery under the reference conditions for which it has been designed, in terms of cycles, except for non-cycle applications",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C61",
+          "value": "BR Annex XIII 4 (a)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D61",
+          "value": "Mandatory",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 62,
+      "cells": [
+        {
+          "cell": "A62",
+          "value": "60",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B62",
+          "value": "The expected life-time of the battery under the reference conditions for which it has been designed, in terms of calendar years",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C62",
+          "value": "BR Annex XIII 4 (a)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D62",
+          "value": "Mandatory",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 63,
+      "cells": [
+        {
+          "cell": "A63",
+          "value": "61",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B63",
+          "value": "Information on the state of health of the battery pursuant to Article 14: state of certified energy (SOCE)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C63",
+          "value": "BR Annex XIII 4 (b)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D63",
+          "value": "Not to be filled/displayed",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 64,
+      "cells": [
+        {
+          "cell": "A64",
+          "value": "62",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B64",
+          "value": "Information on the state of health of the battery pursuant to Article 14: remaining capacity",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C64",
+          "value": "BR Annex XIII 4 (b)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D64",
+          "value": "Mandatory",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 65,
+      "cells": [
+        {
+          "cell": "A65",
+          "value": "63",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B65",
+          "value": "Information on the state of health of the battery pursuant to Article 14: where possible, the remaining power capability",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C65",
+          "value": "BR Annex XIII 4 (b)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D65",
+          "value": "Mandatory",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 66,
+      "cells": [
+        {
+          "cell": "A66",
+          "value": "64",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B66",
+          "value": "Information on the state of health of the battery pursuant to Article 14: where possible, the remaining round trip efficiency",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C66",
+          "value": "BR Annex XIII 4 (b)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D66",
+          "value": "Mandatory",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 67,
+      "cells": [
+        {
+          "cell": "A67",
+          "value": "65",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B67",
+          "value": "Information on the state of health of the battery pursuant to Article 14: [where possible,] the evolution of self-discharging rates",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C67",
+          "value": "BR Annex XIII 4 (b)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D67",
+          "value": "Mandatory",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 68,
+      "cells": [
+        {
+          "cell": "A68",
+          "value": "66",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B68",
+          "value": "Information on the state of health of the battery pursuant to Article 14:",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C68",
+          "value": "BR Annex XIII 4 (b)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D68",
+          "value": "Mandatory",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 69,
+      "cells": [
+        {
+          "cell": "A69",
+          "value": "67",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B69",
+          "value": "Information on the status of the battery, defined as ‘original’, ‘repurposed’, ‘re-used’, ‘remanufactured’ or ‘waste’;",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C69",
+          "value": "BR Annex XIII 4 (c)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D69",
+          "value": "Mandatory",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 70,
+      "cells": [
+        {
+          "cell": "A70",
+          "value": "68",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B70",
+          "value": "The number of charging and discharging cycles",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C70",
+          "value": "BR Annex XIII 4 (d)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D70",
+          "value": "if applicable",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 71,
+      "cells": [
+        {
+          "cell": "A71",
+          "value": "69",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B71",
+          "value": "Negative events, such as accidents",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C71",
+          "value": "BR Annex XIII 4 (d)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D71",
+          "value": "if applicable",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 72,
+      "cells": [
+        {
+          "cell": "A72",
+          "value": "70",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B72",
+          "value": "Periodically recorded information on the operating environmental conditions, including temperature",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C72",
+          "value": "BR Annex XIII 4 (d)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D72",
+          "value": "if applicable",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 73,
+      "cells": [
+        {
+          "cell": "A73",
+          "value": "71",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B73",
+          "value": "Periodically recorded information on the state of charge",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C73",
+          "value": "BR Annex XIII 4 (d)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D73",
+          "value": "if applicable",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    }
+  ],
+  "Supplier Questionnaire": [
+    {
+      "row": 1,
+      "cells": [
+        {
+          "cell": "A1",
+          "value": "ID",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B1",
+          "value": "Section",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C1",
+          "value": "Supplier requirement / question",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D1",
+          "value": "Applies to",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "E1",
+          "value": "Legal / reference basis",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "F1",
+          "value": "EU timing / status",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "G1",
+          "value": "Supplier response",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "H1",
+          "value": "Required evidence / data",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "I1",
+          "value": "Document / link reference",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "J1",
+          "value": "Supplier comments",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "K1",
+          "value": "Sport Holding assessment",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 2,
+      "cells": [
+        {
+          "cell": "A2",
+          "value": "A1",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B2",
+          "value": "Supplier & product identification",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C2",
+          "value": "Provide legal manufacturer name, registered trade name/trademark, postal address and single contact point.",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D2",
+          "value": "All batteries",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "E2",
+          "value": "BR Art. 38; Annex VI A",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "F2",
+          "value": "Current / ongoing",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "H2",
+          "value": "Company details and contact information",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 3,
+      "cells": [
+        {
+          "cell": "A3",
+          "value": "A2",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B3",
+          "value": "Supplier & product identification",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C3",
+          "value": "Identify the economic operator responsible for placing the finished battery on the EU market and for the battery passport.",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D3",
+          "value": "LMT / DPP batteries",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "E3",
+          "value": "BR Art. 77(3)-(4)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "F3",
+          "value": "By 18 Feb 2027 for DPP",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "H3",
+          "value": "Name, role, address, contact point",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 4,
+      "cells": [
+        {
+          "cell": "A4",
+          "value": "A3",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B4",
+          "value": "Supplier & product identification",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C4",
+          "value": "Provide battery category and confirm whether the battery is an LMT battery under Regulation (EU) 2023/1542.",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D4",
+          "value": "E-bike / e-scooter batteries",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "E4",
+          "value": "BR Art. 3; Annex VI A",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "F4",
+          "value": "Current classification",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "H4",
+          "value": "Category statement and product scope",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 5,
+      "cells": [
+        {
+          "cell": "A5",
+          "value": "A4",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B5",
+          "value": "Supplier & product identification",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C5",
+          "value": "Provide model identification, product number, batch/serial logic and GTIN or other commercial identifier where used.",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D5",
+          "value": "All batteries",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "E5",
+          "value": "BR Annex VI A; Art. 77",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "F5",
+          "value": "Current; DPP by 18 Feb 2027",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "H5",
+          "value": "Identifier specification and examples",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 6,
+      "cells": [
+        {
+          "cell": "A6",
+          "value": "A5",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B6",
+          "value": "Supplier & product identification",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C6",
+          "value": "Provide manufacturing plant location and manufacturing date coding (month/year).",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D6",
+          "value": "All batteries",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "E6",
+          "value": "BR Annex VI A",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "F6",
+          "value": "Current / label-data readiness",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "H6",
+          "value": "Plant location; date code explanation",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 7,
+      "cells": [
+        {
+          "cell": "A7",
+          "value": "B1",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B7",
+          "value": "Core battery compliance",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C7",
+          "value": "Confirm compliance with applicable substance restrictions, including mercury, cadmium and lead limits, and identify other hazardous substances present.",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D7",
+          "value": "All batteries",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "E7",
+          "value": "BR Art. 6; Annex I; Annex VI A",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "F7",
+          "value": "Current",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "H7",
+          "value": "Declaration + test reports / material declarations",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 8,
+      "cells": [
+        {
+          "cell": "A8",
+          "value": "B2",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B8",
+          "value": "Core battery compliance",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C8",
+          "value": "Provide technical documentation demonstrating compliance with applicable requirements of the Batteries Regulation.",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D8",
+          "value": "All batteries",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "E8",
+          "value": "BR Art. 38(2); Annex VIII",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "F8",
+          "value": "Current",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "H8",
+          "value": "Technical file / index of technical documentation",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 9,
+      "cells": [
+        {
+          "cell": "A9",
+          "value": "B3",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B9",
+          "value": "Core battery compliance",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C9",
+          "value": "Provide the EU Declaration of Conformity for each battery model and confirm the applicable conformity assessment procedure.",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D9",
+          "value": "All batteries",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "E9",
+          "value": "BR Arts. 17-18; Annex VIII",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "F9",
+          "value": "Current for applicable EU placing on market",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "H9",
+          "value": "EU DoC; conformity assessment records",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 10,
+      "cells": [
+        {
+          "cell": "A10",
+          "value": "B4",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B10",
+          "value": "Core battery compliance",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C10",
+          "value": "Confirm CE marking is affixed correctly to the battery, or where permitted to packaging/accompanying documents.",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D10",
+          "value": "All batteries",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "E10",
+          "value": "BR Arts. 19-20; Art. 38",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "F10",
+          "value": "Current",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "H10",
+          "value": "Product/label photo and artwork",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 11,
+      "cells": [
+        {
+          "cell": "A11",
+          "value": "B5",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B11",
+          "value": "Core battery compliance",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C11",
+          "value": "Provide clear user instructions and safety information in the required market language(s).",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D11",
+          "value": "All batteries",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "E11",
+          "value": "BR Art. 38(1)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "F11",
+          "value": "Current",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "H11",
+          "value": "User manual / safety instructions",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 12,
+      "cells": [
+        {
+          "cell": "A12",
+          "value": "B6",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B12",
+          "value": "Core battery compliance",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C12",
+          "value": "Provide lithium battery transport compliance evidence, including UN 38.3 test summary where applicable, and transport classification/instructions.",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D12",
+          "value": "Lithium batteries",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "E12",
+          "value": "UN Manual of Tests and Criteria 38.3; ADR/IATA/IMDG as applicable",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "F12",
+          "value": "Current",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "H12",
+          "value": "UN 38.3 test summary; transport classification; packaging instruction reference",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 13,
+      "cells": [
+        {
+          "cell": "A13",
+          "value": "B7",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B13",
+          "value": "Core battery compliance",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C13",
+          "value": "List standards/specifications used to demonstrate battery safety, performance and regulatory conformity, including harmonised standards where applicable.",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D13",
+          "value": "All / LMT",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "E13",
+          "value": "BR Arts. 15-17; Implementing Decision (EU) 2026/2048",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "F13",
+          "value": "Current / evolving",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "H13",
+          "value": "List of standards with edition/date and test reports",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 14,
+      "cells": [
+        {
+          "cell": "A14",
+          "value": "C1",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B14",
+          "value": "Performance & durability",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C14",
+          "value": "Provide the electrochemical performance and durability values required for LMT batteries and explain test methods, standards and conditions used.",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D14",
+          "value": "LMT batteries",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "E14",
+          "value": "BR Art. 10(1); Annex IV A/B",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "F14",
+          "value": "Applicable in EU since 18 Aug 2024",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "H14",
+          "value": "Performance/durability document + test methodology",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 15,
+      "cells": [
+        {
+          "cell": "A15",
+          "value": "C2",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B15",
+          "value": "Performance & durability",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C15",
+          "value": "Confirm readiness to meet future minimum LMT performance and durability values once the delegated act becomes applicable.",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D15",
+          "value": "LMT batteries",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "E15",
+          "value": "BR Art. 10(3),(5)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "F15",
+          "value": "From 18 Aug 2028 or later trigger specified in Art. 10",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "H15",
+          "value": "Gap assessment / development plan",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 16,
+      "cells": [
+        {
+          "cell": "A16",
+          "value": "D1",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B16",
+          "value": "Removability, repair & spares",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C16",
+          "value": "Confirm the complete LMT battery and individual cells in the battery pack are readily removable and replaceable by an independent professional.",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D16",
+          "value": "Products incorporating LMT batteries",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "E16",
+          "value": "BR Art. 11(5)-(6)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "F16",
+          "value": "From 18 Feb 2027",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "H16",
+          "value": "Design statement; service instructions; tooling requirements",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 17,
+      "cells": [
+        {
+          "cell": "A17",
+          "value": "D2",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B17",
+          "value": "Removability, repair & spares",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C17",
+          "value": "Confirm compatible replacement batteries can be installed without impairing product function, performance or safety.",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D17",
+          "value": "Products incorporating LMT batteries",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "E17",
+          "value": "BR Art. 11(6)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "F17",
+          "value": "From 18 Feb 2027",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "H17",
+          "value": "Compatibility specification / service documentation",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 18,
+      "cells": [
+        {
+          "cell": "A18",
+          "value": "D3",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B18",
+          "value": "Removability, repair & spares",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C18",
+          "value": "Confirm LMT batteries will remain available as spare parts for at least five years after the last unit of the equipment model is placed on the market.",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D18",
+          "value": "Products incorporating LMT batteries",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "E18",
+          "value": "BR Art. 11(7)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "F18",
+          "value": "From 18 Feb 2027",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "H18",
+          "value": "Spare-parts commitment / policy",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 19,
+      "cells": [
+        {
+          "cell": "A19",
+          "value": "D4",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B19",
+          "value": "Removability, repair & spares",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C19",
+          "value": "Confirm software does not prevent replacement with another compatible battery or key component.",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D19",
+          "value": "Products incorporating LMT batteries",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "E19",
+          "value": "BR Art. 11(8)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "F19",
+          "value": "From 18 Feb 2027",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "H19",
+          "value": "Software/BMS policy; compatibility statement",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 20,
+      "cells": [
+        {
+          "cell": "A20",
+          "value": "E1",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B20",
+          "value": "Labelling & marking",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C20",
+          "value": "Provide current and planned battery label artwork and confirm required manufacturer, category, identification, manufacturing location/date, weight, capacity, chemistry, hazardous substances, extinguishing agent and critical raw material information.",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D20",
+          "value": "All / LMT",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "E20",
+          "value": "BR Art. 13; Annex VI A",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "F20",
+          "value": "Phased timing under Art. 13; verify applicable trigger",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "H20",
+          "value": "Label artwork + field mapping",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 21,
+      "cells": [
+        {
+          "cell": "A21",
+          "value": "E2",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B21",
+          "value": "Labelling & marking",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C21",
+          "value": "Confirm separate collection symbol and any applicable Cd/Pb chemical symbol are correctly applied.",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D21",
+          "value": "All batteries",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "E21",
+          "value": "BR Art. 13(4)-(5); Annex VI B",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "F21",
+          "value": "Applicable per Regulation transition dates",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "H21",
+          "value": "Label artwork / product photo",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 22,
+      "cells": [
+        {
+          "cell": "A22",
+          "value": "E3",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B22",
+          "value": "Labelling & marking",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C22",
+          "value": "Confirm readiness for a high-contrast, durable and machine-readable QR code on each LMT battery linking to its battery passport.",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D22",
+          "value": "LMT batteries",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "E22",
+          "value": "BR Art. 13(6); Art. 77(3); Annex VI C",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "F22",
+          "value": "18 Feb 2027",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "H22",
+          "value": "QR placement artwork; durability/readability specification",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 23,
+      "cells": [
+        {
+          "cell": "A23",
+          "value": "F1",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B23",
+          "value": "Digital Battery Passport",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C23",
+          "value": "Confirm that each LMT battery placed on the EU market or put into service from 18 Feb 2027 will have an individual battery passport.",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D23",
+          "value": "LMT batteries",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "E23",
+          "value": "BR Art. 77(1)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "F23",
+          "value": "18 Feb 2027",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "H23",
+          "value": "Implementation confirmation / project plan",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 24,
+      "cells": [
+        {
+          "cell": "A24",
+          "value": "F2",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B24",
+          "value": "Digital Battery Passport",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C24",
+          "value": "Describe how a unique identifier will be assigned to each individual battery and encoded/linked through the QR code.",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D24",
+          "value": "LMT batteries",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "E24",
+          "value": "BR Art. 77(3); ISO/IEC 15459 series",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "F24",
+          "value": "18 Feb 2027",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "H24",
+          "value": "Identifier scheme; sample identifier; data carrier design",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 25,
+      "cells": [
+        {
+          "cell": "A25",
+          "value": "F3",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B25",
+          "value": "Digital Battery Passport",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C25",
+          "value": "Identify the battery passport solution/service provider and the party responsible for registration, hosting, maintenance and updates.",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D25",
+          "value": "LMT batteries",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "E25",
+          "value": "BR Art. 77(3)-(6); Art. 78",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "F25",
+          "value": "18 Feb 2027",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "H25",
+          "value": "Architecture / provider name / roles and responsibilities",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 26,
+      "cells": [
+        {
+          "cell": "A26",
+          "value": "F4",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B26",
+          "value": "Digital Battery Passport",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C26",
+          "value": "Confirm battery passport data can be exported and exchanged in open, interoperable, machine-readable, structured and searchable formats without vendor lock-in.",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D26",
+          "value": "LMT batteries",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "E26",
+          "value": "BR Art. 77(5); Art. 78",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "F26",
+          "value": "18 Feb 2027",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "H26",
+          "value": "API/data export documentation; supported standards",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 27,
+      "cells": [
+        {
+          "cell": "A27",
+          "value": "F5",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B27",
+          "value": "Digital Battery Passport",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C27",
+          "value": "Confirm processes ensure passport information is accurate, complete and kept up to date throughout the required lifecycle.",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D27",
+          "value": "LMT batteries",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "E27",
+          "value": "BR Art. 77(4)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "F27",
+          "value": "18 Feb 2027",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "H27",
+          "value": "Data governance procedure; ownership/RACI; update process",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 28,
+      "cells": [
+        {
+          "cell": "A28",
+          "value": "F6",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B28",
+          "value": "Digital Battery Passport",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C28",
+          "value": "Confirm the passport remains available if the responsible economic operator or its service provider ceases activity, and describe continuity/escrow measures.",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D28",
+          "value": "LMT batteries",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "E28",
+          "value": "BR Art. 78",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "F28",
+          "value": "18 Feb 2027",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "H28",
+          "value": "Business continuity / data portability arrangement",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 29,
+      "cells": [
+        {
+          "cell": "A29",
+          "value": "F7",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B29",
+          "value": "Digital Battery Passport",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C29",
+          "value": "Confirm access rights can be controlled for public data, authorities/notified bodies and persons with legitimate interest.",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D29",
+          "value": "LMT batteries",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "E29",
+          "value": "BR Art. 77(2); Annex XIII; Art. 78",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "F29",
+          "value": "18 Feb 2027; access-right implementing act still relevant",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "H29",
+          "value": "Access-control model / role matrix",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 30,
+      "cells": [
+        {
+          "cell": "A30",
+          "value": "F8",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B30",
+          "value": "Digital Battery Passport",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C30",
+          "value": "Confirm readiness to register required identifiers/metadata in the EU DPP Registry and interface with the common DPP technical system.",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D30",
+          "value": "LMT batteries",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "E30",
+          "value": "ESPR/DPP framework; EU DPP Registry",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "F30",
+          "value": "Registry operational since 20 Jul 2026; battery deadline 18 Feb 2027",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "H30",
+          "value": "Registry onboarding status / technical interface",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 31,
+      "cells": [
+        {
+          "cell": "A31",
+          "value": "G1",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B31",
+          "value": "DPP data – model/static",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C31",
+          "value": "Complete all applicable public model-level data points in the attached LMT DPP data mapping, including manufacturer, technical characteristics, material information, performance and waste information.",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D31",
+          "value": "LMT batteries",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "E31",
+          "value": "BR Annex XIII(1); Commission LMT guidance v2.0",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "F31",
+          "value": "18 Feb 2027 unless data point states later/not applicable",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "H31",
+          "value": "Completed DPP Data Mapping tab + evidence",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 32,
+      "cells": [
+        {
+          "cell": "A32",
+          "value": "G2",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B32",
+          "value": "DPP data – restricted",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C32",
+          "value": "Provide restricted data required for legitimate-interest users: detailed composition, part numbers, spare-part sources, dismantling information and safety measures.",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D32",
+          "value": "LMT batteries",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "E32",
+          "value": "BR Annex XIII(2)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "F32",
+          "value": "18 Feb 2027",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "H32",
+          "value": "Completed DPP mapping; technical service/recycling documentation",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 33,
+      "cells": [
+        {
+          "cell": "A33",
+          "value": "G3",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B33",
+          "value": "DPP data – authority",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C33",
+          "value": "Provide test report results demonstrating compliance for authority/notified-body access.",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D33",
+          "value": "LMT batteries",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "E33",
+          "value": "BR Annex XIII(3)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "F33",
+          "value": "18 Feb 2027",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "H33",
+          "value": "Test report index and controlled access route",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 34,
+      "cells": [
+        {
+          "cell": "A34",
+          "value": "G4",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B34",
+          "value": "DPP data – individual/dynamic",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C34",
+          "value": "Explain how individual battery data will be generated, stored and updated, including capacity/power/resistance evolution, expected lifetime, state of health/status, cycles and relevant operating events/conditions where applicable.",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D34",
+          "value": "LMT batteries",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "E34",
+          "value": "BR Annex XIII(4)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "F34",
+          "value": "18 Feb 2027",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "H34",
+          "value": "BMS/data architecture; update frequency; field mapping",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 35,
+      "cells": [
+        {
+          "cell": "A35",
+          "value": "G5",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B35",
+          "value": "DPP data – individual/dynamic",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C35",
+          "value": "Confirm that individual battery serial/unique ID can be reliably associated with the correct BMS/dynamic data record throughout service, repair, reuse/remanufacture and end-of-life stages.",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D35",
+          "value": "LMT batteries",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "E35",
+          "value": "BR Art. 77; Annex XIII(4)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "F35",
+          "value": "18 Feb 2027",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "H35",
+          "value": "Traceability design and lifecycle event model",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 36,
+      "cells": [
+        {
+          "cell": "A36",
+          "value": "H1",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B36",
+          "value": "Sustainability / future requirements",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C36",
+          "value": "Confirm capability to provide battery carbon-footprint declaration and label data when the LMT requirements become applicable.",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D36",
+          "value": "LMT batteries",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "E36",
+          "value": "BR Art. 7; Annex XIII 1(c)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "F36",
+          "value": "Not required in DPP at Feb 2027; later phased requirement",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "H36",
+          "value": "Carbon-footprint readiness / methodology plan",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 37,
+      "cells": [
+        {
+          "cell": "A37",
+          "value": "H2",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B37",
+          "value": "Sustainability / future requirements",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C37",
+          "value": "Confirm capability to provide responsible-sourcing / battery due-diligence information where applicable.",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D37",
+          "value": "Relevant economic operators / batteries",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "E37",
+          "value": "BR Arts. 48-52; Annex XIII 1(d); Reg. (EU) 2025/1561",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "F37",
+          "value": "EU due-diligence obligations postponed to 18 Aug 2027",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "H37",
+          "value": "Due-diligence policy/report or readiness plan",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 38,
+      "cells": [
+        {
+          "cell": "A38",
+          "value": "H3",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B38",
+          "value": "Sustainability / future requirements",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C38",
+          "value": "Confirm capability to provide recycled-content values for cobalt, lithium, nickel and lead when/if applicable to the battery category and implementation timeline.",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D38",
+          "value": "As applicable",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "E38",
+          "value": "BR Art. 8; Annex XIII 1(e)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "F38",
+          "value": "Later phased / delegated-act dependent",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "H38",
+          "value": "Recycled-content methodology and supplier declarations",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 39,
+      "cells": [
+        {
+          "cell": "A39",
+          "value": "H4",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B39",
+          "value": "Sustainability / future requirements",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C39",
+          "value": "Provide renewable-content share where required by the Commission LMT DPP data guidance.",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D39",
+          "value": "LMT batteries",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "E39",
+          "value": "BR Annex XIII 1(f); Commission LMT guidance v2.0",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "F39",
+          "value": "Listed mandatory in Commission LMT guidance v2.0",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "H39",
+          "value": "Calculation/source documentation",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 40,
+      "cells": [
+        {
+          "cell": "A40",
+          "value": "I1",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B40",
+          "value": "Market surveillance & change control",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C40",
+          "value": "Commit to notify Sport Holding without undue delay of material non-compliance, safety risk, recall/withdrawal, authority action or corrective action affecting supplied batteries.",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D40",
+          "value": "All batteries",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "E40",
+          "value": "BR economic operator obligations; product safety/change control",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "F40",
+          "value": "Ongoing",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "H40",
+          "value": "Written commitment / escalation contact",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 41,
+      "cells": [
+        {
+          "cell": "A41",
+          "value": "I2",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B41",
+          "value": "Market surveillance & change control",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C41",
+          "value": "Commit to notify Sport Holding in advance of material changes to battery cell, chemistry, BMS, manufacturing plant, safety-critical component, label, test standard or DPP data architecture.",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D41",
+          "value": "All / LMT",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "E41",
+          "value": "Supplier quality/compliance control requirement",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "F41",
+          "value": "Commercial requirement / ongoing",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "H41",
+          "value": "Change notification procedure",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 42,
+      "cells": [
+        {
+          "cell": "A42",
+          "value": "I3",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B42",
+          "value": "Market surveillance & change control",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C42",
+          "value": "Confirm records and evidence can be retained and supplied for the legally required periods and upon request from Sport Holding or competent authorities.",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D42",
+          "value": "All batteries",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "E42",
+          "value": "BR Arts. 38-41; Annex VIII",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "F42",
+          "value": "Ongoing",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "H42",
+          "value": "Record-retention policy",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    }
+  ],
+  "DPP Data Mapping": [
+    {
+      "row": 1,
+      "cells": [
+        {
+          "cell": "A1",
+          "value": "No.",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B1",
+          "value": "DPP data point",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C1",
+          "value": "Legal source",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D1",
+          "value": "Commission LMT status",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "E1",
+          "value": "Access class",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "F1",
+          "value": "Data level",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "G1",
+          "value": "Supplier value / answer",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "H1",
+          "value": "Evidence / source document",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "I1",
+          "value": "System / source owner",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "J1",
+          "value": "Sport Holding comment",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 2,
+      "cells": [
+        {
+          "cell": "A2",
+          "value": "1",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B2",
+          "value": "Unique identifier",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C2",
+          "value": "BR Article 77\n(3)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D2",
+          "value": "Mandatory",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "E2",
+          "value": "Public",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "F2",
+          "value": "Individual / identifier-specific",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 3,
+      "cells": [
+        {
+          "cell": "A3",
+          "value": "2",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B3",
+          "value": "Identity of who is registering and/or is responsible for the battery passport",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C3",
+          "value": "BR Article 77\n(3)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D3",
+          "value": "Mandatory",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "E3",
+          "value": "Public",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "F3",
+          "value": "Model / static",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 4,
+      "cells": [
+        {
+          "cell": "A4",
+          "value": "3",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B4",
+          "value": "Manufacturer name, registered trade name or registered trademark",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C4",
+          "value": "BR Annex VI A (1)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D4",
+          "value": "Mandatory",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "E4",
+          "value": "Public",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "F4",
+          "value": "Model / static",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 5,
+      "cells": [
+        {
+          "cell": "A5",
+          "value": "4",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B5",
+          "value": "Manufacturer postal address, indicating a single contact point",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C5",
+          "value": "BR Annex VI A (1)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D5",
+          "value": "Mandatory",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "E5",
+          "value": "Public",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "F5",
+          "value": "Model / static",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 6,
+      "cells": [
+        {
+          "cell": "A6",
+          "value": "5",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B6",
+          "value": "If available, manufacturer web and email address",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C6",
+          "value": "BR Annex VI A (1)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D6",
+          "value": "optional, to be filled if such data is available",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "E6",
+          "value": "Public",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "F6",
+          "value": "Model / static",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 7,
+      "cells": [
+        {
+          "cell": "A7",
+          "value": "6",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B7",
+          "value": "Battery category",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C7",
+          "value": "BR Annex VI A (2)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D7",
+          "value": "Mandatory",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "E7",
+          "value": "Public",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "F7",
+          "value": "Model / static",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 8,
+      "cells": [
+        {
+          "cell": "A8",
+          "value": "7",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B8",
+          "value": "Model identification and batch or serial number, or product number or another element allowing their identification",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C8",
+          "value": "BR Annex VI A (2)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D8",
+          "value": "Mandatory",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "E8",
+          "value": "Public",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "F8",
+          "value": "Model + batch/individual linkage",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 9,
+      "cells": [
+        {
+          "cell": "A9",
+          "value": "8",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B9",
+          "value": "The place of manufacturer (geographical location of a battery manufacturing plant)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C9",
+          "value": "BR Annex VI A (3)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D9",
+          "value": "Mandatory",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "E9",
+          "value": "Public",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "F9",
+          "value": "Model / static",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 10,
+      "cells": [
+        {
+          "cell": "A10",
+          "value": "9",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B10",
+          "value": "The date of manufacturing (month and year)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C10",
+          "value": "BR Annex VI A (4)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D10",
+          "value": "Mandatory",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "E10",
+          "value": "Public",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "F10",
+          "value": "Model + batch/individual linkage",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 11,
+      "cells": [
+        {
+          "cell": "A11",
+          "value": "10",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B11",
+          "value": "The weight",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C11",
+          "value": "BR Annex VI A (5)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D11",
+          "value": "Mandatory",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "E11",
+          "value": "Public",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "F11",
+          "value": "Model / static",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 12,
+      "cells": [
+        {
+          "cell": "A12",
+          "value": "11",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B12",
+          "value": "The capacity",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C12",
+          "value": "BR Annex VI A (6)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D12",
+          "value": "Mandatory",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "E12",
+          "value": "Public",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "F12",
+          "value": "Model / static",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 13,
+      "cells": [
+        {
+          "cell": "A13",
+          "value": "12",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B13",
+          "value": "The chemistry",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C13",
+          "value": "BR Annex VI A (7)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D13",
+          "value": "Mandatory",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "E13",
+          "value": "Public",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "F13",
+          "value": "Model / static",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 14,
+      "cells": [
+        {
+          "cell": "A14",
+          "value": "13",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B14",
+          "value": "The hazardous substances present in the battery, other than mercury, cadmium or lead",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C14",
+          "value": "BR Annex VI A (8)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D14",
+          "value": "Mandatory",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "E14",
+          "value": "Public",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "F14",
+          "value": "Model / static",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 15,
+      "cells": [
+        {
+          "cell": "A15",
+          "value": "14",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B15",
+          "value": "Usable extinguishing agent",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C15",
+          "value": "BR Annex VI A (9)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D15",
+          "value": "Mandatory",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "E15",
+          "value": "Public",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "F15",
+          "value": "Model / static",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 16,
+      "cells": [
+        {
+          "cell": "A16",
+          "value": "15",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B16",
+          "value": "Critical raw materials present in the battery in a concentration of more than 0,1 % weight by weight",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C16",
+          "value": "BR Annex VI A (10)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D16",
+          "value": "Mandatory",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "E16",
+          "value": "Public",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "F16",
+          "value": "Model / static",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 17,
+      "cells": [
+        {
+          "cell": "A17",
+          "value": "16",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B17",
+          "value": "The material composition of the battery, including its chemistry, hazardous substances present in the battery, other than mercury, cadmium or lead, and critical raw materials present in the battery",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C17",
+          "value": "BR Annex XIII 1 (b)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D17",
+          "value": "Not to be filled/displayed - repetition, same data already required under previous data points",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "E17",
+          "value": "Public",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "F17",
+          "value": "Model / static",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 18,
+      "cells": [
+        {
+          "cell": "A18",
+          "value": "17",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B18",
+          "value": "The carbon footprint declaration",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C18",
+          "value": "BR Annex XIII 1 (c)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D18",
+          "value": "Not to be filled/displayed as of February 2027- format still to be specified in the upcoming",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "E18",
+          "value": "Public",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "F18",
+          "value": "Model / static",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 19,
+      "cells": [
+        {
+          "cell": "A19",
+          "value": "18",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B19",
+          "value": "The carbon footprint label",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C19",
+          "value": "BR Annex XIII 1 (c)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D19",
+          "value": "Not to be filled/displayed as of February 2027- format still to be specified in the upcoming implementing act",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "E19",
+          "value": "Public",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "F19",
+          "value": "Model / static",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 20,
+      "cells": [
+        {
+          "cell": "A20",
+          "value": "19",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B20",
+          "value": "Information on responsible sourcing as indicated in the report on battery due diligence policy referred to in Article 52(3)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C20",
+          "value": "BR Annex XIII 1 (d)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D20",
+          "value": "Not to be filled/displayed as of February 2027- as provided in Article 48(1), required from August 2027",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "E20",
+          "value": "Public",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "F20",
+          "value": "Model / static",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 21,
+      "cells": [
+        {
+          "cell": "A21",
+          "value": "20",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B21",
+          "value": "Percentage share of cobalt that is present in active materials and that has been recovered from battery manufacturing waste or post-consumer waste",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C21",
+          "value": "BR Annex XIII 1 (e)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D21",
+          "value": "Not to be filled/displayed as of February 2027- to be applied in line with Article 8 and the relevant delegated act",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "E21",
+          "value": "Public",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "F21",
+          "value": "Model / static",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 22,
+      "cells": [
+        {
+          "cell": "A22",
+          "value": "21",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B22",
+          "value": "Percentage share of lithium that is present in active materials and that has been recovered from battery manufacturing waste or post-consumer waste",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C22",
+          "value": "BR Annex XIII 1 (e)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D22",
+          "value": "Not to be filled/displayed as of February 2027- to be applied in line with Article 8 and the relevant delegated act",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "E22",
+          "value": "Public",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "F22",
+          "value": "Model / static",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 23,
+      "cells": [
+        {
+          "cell": "A23",
+          "value": "22",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B23",
+          "value": "Percentage share of nickel that is present in active materials and that has been recovered from battery manufacturing",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C23",
+          "value": "BR Annex XIII 1 (e)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D23",
+          "value": "Not to be filled/displayed as of February 2027- to be applied in line with Article 8 and the relevant delegated act",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "E23",
+          "value": "Public",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "F23",
+          "value": "Model / static",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 24,
+      "cells": [
+        {
+          "cell": "A24",
+          "value": "23",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B24",
+          "value": "The percentage share of lead that is present in the battery and that has been recovered from waste",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C24",
+          "value": "BR Annex XIII 1 (e)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D24",
+          "value": "Not to be filled/displayed as of February 2027- to be applied in line with Article 8 and the relevant delegated act",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "E24",
+          "value": "Public",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "F24",
+          "value": "Model / static",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 25,
+      "cells": [
+        {
+          "cell": "A25",
+          "value": "24",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B25",
+          "value": "The share of renewable content",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C25",
+          "value": "BR Annex XIII 1 (f)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D25",
+          "value": "Mandatory",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "E25",
+          "value": "Public",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "F25",
+          "value": "Model / static",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 26,
+      "cells": [
+        {
+          "cell": "A26",
+          "value": "25",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B26",
+          "value": "Rated capacity (in Ah)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C26",
+          "value": "BR Annex XIII 1 (g)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D26",
+          "value": "Not to be filled/displayed - repetition, same data required under data point 11",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "E26",
+          "value": "Public",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "F26",
+          "value": "Model / static",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 27,
+      "cells": [
+        {
+          "cell": "A27",
+          "value": "26",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B27",
+          "value": "Minimal voltage, with temperature range when relevant",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C27",
+          "value": "BR Annex XIII 1 (h)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D27",
+          "value": "Mandatory",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "E27",
+          "value": "Public",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "F27",
+          "value": "Model / static",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 28,
+      "cells": [
+        {
+          "cell": "A28",
+          "value": "27",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B28",
+          "value": "Nominal voltage, with temperature range when relevant",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C28",
+          "value": "BR Annex XIII 1 (h)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D28",
+          "value": "Mandatory",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "E28",
+          "value": "Public",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "F28",
+          "value": "Model / static",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 29,
+      "cells": [
+        {
+          "cell": "A29",
+          "value": "28",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B29",
+          "value": "Maximum voltage, with temperature range when relevant",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C29",
+          "value": "BR Annex XIII 1 (h)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D29",
+          "value": "Mandatory",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "E29",
+          "value": "Public",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "F29",
+          "value": "Model / static",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 30,
+      "cells": [
+        {
+          "cell": "A30",
+          "value": "29",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B30",
+          "value": "Original power capability (in Watts)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C30",
+          "value": "BR Annex XIII 1 (i)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D30",
+          "value": "Mandatory",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "E30",
+          "value": "Public",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "F30",
+          "value": "Model / static",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 31,
+      "cells": [
+        {
+          "cell": "A31",
+          "value": "30",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B31",
+          "value": "Power limits, with temperature range when relevant",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C31",
+          "value": "BR Annex XIII 1 (i)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D31",
+          "value": "Mandatory",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "E31",
+          "value": "Public",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "F31",
+          "value": "Model / static",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 32,
+      "cells": [
+        {
+          "cell": "A32",
+          "value": "31",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B32",
+          "value": "Expected battery lifetime",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C32",
+          "value": "BR Annex XIII",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D32",
+          "value": "Mandatory",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "E32",
+          "value": "Public",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "F32",
+          "value": "Model / static",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 33,
+      "cells": [
+        {
+          "cell": "A33",
+          "value": "32",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B33",
+          "value": "Reference test used for expected battery lifetime expressed in cycles",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C33",
+          "value": "BR Annex XIII 1 (j)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D33",
+          "value": "Mandatory",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "E33",
+          "value": "Public",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "F33",
+          "value": "Model / static",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 34,
+      "cells": [
+        {
+          "cell": "A34",
+          "value": "33",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B34",
+          "value": "Capacity threshold for exhaustion",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C34",
+          "value": "BR Annex XIII 1 (k)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D34",
+          "value": "Not to be filled/displayed",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "E34",
+          "value": "Public",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "F34",
+          "value": "Model / static",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 35,
+      "cells": [
+        {
+          "cell": "A35",
+          "value": "34",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B35",
+          "value": "Temperature range the battery can withstand when not in use (reference test)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C35",
+          "value": "BR Annex XIII 1 (l)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D35",
+          "value": "Mandatory",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "E35",
+          "value": "Public",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "F35",
+          "value": "Model / static",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 36,
+      "cells": [
+        {
+          "cell": "A36",
+          "value": "35",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B36",
+          "value": "Period for which the commercial warranty for the calendar life applies",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C36",
+          "value": "BR Annex XIII 1 (m)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D36",
+          "value": "if applicable (if commercial warranty envisaged)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "E36",
+          "value": "Public",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "F36",
+          "value": "Model / static",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 37,
+      "cells": [
+        {
+          "cell": "A37",
+          "value": "36",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B37",
+          "value": "Initial round trip energy efficiency",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C37",
+          "value": "BR Annex XIII 1 (n)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D37",
+          "value": "Mandatory",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "E37",
+          "value": "Public",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "F37",
+          "value": "Model / static",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 38,
+      "cells": [
+        {
+          "cell": "A38",
+          "value": "37",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B38",
+          "value": "Round trip energy efficiency at 50 % of cycle-life",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C38",
+          "value": "BR Annex XIII 1 (n)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D38",
+          "value": "Mandatory",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "E38",
+          "value": "Public",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "F38",
+          "value": "Model / static",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 39,
+      "cells": [
+        {
+          "cell": "A39",
+          "value": "38",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B39",
+          "value": "Internal battery cell and pack resistance",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C39",
+          "value": "BR Annex XIII 1 (o)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D39",
+          "value": "Mandatory",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "E39",
+          "value": "Public",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "F39",
+          "value": "Model / static",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 40,
+      "cells": [
+        {
+          "cell": "A40",
+          "value": "39",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B40",
+          "value": "C-rate of relevant cycle-life test",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C40",
+          "value": "BR Annex XIII 1 (p)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D40",
+          "value": "Mandatory",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "E40",
+          "value": "Public",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "F40",
+          "value": "Model / static",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 41,
+      "cells": [
+        {
+          "cell": "A41",
+          "value": "40",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B41",
+          "value": "The marking requirements laid down in Article 13(4)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C41",
+          "value": "BR Annex XIII 1 (q)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D41",
+          "value": "Mandatory",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "E41",
+          "value": "Public",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "F41",
+          "value": "Model / static",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 42,
+      "cells": [
+        {
+          "cell": "A42",
+          "value": "41",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B42",
+          "value": "The marking requirements laid down in Article 13(5)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C42",
+          "value": "BR Annex XIII 1 (q)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D42",
+          "value": "cadmium or lead symbol if applicable",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "E42",
+          "value": "Public",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "F42",
+          "value": "Model / static",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 43,
+      "cells": [
+        {
+          "cell": "A43",
+          "value": "42",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B43",
+          "value": "The EU declaration of conformity referred to in Article 18",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C43",
+          "value": "BR Annex XIII 1 (r)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D43",
+          "value": "Mandatory",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "E43",
+          "value": "Public",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "F43",
+          "value": "Model / static",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 44,
+      "cells": [
+        {
+          "cell": "A44",
+          "value": "43",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B44",
+          "value": "The information regarding the prevention and management of waste batteries laid down in Article 74(1), points (a) to (f).",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C44",
+          "value": "BR Annex XIII 1 (s)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D44",
+          "value": "Mandatory",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "E44",
+          "value": "Public",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "F44",
+          "value": "Model / static",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 45,
+      "cells": [
+        {
+          "cell": "A45",
+          "value": "44",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B45",
+          "value": "Clear, understandable and readable instructions for use in a format that makes it possible to print, download and save them on an electronic device so that the user can access them at all times, in particular during a breakdown of the battery",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C45",
+          "value": "BR Annex XIII 1 (t)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D45",
+          "value": "Not to be filled/displayed as of February 2027 - application provisions on hold pending Omnibus adoption",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "E45",
+          "value": "Public",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "F45",
+          "value": "Model / static",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 46,
+      "cells": [
+        {
+          "cell": "A46",
+          "value": "45",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B46",
+          "value": "Detailed composition, including materials used in the cathode, anode and electrolyte",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C46",
+          "value": "BR Annex XIII 2 (a)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D46",
+          "value": "Mandatory",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "E46",
+          "value": "Legitimate interest",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "F46",
+          "value": "Model / static",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 47,
+      "cells": [
+        {
+          "cell": "A47",
+          "value": "46",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B47",
+          "value": "Part numbers for components",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C47",
+          "value": "BR Annex XIII 2 (b)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D47",
+          "value": "Mandatory",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "E47",
+          "value": "Legitimate interest",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "F47",
+          "value": "Model / static",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 48,
+      "cells": [
+        {
+          "cell": "A48",
+          "value": "47",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B48",
+          "value": "Contact details of sources for replacement spares",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C48",
+          "value": "BR Annex XIII 2 (b)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D48",
+          "value": "Mandatory",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "E48",
+          "value": "Legitimate interest",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "F48",
+          "value": "Model / static",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 49,
+      "cells": [
+        {
+          "cell": "A49",
+          "value": "48",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B49",
+          "value": "Dismantling information, including at least: - exploded diagrams of the battery system/pack showing the location of battery cells, - disassembly sequences, - type and number of fastening techniques to be unlocked, - tools required for disassembly,\n- warnings if risk of damaging parts exist, - amount of cells used and layout",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C49",
+          "value": "BR Annex XIII 2 (c)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D49",
+          "value": "Mandatory",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "E49",
+          "value": "Legitimate interest",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "F49",
+          "value": "Model / static",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 50,
+      "cells": [
+        {
+          "cell": "A50",
+          "value": "49",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B50",
+          "value": "Safety measures",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C50",
+          "value": "BR Annex XIII 2 (d)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D50",
+          "value": "Mandatory",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "E50",
+          "value": "Legitimate interest",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "F50",
+          "value": "Model / static",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 51,
+      "cells": [
+        {
+          "cell": "A51",
+          "value": "50",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B51",
+          "value": "Results of test reports proving compliance with the requirements laid down in this Regulation or any delegated or implementing act adopted pursuant to this Regulation",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C51",
+          "value": "BR Annex XIII 3",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D51",
+          "value": "Mandatory",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "E51",
+          "value": "Authorities / notified bodies / Commission",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "F51",
+          "value": "Model / static",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 52,
+      "cells": [
+        {
+          "cell": "A52",
+          "value": "51",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B52",
+          "value": "Rated capacity (in Ah)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C52",
+          "value": "BR Annex XIII 4 (a)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D52",
+          "value": "same as data point 11 (capacity). but now dynamic",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "E52",
+          "value": "Legitimate interest",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "F52",
+          "value": "Individual / dynamic",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 53,
+      "cells": [
+        {
+          "cell": "A53",
+          "value": "52",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B53",
+          "value": "Capacity fade (in %)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C53",
+          "value": "BR Annex XIII",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D53",
+          "value": "Mandatory",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "E53",
+          "value": "Legitimate interest",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "F53",
+          "value": "Individual / dynamic",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 54,
+      "cells": [
+        {
+          "cell": "A54",
+          "value": "53",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B54",
+          "value": "Power (in W)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C54",
+          "value": "BR Annex XIII 4 (a)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D54",
+          "value": "Mandatory",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "E54",
+          "value": "Legitimate interest",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "F54",
+          "value": "Individual / dynamic",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 55,
+      "cells": [
+        {
+          "cell": "A55",
+          "value": "54",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B55",
+          "value": "Power fade (in %)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C55",
+          "value": "BR Annex XIII 4 (a)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D55",
+          "value": "Mandatory",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "E55",
+          "value": "Legitimate interest",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "F55",
+          "value": "Individual / dynamic",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 56,
+      "cells": [
+        {
+          "cell": "A56",
+          "value": "55",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B56",
+          "value": "Internal resistance (in Ω)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C56",
+          "value": "BR Annex XIII 4 (a)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D56",
+          "value": "Mandatory",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "E56",
+          "value": "Legitimate interest",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "F56",
+          "value": "Individual / dynamic",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 57,
+      "cells": [
+        {
+          "cell": "A57",
+          "value": "56",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B57",
+          "value": "Internal resistance increase (in %)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C57",
+          "value": "BR Annex XIII 4 (a)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D57",
+          "value": "Mandatory",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "E57",
+          "value": "Legitimate interest",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "F57",
+          "value": "Individual / dynamic",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 58,
+      "cells": [
+        {
+          "cell": "A58",
+          "value": "57",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B58",
+          "value": "Where applicable, energy round trip efficiency (in\n%)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C58",
+          "value": "BR Annex XIII 4 (a)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D58",
+          "value": "if applicable",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "E58",
+          "value": "Legitimate interest",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "F58",
+          "value": "Individual / dynamic",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 59,
+      "cells": [
+        {
+          "cell": "A59",
+          "value": "58",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B59",
+          "value": "Where applicable, energy round trip efficiency fade (in %)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C59",
+          "value": "BR Annex XIII 4 (a)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D59",
+          "value": "if applicable",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "E59",
+          "value": "Legitimate interest",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "F59",
+          "value": "Individual / dynamic",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 60,
+      "cells": [
+        {
+          "cell": "A60",
+          "value": "59",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B60",
+          "value": "The expected life-time of the battery under the reference conditions for which it has been designed, in terms of cycles, except for non-cycle applications",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C60",
+          "value": "BR Annex XIII 4 (a)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D60",
+          "value": "Mandatory",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "E60",
+          "value": "Legitimate interest",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "F60",
+          "value": "Individual / dynamic",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 61,
+      "cells": [
+        {
+          "cell": "A61",
+          "value": "60",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B61",
+          "value": "The expected life-time of the battery under the reference conditions for which it has been designed, in terms of calendar years",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C61",
+          "value": "BR Annex XIII 4 (a)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D61",
+          "value": "Mandatory",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "E61",
+          "value": "Legitimate interest",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "F61",
+          "value": "Individual / dynamic",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 62,
+      "cells": [
+        {
+          "cell": "A62",
+          "value": "61",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B62",
+          "value": "Information on the state of health of the battery pursuant to Article 14: state of certified energy (SOCE)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C62",
+          "value": "BR Annex XIII 4 (b)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D62",
+          "value": "Not to be filled/displayed",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "E62",
+          "value": "Legitimate interest",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "F62",
+          "value": "Individual / dynamic",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 63,
+      "cells": [
+        {
+          "cell": "A63",
+          "value": "62",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B63",
+          "value": "Information on the state of health of the battery pursuant to Article 14: remaining capacity",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C63",
+          "value": "BR Annex XIII 4 (b)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D63",
+          "value": "Mandatory",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "E63",
+          "value": "Legitimate interest",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "F63",
+          "value": "Individual / dynamic",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 64,
+      "cells": [
+        {
+          "cell": "A64",
+          "value": "63",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B64",
+          "value": "Information on the state of health of the battery pursuant to Article 14: where possible, the remaining power capability",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C64",
+          "value": "BR Annex XIII 4 (b)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D64",
+          "value": "Mandatory",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "E64",
+          "value": "Legitimate interest",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "F64",
+          "value": "Individual / dynamic",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 65,
+      "cells": [
+        {
+          "cell": "A65",
+          "value": "64",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B65",
+          "value": "Information on the state of health of the battery pursuant to Article 14: where possible, the remaining round trip efficiency",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C65",
+          "value": "BR Annex XIII 4 (b)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D65",
+          "value": "Mandatory",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "E65",
+          "value": "Legitimate interest",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "F65",
+          "value": "Individual / dynamic",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 66,
+      "cells": [
+        {
+          "cell": "A66",
+          "value": "65",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B66",
+          "value": "Information on the state of health of the battery pursuant to Article 14: [where possible,] the evolution of self-discharging rates",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C66",
+          "value": "BR Annex XIII 4 (b)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D66",
+          "value": "Mandatory",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "E66",
+          "value": "Legitimate interest",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "F66",
+          "value": "Individual / dynamic",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 67,
+      "cells": [
+        {
+          "cell": "A67",
+          "value": "66",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B67",
+          "value": "Information on the state of health of the battery pursuant to Article 14:",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C67",
+          "value": "BR Annex XIII 4 (b)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D67",
+          "value": "Mandatory",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "E67",
+          "value": "Legitimate interest",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "F67",
+          "value": "Individual / dynamic",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 68,
+      "cells": [
+        {
+          "cell": "A68",
+          "value": "67",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B68",
+          "value": "Information on the status of the battery, defined as ‘original’, ‘repurposed’, ‘re-used’, ‘remanufactured’ or ‘waste’;",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C68",
+          "value": "BR Annex XIII 4 (c)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D68",
+          "value": "Mandatory",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "E68",
+          "value": "Legitimate interest",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "F68",
+          "value": "Individual / dynamic",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 69,
+      "cells": [
+        {
+          "cell": "A69",
+          "value": "68",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B69",
+          "value": "The number of charging and discharging cycles",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C69",
+          "value": "BR Annex XIII 4 (d)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D69",
+          "value": "if applicable",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "E69",
+          "value": "Legitimate interest",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "F69",
+          "value": "Individual / dynamic",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 70,
+      "cells": [
+        {
+          "cell": "A70",
+          "value": "69",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B70",
+          "value": "Negative events, such as accidents",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C70",
+          "value": "BR Annex XIII 4 (d)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D70",
+          "value": "if applicable",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "E70",
+          "value": "Legitimate interest",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "F70",
+          "value": "Individual / dynamic",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 71,
+      "cells": [
+        {
+          "cell": "A71",
+          "value": "70",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B71",
+          "value": "Periodically recorded information on the operating environmental conditions, including temperature",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C71",
+          "value": "BR Annex XIII 4 (d)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D71",
+          "value": "if applicable",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "E71",
+          "value": "Legitimate interest",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "F71",
+          "value": "Individual / dynamic",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    },
+    {
+      "row": 72,
+      "cells": [
+        {
+          "cell": "A72",
+          "value": "71",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "B72",
+          "value": "Periodically recorded information on the state of charge",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "C72",
+          "value": "BR Annex XIII 4 (d)",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "D72",
+          "value": "if applicable",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "E72",
+          "value": "Legitimate interest",
+          "hyperlink": null,
+          "comment": null
+        },
+        {
+          "cell": "F72",
+          "value": "Individual / dynamic",
+          "hyperlink": null,
+          "comment": null
+        }
+      ]
+    }
+  ]
+}

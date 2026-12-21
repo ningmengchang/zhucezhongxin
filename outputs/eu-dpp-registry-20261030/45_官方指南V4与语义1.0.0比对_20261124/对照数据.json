@@ -1,0 +1,167 @@
+[
+  [
+    8,
+    "制造地点",
+    "第5—6页",
+    "Town改为Locality；地点仍包含地区、国家/司法辖区信息。",
+    "manufacturingPlace.manufacturingCity / manufacturingRegion / manufacturingCountry",
+    "国家必填，城市或地区至少一个；城市/地区均为非空字符串。",
+    "名称/定义口径调整；现有字符串可记录具体地点，JSON字段名仍未改。",
+    "可调整界面字段说明；输出仍使用1.0.0原键名，不擅自新增locality。",
+    "product/batteries/1.0.0/schemas/pub-batteries.schema.json:150；battery-vocabulary.ttl:245"
+  ],
+  [
+    12,
+    "电池化学体系",
+    "第6页",
+    "受控代码表，并允许“其他＋自由文本”。",
+    "batteryChemistry",
+    "URI数组；官方词表10项；无other概念、无自由文本配套字段。",
+    "明确的表达缺口；伪造#other虽可能通过JSON正则，仍不满足SHACL词表成员规则。",
+    "业务库可预留“其他说明”；官方输出仍按1.0.0词表，等待官方扩展与映射。",
+    "product/batteries/1.0.0/schemas/pub-batteries.schema.json:206；product/batteries/1.0.0/vocabs/battery-chemistry.ttl:22；product/batteries/1.0.0/shapes/pub-batteries-shapes.ttl:152"
+  ],
+  [
+    17,
+    "碳足迹声明",
+    "第7页",
+    "2027-02-18实施时暂不填/展示；格式待后续实施法案明确。",
+    "1.0.0未提供对应数据项字段",
+    "所有18个JSON Schema的properties与电池词表中未提供该数据项。",
+    "适用时间/业务规则澄清，并非JSON日期字段或日期格式变更。",
+    "首批上线不新增为必填；保留后续扩展计划，不解释为永久取消。",
+    "V4变更说明第4页；各数据项所在页；1.0.0全部schema/vocab检索"
+  ],
+  [
+    18,
+    "碳足迹标签",
+    "第7页",
+    "2027-02-18实施时暂不填/展示；格式待后续实施法案明确。",
+    "1.0.0未提供对应数据项字段",
+    "所有18个JSON Schema的properties与电池词表中未提供该数据项。",
+    "适用时间/业务规则澄清，并非JSON日期字段或日期格式变更。",
+    "首批上线不新增为必填；保留后续扩展计划，不解释为永久取消。",
+    "V4变更说明第4页；各数据项所在页；1.0.0全部schema/vocab检索"
+  ],
+  [
+    19,
+    "负责任采购/尽职调查信息",
+    "第7页",
+    "2027-02-18实施时暂不填/展示；指南注明自2028-08-18要求。",
+    "1.0.0未提供对应数据项字段",
+    "所有18个JSON Schema的properties与电池词表中未提供该数据项。",
+    "适用时间/业务规则澄清，并非JSON日期字段或日期格式变更。",
+    "首批上线不新增为必填；保留后续扩展计划，不解释为永久取消。",
+    "V4变更说明第4页；各数据项所在页；1.0.0全部schema/vocab检索"
+  ],
+  [
+    20,
+    "再生钴份额",
+    "第8页",
+    "2027-02-18实施时暂不填/展示；后续适用按Article 8。",
+    "1.0.0未提供对应数据项字段",
+    "所有18个JSON Schema的properties与电池词表中未提供该数据项。",
+    "适用时间/业务规则澄清，并非JSON日期字段或日期格式变更。",
+    "首批上线不新增为必填；保留后续扩展计划，不解释为永久取消。",
+    "V4变更说明第4页；各数据项所在页；1.0.0全部schema/vocab检索"
+  ],
+  [
+    21,
+    "再生锂份额",
+    "第8页",
+    "2027-02-18实施时暂不填/展示；后续适用按Article 8。",
+    "1.0.0未提供对应数据项字段",
+    "所有18个JSON Schema的properties与电池词表中未提供该数据项。",
+    "适用时间/业务规则澄清，并非JSON日期字段或日期格式变更。",
+    "首批上线不新增为必填；保留后续扩展计划，不解释为永久取消。",
+    "V4变更说明第4页；各数据项所在页；1.0.0全部schema/vocab检索"
+  ],
+  [
+    22,
+    "再生镍份额",
+    "第8页",
+    "2027-02-18实施时暂不填/展示；后续适用按Article 8。",
+    "1.0.0未提供对应数据项字段",
+    "所有18个JSON Schema的properties与电池词表中未提供该数据项。",
+    "适用时间/业务规则澄清，并非JSON日期字段或日期格式变更。",
+    "首批上线不新增为必填；保留后续扩展计划，不解释为永久取消。",
+    "V4变更说明第4页；各数据项所在页；1.0.0全部schema/vocab检索"
+  ],
+  [
+    23,
+    "再生铅份额",
+    "第8页",
+    "2027-02-18实施时暂不填/展示；后续适用按Article 8。",
+    "1.0.0未提供对应数据项字段",
+    "所有18个JSON Schema的properties与电池词表中未提供该数据项。",
+    "适用时间/业务规则澄清，并非JSON日期字段或日期格式变更。",
+    "首批上线不新增为必填；保留后续扩展计划，不解释为永久取消。",
+    "V4变更说明第4页；各数据项所在页；1.0.0全部schema/vocab检索"
+  ],
+  [
+    43,
+    "欧盟符合性声明",
+    "第12页",
+    "声明文档链接及对应完整性信息。指南未指定完整性算法或JSON键名。",
+    "euDeclarationOfConformity",
+    "单个relatedResource对象；仅contentType、url、resourceTitle、language；无integrity；禁止额外属性；SHACL最大基数1。",
+    "完整性信息存在结构缺口。文档链接已有字段，完整性信息尚无对应字段。",
+    "业务库可预留完整性信息；不得直接往1.0.0对象添加integrity或改数组，等待官方结构映射。",
+    "product/batteries/1.0.0/schemas/pub-batteries.schema.json:355；core/1.0.0/schemas/common.schema.json:15—35"
+  ],
+  [
+    45,
+    "使用说明",
+    "第12页",
+    "2027-02-18实施时暂不填/展示；指南说明适用规定等待Omnibus通过。",
+    "1.0.0未提供对应数据项字段",
+    "所有18个JSON Schema的properties与电池词表中未提供该数据项。",
+    "适用时间/业务规则澄清，并非JSON日期字段或日期格式变更。",
+    "首批上线不新增为必填；保留后续扩展计划，不解释为永久取消。",
+    "V4变更说明第4页；各数据项所在页；1.0.0全部schema/vocab检索"
+  ],
+  [
+    47,
+    "零部件编号及备件来源",
+    "第12—13页",
+    "单个或多个文档链接及对应完整性信息。指南未指定完整性算法或JSON键名。",
+    "sparePartReplacementDetails",
+    "单个relatedResource对象；仅contentType、url、resourceTitle、language；无integrity；禁止额外属性；SHACL最大基数1。",
+    "完整性信息存在结构缺口。V4允许单个或多个文档，1.0.0只能直接表达一个资源，不能传数组；不是每项强制多文件。",
+    "业务库可预留完整性信息和多附件；不得直接往1.0.0对象添加integrity或改数组，等待官方结构映射。",
+    "product/batteries/1.0.0/schemas/res1-batteries.schema.json:13；core/1.0.0/schemas/common.schema.json:15—35"
+  ],
+  [
+    48,
+    "拆卸信息",
+    "第13页",
+    "单个或多个文档链接及对应完整性信息。指南未指定完整性算法或JSON键名。",
+    "dismantlingInformation",
+    "单个relatedResource对象；仅contentType、url、resourceTitle、language；无integrity；禁止额外属性；SHACL最大基数1。",
+    "完整性信息存在结构缺口。V4允许单个或多个文档，1.0.0只能直接表达一个资源，不能传数组；不是每项强制多文件。",
+    "业务库可预留完整性信息和多附件；不得直接往1.0.0对象添加integrity或改数组，等待官方结构映射。",
+    "product/batteries/1.0.0/schemas/res1-batteries.schema.json:19；core/1.0.0/schemas/common.schema.json:15—35"
+  ],
+  [
+    49,
+    "安全措施",
+    "第13页",
+    "单个或多个文档链接及对应完整性信息。指南未指定完整性算法或JSON键名。",
+    "safetyMeasures",
+    "单个relatedResource对象；仅contentType、url、resourceTitle、language；无integrity；禁止额外属性；SHACL最大基数1。",
+    "完整性信息存在结构缺口。V4允许单个或多个文档，1.0.0只能直接表达一个资源，不能传数组；不是每项强制多文件。",
+    "业务库可预留完整性信息和多附件；不得直接往1.0.0对象添加integrity或改数组，等待官方结构映射。",
+    "product/batteries/1.0.0/schemas/res1-batteries.schema.json:25；core/1.0.0/schemas/common.schema.json:15—35"
+  ],
+  [
+    50,
+    "合规测试报告结果",
+    "第13—14页",
+    "单个或多个文档链接及对应完整性信息。指南未指定完整性算法或JSON键名。",
+    "complianceTestReportResults",
+    "单个relatedResource对象；仅contentType、url、resourceTitle、language；无integrity；禁止额外属性；SHACL最大基数1。",
+    "完整性信息存在结构缺口。V4允许单个或多个文档，1.0.0只能直接表达一个资源，不能传数组；不是每项强制多文件。",
+    "业务库可预留完整性信息和多附件；不得直接往1.0.0对象添加integrity或改数组，等待官方结构映射。",
+    "product/batteries/1.0.0/schemas/res2-batteries.schema.json:7；core/1.0.0/schemas/common.schema.json:15—35"
+  ]
+]

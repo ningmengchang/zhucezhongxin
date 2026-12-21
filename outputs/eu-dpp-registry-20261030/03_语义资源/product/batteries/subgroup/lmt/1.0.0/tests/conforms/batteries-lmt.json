@@ -9,7 +9,7 @@
         "https://repository.product-passport.ec.europa.eu/core/1.0.0",
         "https://repository.product-passport.ec.europa.eu/product/batteries/subgroup/lmt/1.0.0"
     ],
-    "registrantIdentity": "urn:uuid:3f1c7a52-8d4e-4b1a-9c2e-5a6b7d8e9f01",
+    "registrantIdentity": "urn::3f1c7a52-8d4e-4b1a-9c2e-5a6b7d8e9f01",
     "manufacturerIdentification": {
         "manufacturerName": "Iberia Battery Systems S.L.",
         "manufacturerTradeName": "IberiaCell",

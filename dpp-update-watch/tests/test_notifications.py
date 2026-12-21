@@ -128,6 +128,98 @@ class NotificationsTests(unittest.TestCase):
         self.assertIn(self.config['public_url'], delivery['text'])
         self.assertEqual(len(self.store.all('notifications')), 1)
 
+    def test_page_notice_names_changed_document_rule_and_short_old_new_values(self):
+        event = self.event(kind='page_changed', title='官网文档目录发生变化')
+        event.update(summary='官方资源目录变化，请核对。', severity='info', changes=[
+            {'path': 'Digital Batteries Passport - data point by category',
+             'rule': '发布日期变化', 'old': '19 October 2026', 'new': '19 November 2026'},
+            {'path': '电池指南', 'rule': '版本说明变化', 'old': 'V3.2', 'new': 'V4'},
+            {'path': '第3条目', 'rule': '文件大小变化', 'old': 423780, 'new': 670200},
+            {'path': '第4条目', 'rule': '新增文档'},
+            {'path': '第5条目不应展开', 'rule': '修改说明'},
+        ])
+        delivery = enqueue(self.store, self.config, [event])
+        message = delivery['text']
+        self.assertIn('Digital Batteries Passport - data point by category：发布日期变化', message)
+        self.assertIn('19 October 2026 → 19 November 2026', message)
+        self.assertIn('V3.2 → V4', message)
+        self.assertIn('第4条目：新增文档', message)
+        self.assertNotIn('第5条目不应展开', message)
+
+    def test_legacy_whole_page_inventory_is_summarized_to_specific_document_changes(self):
+        unchanged = {'title': 'Semantic Data Guide', 'date': '30 October 2026', 'url': 'https://single-market-economy.ec.europa.eu/guide.pdf', 'description': 'UNCHANGED_DOCUMENT_DESCRIPTION'}
+        old = {'title': 'Digital Batteries Passport - data point by category', 'date': '19 October 2026', 'url': 'https://single-market-economy.ec.europa.eu/battery.pdf', 'description': ''}
+        new = {**old, 'date': '19 November 2026'}
+        event = self.event(kind='page_changed')
+        event.update(summary='官方资源标题、下载入口、日期或说明有变化。', changes=[
+            {'path': '官网文档目录', 'rule': '下载目录变化',
+             'old': json.dumps([unchanged, old]), 'new': json.dumps([unchanged, new])},
+        ])
+        message = enqueue(self.store, self.config, [event])['text']
+        self.assertIn('Digital Batteries Passport - data point by category：发布日期变化', message)
+        self.assertIn('19 October 2026 → 19 November 2026', message)
+        self.assertNotIn('UNCHANGED_DOCUMENT_DESCRIPTION', message)
+        self.assertNotIn('"title"', message)
+
+    def test_resource_notice_contains_versions_and_query_free_official_source(self):
+        event = self.event(title='电池指南已更新至V4')
+        event.update(versions_before=['V3.2'], versions_after=['V4'],
+                     source_url='https://single-market-economy.ec.europa.eu/document/download/official-id_en?token=DO_NOT_EXPOSE_QUERY#fragment-secret',
+                     changes=[{'path': '字段规则', 'rule': '资料版本调整', 'old': 'V3.2', 'new': 'V4'}])
+        message = enqueue(self.store, self.config, [event])['text']
+        self.assertIn('版本：V3.2 → V4', message)
+        self.assertIn('官方来源：https://single-market-economy.ec.europa.eu/document/download/official-id_en', message)
+        self.assertIn('字段规则：资料版本调整（V3.2 → V4）', message)
+        self.assertNotIn('DO_NOT_EXPOSE_QUERY', message)
+        self.assertNotIn('fragment-secret', message)
+
+    def test_notice_rejects_nonofficial_insecure_or_credential_bearing_source(self):
+        for i, source in enumerate([
+            'http://single-market-economy.ec.europa.eu/document',
+            'https://ec.europa.eu.evil.example/document',
+            'https://example.com/document',
+            'https://name:SOURCE_PASSWORD@ec.europa.eu/document',
+            'https://ec.europa.eu:8443/document',
+            'javascript:alert(1)',
+            'https://ec.europa.eu/document\nINJECTED_LINE',
+        ]):
+            with self.subTest(source=source):
+                event = self.event(event_id='invalid-source-' + str(i))
+                event['source_url'] = source
+                message = enqueue(self.store, self.config, [event])['text']
+                self.assertNotIn('官方来源：', message)
+                self.assertNotIn('SOURCE_PASSWORD', message)
+                self.assertNotIn('INJECTED_LINE', message)
+
+    def test_notice_keeps_message_cap_without_dumping_large_old_new_documents(self):
+        events = []
+        for i in range(8):
+            event = self.event(event_id='long-event-' + str(i), kind='page_changed', title='具体资料变化' * 50)
+            event.update(summary='摘要' * 400, changes=[
+                {'path': f'条目{j}' + '路径' * 100, 'rule': '规则调整' * 80,
+                 'old': {'HUGE_OLD_MARKER': 'x' * 5000}, 'new': {'HUGE_NEW_MARKER': 'y' * 5000}}
+                for j in range(6)
+            ])
+            events.append(event)
+        message = enqueue(self.store, self.config, events)['text']
+        self.assertLessEqual(len(message), 3800)
+        self.assertNotIn('HUGE_OLD_MARKER', message)
+        self.assertNotIn('HUGE_NEW_MARKER', message)
+
+    def test_richer_event_details_do_not_rewrite_already_delivered_body_or_uuid(self):
+        event = self.event(kind='page_changed')
+        delivery = enqueue(self.store, self.config, [event])
+        runner = FakeRunner()
+        self.assertEqual(self.finish(delivery, runner)['status'], 'delivered')
+        before = self.record(delivery)
+        event.update(title='电池指南已更新至V4', versions_before=['V3.2'], versions_after=['V4'],
+                     changes=[{'path': '电池指南', 'rule': '版本变化', 'old': 'V3.2', 'new': 'V4'}])
+        self.store.put('events', event['id'], event)
+        enqueue(self.store, self.config, [event])
+        flush(self.store, self.config, runner=runner)
+        self.assertEqual(self.record(delivery), before)
+        self.assertEqual(runner.count('send'), 1)
+
     def test_same_batch_reenqueue_does_not_create_duplicate_deliveries(self):
         event = self.event()
         delivery = enqueue(self.store, self.config, [event])

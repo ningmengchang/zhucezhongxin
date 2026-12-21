@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="1280" height="720" viewBox="0 0 1280 720"><g id="shape-9" data-pptx-object="graphic-frame" data-pptx-frame="38 190 1204 482" data-pptx-import-source="pptx" data-pptx-replace-with="table" data-pptx-native-authority="json" data-pptx-semantic-object="table">
+<rect x="38" y="190" width="250" height="50" fill="#2D638D" />
+<rect x="288" y="190" width="954" height="50" fill="#2D638D" />
+<rect x="38" y="240" width="250" height="68" fill="#F1F6FB" />
+<rect x="288" y="240" width="954" height="68" fill="#FFFFFF" />
+<rect x="38" y="308" width="250" height="100" fill="#F1F6FB" />
+<rect x="288" y="308" width="954" height="100" fill="#FFFFFF" />
+<rect x="38" y="408" width="250" height="88" fill="#F1F6FB" />
+<rect x="288" y="408" width="954" height="88" fill="#FFFFFF" />
+<rect x="38" y="496" width="250" height="88" fill="#F1F6FB" />
+<rect x="288" y="496" width="954" height="88" fill="#FFFFFF" />
+<rect x="38" y="584" width="250" height="88" fill="#F1F6FB" />
+<rect x="288" y="584" width="954" height="88" fill="#FFFFFF" />
+<text x="52" y="218" text-anchor="start" xml:space="preserve" font-family="&quot;微软雅黑&quot;, sans-serif" font-size="21.07" fill="#FFFFFF" font-weight="bold" data-pptx-text-baseline="metrics-v1">实施步骤</text>
+<text x="302" y="218" text-anchor="start" xml:space="preserve" font-family="&quot;微软雅黑&quot;, sans-serif" font-size="21.07" fill="#FFFFFF" font-weight="bold" data-pptx-text-baseline="metrics-v1">具体安排</text>
+<text x="52" y="268" text-anchor="start" xml:space="preserve" font-family="&quot;微软雅黑&quot;, sans-serif" font-size="21.07" fill="#234C6D" font-weight="bold" data-pptx-text-baseline="metrics-v1">01 暂停新增创建</text>
+<text x="302" y="268" text-anchor="start" xml:space="preserve" font-family="&quot;微软雅黑&quot;, sans-serif" font-size="21.07" fill="#243447" data-pptx-text-baseline="metrics-v1"><tspan>停止创建新的采集和新的护照。</tspan><tspan fill="#234C6D" font-weight="bold">产线不受影响；二维码可继续打印；除动态接口外的其他接口不受</tspan><tspan fill="#234C6D" font-weight="bold">影响</tspan></text>
+<text x="52" y="336" text-anchor="start" xml:space="preserve" font-family="&quot;微软雅黑&quot;, sans-serif" font-size="21.07" fill="#234C6D" font-weight="bold" data-pptx-text-baseline="metrics-v1">02 模板准备数据</text>
+<text x="302" y="336" text-anchor="start" xml:space="preserve" font-family="&quot;微软雅黑&quot;, sans-serif" font-size="21.07" fill="#243447" data-pptx-text-baseline="metrics-v1"><tspan>复创提供最新语义模型导入模板，静态数据先按模板整理；</tspan><tspan x="302" dy="25.28">待系统功能升级完成后一次性导入。</tspan></text>
+<text x="52" y="436" text-anchor="start" xml:space="preserve" font-family="&quot;微软雅黑&quot;, sans-serif" font-size="21.07" fill="#234C6D" font-weight="bold" data-pptx-text-baseline="metrics-v1">03 完成存量割接</text>
+<text x="302" y="436" text-anchor="start" xml:space="preserve" font-family="&quot;微软雅黑&quot;, sans-serif" font-size="21.07" fill="#243447" data-pptx-text-baseline="metrics-v1"><tspan>系统功能升级完成后，按数据割接策略完成全部存量数据割接，</tspan><tspan x="302" dy="25.28">完成所有原有护照数据处理。</tspan></text>
+<text x="52" y="524" text-anchor="start" xml:space="preserve" font-family="&quot;微软雅黑&quot;, sans-serif" font-size="21.07" fill="#234C6D" font-weight="bold" data-pptx-text-baseline="metrics-v1">04 导入新增数据</text>
+<text x="302" y="524" text-anchor="start" xml:space="preserve" font-family="&quot;微软雅黑&quot;, sans-serif" font-size="21.07" fill="#243447" data-pptx-text-baseline="metrics-v1"><tspan>导入升级期间累积的静态数据模板，</tspan><tspan x="302" dy="25.28">系统自动创建新的护照。</tspan></text>
+<text x="52" y="612" text-anchor="start" xml:space="preserve" font-family="&quot;微软雅黑&quot;, sans-serif" font-size="21.07" fill="#234C6D" font-weight="bold" data-pptx-text-baseline="metrics-v1">05 完成使用过渡</text>
+<text x="302" y="612" text-anchor="start" xml:space="preserve" font-family="&quot;微软雅黑&quot;, sans-serif" font-size="21.07" fill="#243447" data-pptx-text-baseline="metrics-v1"><tspan>完成从静态数据导入模板到系统使用的过渡，</tspan><tspan x="302" dy="25.28">至此整体系统升级完成。</tspan></text>
+<line x1="38" y1="190" x2="288" y2="190" stroke-width="1" stroke="#D5E0EC" />
+<line x1="288" y1="190" x2="288" y2="240" stroke-width="1" stroke="#D5E0EC" />
+<line x1="38" y1="240" x2="288" y2="240" stroke-width="1" stroke="#D5E0EC" />
+<line x1="38" y1="190" x2="38" y2="240" stroke-width="1" stroke="#D5E0EC" />
+<line x1="288" y1="190" x2="1242" y2="190" stroke-width="1" stroke="#D5E0EC" />
+<line x1="1242" y1="190" x2="1242" y2="240" stroke-width="1" stroke="#D5E0EC" />
+<line x1="288" y1="240" x2="1242" y2="240" stroke-width="1" stroke="#D5E0EC" />
+<line x1="288" y1="190" x2="288" y2="240" stroke-width="1" stroke="#D5E0EC" />
+<line x1="38" y1="240" x2="288" y2="240" stroke-width="1" stroke="#D5E0EC" />
+<line x1="288" y1="240" x2="288" y2="308" stroke-width="1" stroke="#D5E0EC" />
+<line x1="38" y1="308" x2="288" y2="308" stroke-width="1" stroke="#D5E0EC" />
+<line x1="38" y1="240" x2="38" y2="308" stroke-width="1" stroke="#D5E0EC" />
+<line x1="288" y1="240" x2="1242" y2="240" stroke-width="1" stroke="#D5E0EC" />
+<line x1="1242" y1="240" x2="1242" y2="308" stroke-width="1" stroke="#D5E0EC" />
+<line x1="288" y1="308" x2="1242" y2="308" stroke-width="1" stroke="#D5E0EC" />
+<line x1="288" y1="240" x2="288" y2="308" stroke-width="1" stroke="#D5E0EC" />
+<line x1="38" y1="308" x2="288" y2="308" stroke-width="1" stroke="#D5E0EC" />
+<line x1="288" y1="308" x2="288" y2="408" stroke-width="1" stroke="#D5E0EC" />
+<line x1="38" y1="408" x2="288" y2="408" stroke-width="1" stroke="#D5E0EC" />
+<line x1="38" y1="308" x2="38" y2="408" stroke-width="1" stroke="#D5E0EC" />
+<line x1="288" y1="308" x2="1242" y2="308" stroke-width="1" stroke="#D5E0EC" />
+<line x1="1242" y1="308" x2="1242" y2="408" stroke-width="1" stroke="#D5E0EC" />
+<line x1="288" y1="408" x2="1242" y2="408" stroke-width="1" stroke="#D5E0EC" />
+<line x1="288" y1="308" x2="288" y2="408" stroke-width="1" stroke="#D5E0EC" />
+<line x1="38" y1="408" x2="288" y2="408" stroke-width="1" stroke="#D5E0EC" />
+<line x1="288" y1="408" x2="288" y2="496" stroke-width="1" stroke="#D5E0EC" />
+<line x1="38" y1="496" x2="288" y2="496" stroke-width="1" stroke="#D5E0EC" />
+<line x1="38" y1="408" x2="38" y2="496" stroke-width="1" stroke="#D5E0EC" />
+<line x1="288" y1="408" x2="1242" y2="408" stroke-width="1" stroke="#D5E0EC" />
+<line x1="1242" y1="408" x2="1242" y2="496" stroke-width="1" stroke="#D5E0EC" />
+<line x1="288" y1="496" x2="1242" y2="496" stroke-width="1" stroke="#D5E0EC" />
+<line x1="288" y1="408" x2="288" y2="496" stroke-width="1" stroke="#D5E0EC" />
+<line x1="38" y1="496" x2="288" y2="496" stroke-width="1" stroke="#D5E0EC" />
+<line x1="288" y1="496" x2="288" y2="584" stroke-width="1" stroke="#D5E0EC" />
+<line x1="38" y1="584" x2="288" y2="584" stroke-width="1" stroke="#D5E0EC" />
+<line x1="38" y1="496" x2="38" y2="584" stroke-width="1" stroke="#D5E0EC" />
+<line x1="288" y1="496" x2="1242" y2="496" stroke-width="1" stroke="#D5E0EC" />
+<line x1="1242" y1="496" x2="1242" y2="584" stroke-width="1" stroke="#D5E0EC" />
+<line x1="288" y1="584" x2="1242" y2="584" stroke-width="1" stroke="#D5E0EC" />
+<line x1="288" y1="496" x2="288" y2="584" stroke-width="1" stroke="#D5E0EC" />
+<line x1="38" y1="584" x2="288" y2="584" stroke-width="1" stroke="#D5E0EC" />
+<line x1="288" y1="584" x2="288" y2="672" stroke-width="1" stroke="#D5E0EC" />
+<line x1="38" y1="672" x2="288" y2="672" stroke-width="1" stroke="#D5E0EC" />
+<line x1="38" y1="584" x2="38" y2="672" stroke-width="1" stroke="#D5E0EC" />
+<line x1="288" y1="584" x2="1242" y2="584" stroke-width="1" stroke="#D5E0EC" />
+<line x1="1242" y1="584" x2="1242" y2="672" stroke-width="1" stroke="#D5E0EC" />
+<line x1="288" y1="672" x2="1242" y2="672" stroke-width="1" stroke="#D5E0EC" />
+<line x1="288" y1="584" x2="288" y2="672" stroke-width="1" stroke="#D5E0EC" />
+</g></svg>

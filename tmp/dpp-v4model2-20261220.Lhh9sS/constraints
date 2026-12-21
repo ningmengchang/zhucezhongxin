@@ -1,0 +1,162 @@
+digitalProductPassportId 
+granularity flags i/ pattern ^item$/ select granularity-level> .
+                        ?concept a skos:Concept ;
+dppStatus select instance-status> .
+                        ?concept a skos:Concept ;
+ 
+lastUpdated pattern ^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(\.\d+)?(Z|[+-]\d{2}:\d{2})$
+contentSpecificationIds pattern \d+\.\d+\.\d$/ pattern \d+\.\d+\.\d+$/ qualifiedMaxCount 1/ qualifiedMinCount 1
+uniqueProductIdentifier minLength 8/ pattern ^[A-Za-z][A-Za-z0-9+.-]*:[^\s]+$
+registrantIdentity 
+manufacturerIdentification property manufacturer-name-shape/ property manufacturer-trade-name-shape/ property manufacturer-trademark-shape
+manufacturerPostalAddress 
+manufacturerContactDetails pattern ^[^@:\s]+@[^@:\s]+\.[^@:\s]+$
+batteryCategory hasValue electricVehicleBattery
+batteryIdentification 
+manufacturingPlace pattern ^[A-Z]{2}$
+manufacturingDate 
+batteryWeight first unit-shape/ first value-shape/ hasValue gram/ hasValue kilogram/ select measurement-unit> .
+                    ?concept a skos:Concept ;
+    
+batteryCapacity first unit-shape/ first value-shape/ hasValue ampereHour/ hasValue milliampereHour/ select measurement-unit> .
+                    ?concept a skos:Concept ;
+    
+batteryChemistry hasValue otherChemistry/ minLength 1/ select battery-chemistry> .
+                        ?concept a skos:Concept ;
+hazardousSubstances 
+extinguishingAgent 
+criticalRawMaterials select critical-raw-material> .
+                        ?concept a skos:Conce
+renewableContentShare first measurement-shape/ hasValue percent/ property unit-shape/ property value-shape/ select measurement-unit> .
+                    ?concept a skos:Concept ;
+    
+minimalVoltage first lower-bound-shape/ first observed-characteristic-shape/ first unit-range-shape/ first unit-shape/ first upper-bound-shape/ first value-range-shape/ first value-shape/ hasValue degreeCelsius/ hasValue volt/ select measurement-unit> .
+                    ?concept a skos:Concept ;
+    / select observed-characteristic> .
+                    ?concept a skos:Concept
+nominalVoltage first lower-bound-shape/ first observed-characteristic-shape/ first unit-range-shape/ first unit-shape/ first upper-bound-shape/ first value-range-shape/ first value-shape/ hasValue degreeCelsius/ hasValue volt/ select measurement-unit> .
+                    ?concept a skos:Concept ;
+    / select observed-characteristic> .
+                    ?concept a skos:Concept
+maximumVoltage first lower-bound-shape/ first observed-characteristic-shape/ first unit-range-shape/ first unit-shape/ first upper-bound-shape/ first value-range-shape/ first value-shape/ hasValue degreeCelsius/ hasValue volt/ select measurement-unit> .
+                    ?concept a skos:Concept ;
+    / select observed-characteristic> .
+                    ?concept a skos:Concept
+originalPowerCapability first unit-shape/ first value-shape/ hasValue watt/ select measurement-unit> .
+                    ?concept a skos:Concept ;
+    
+powerLimit first lower-bound-shape/ first observed-characteristic-shape/ first unit-range-shape/ first unit-shape/ first upper-bound-shape/ first value-range-shape/ first value-shape/ hasValue degreeCelsius/ hasValue watt/ select measurement-unit> .
+                    ?concept a skos:Concept ;
+    / select observed-characteristic> .
+                    ?concept a skos:Concept
+expectedLifetimeCycles 
+cycleLifeReferenceTest select >
+
+                SELECT $this (?value AS ?path)
+                WHER
+capacityExhaustionThreshold first measurement-shape/ hasValue percent/ property unit-shape/ property value-shape/ select measurement-unit> .
+                    ?concept a skos:Concept ;
+    
+notInUseTemperatureRange first lower-bound-shape/ first observed-characteristic-shape/ first unit-shape/ first upper-bound-shape/ first value-range-shape/ hasValue degreeCelsius/ hasValue temperature/ select >
+
+                SELECT $this (?value AS ?path)
+                WHER/ select measurement-unit> .
+                    ?concept a skos:Concept ;
+    / select observed-characteristic> .
+                    ?concept a skos:Concept
+commercialWarrantyPeriod first unit-shape/ first value-shape/ hasValue month/ minExclusive 0/ select measurement-unit> .
+                    ?concept a skos:Concept ;
+    
+initialRoundTripEnergyEfficiency first measurement-shape/ hasValue percent/ property unit-shape/ property value-shape/ select measurement-unit> .
+                    ?concept a skos:Concept ;
+    
+roundTripEfficiencyAtHalfCycleLife first measurement-shape/ hasValue percent/ property unit-shape/ property value-shape/ select measurement-unit> .
+                    ?concept a skos:Concept ;
+    
+internalCellResistance first unit-shape/ first value-shape/ hasValue ohm/ select measurement-unit> .
+                    ?concept a skos:Concept ;
+    
+internalPackResistance first unit-shape/ first value-shape/ hasValue ohm/ select measurement-unit> .
+                    ?concept a skos:Concept ;
+    
+cycleLifeChargeCRate first unit-shape/ first value-shape/ hasValue reciprocalHour/ select measurement-unit> .
+                    ?concept a skos:Concept ;
+    
+cycleLifeDischargeCRate first unit-shape/ first value-shape/ hasValue reciprocalHour/ select measurement-unit> .
+                    ?concept a skos:Concept ;
+    
+separateCollectionSymbol hasValue true
+chemicalSymbol select battery-chemical-symbol> .
+                        ?concept a skos:Con
+euDeclarationOfConformity first spdx:checksumAlgorithm_blake2b256/ first spdx:checksumAlgorithm_blake2b384/ first spdx:checksumAlgorithm_blake2b512/ first spdx:checksumAlgorithm_blake3/ first spdx:checksumAlgorithm_sha256/ first spdx:checksumAlgorithm_sha3_256/ first spdx:checksumAlgorithm_sha3_384/ first spdx:checksumAlgorithm_sha3_512/ pattern ^[A-Za-z]{2}-[A-Za-z]{2}$
+wasteBatteryPreventionManagementInfo 
+detailedComposition select >
+
+                   SELECT $this (?value AS ?path)
+                 
+sparePartReplacementDetails first spdx:checksumAlgorithm_blake2b256/ first spdx:checksumAlgorithm_blake2b384/ first spdx:checksumAlgorithm_blake2b512/ first spdx:checksumAlgorithm_blake3/ first spdx:checksumAlgorithm_sha256/ first spdx:checksumAlgorithm_sha3_256/ first spdx:checksumAlgorithm_sha3_384/ first spdx:checksumAlgorithm_sha3_512/ pattern ^[A-Za-z]{2}-[A-Za-z]{2}$
+dismantlingInformation first spdx:checksumAlgorithm_blake2b256/ first spdx:checksumAlgorithm_blake2b384/ first spdx:checksumAlgorithm_blake2b512/ first spdx:checksumAlgorithm_blake3/ first spdx:checksumAlgorithm_sha256/ first spdx:checksumAlgorithm_sha3_256/ first spdx:checksumAlgorithm_sha3_384/ first spdx:checksumAlgorithm_sha3_512/ pattern ^[A-Za-z]{2}-[A-Za-z]{2}$
+safetyMeasures first spdx:checksumAlgorithm_blake2b256/ first spdx:checksumAlgorithm_blake2b384/ first spdx:checksumAlgorithm_blake2b512/ first spdx:checksumAlgorithm_blake3/ first spdx:checksumAlgorithm_sha256/ first spdx:checksumAlgorithm_sha3_256/ first spdx:checksumAlgorithm_sha3_384/ first spdx:checksumAlgorithm_sha3_512/ pattern ^[A-Za-z]{2}-[A-Za-z]{2}$
+complianceTestReportResults first spdx:checksumAlgorithm_blake2b256/ first spdx:checksumAlgorithm_blake2b384/ first spdx:checksumAlgorithm_blake2b512/ first spdx:checksumAlgorithm_blake3/ first spdx:checksumAlgorithm_sha256/ first spdx:checksumAlgorithm_sha3_256/ first spdx:checksumAlgorithm_sha3_384/ first spdx:checksumAlgorithm_sha3_512/ pattern ^[A-Za-z]{2}-[A-Za-z]{2}$
+ratedCapacity first unit-shape/ first value-shape/ hasValue ampereHour/ hasValue milliampereHour/ select measurement-unit> .
+                    ?concept a skos:Concept ;
+    
+capacityFade first measurement-shape/ hasValue percent/ property unit-shape/ property value-shape/ select measurement-unit> .
+                    ?concept a skos:Concept ;
+    
+powerCapability first unit-shape/ first value-shape/ hasValue watt/ select measurement-unit> .
+                    ?concept a skos:Concept ;
+    
+powerFade first measurement-shape/ hasValue percent/ property unit-shape/ property value-shape/ select measurement-unit> .
+                    ?concept a skos:Concept ;
+    
+internalResistance first unit-shape/ first value-shape/ hasValue ohm/ select measurement-unit> .
+                    ?concept a skos:Concept ;
+    
+internalResistanceIncrease first measurement-shape/ hasValue percent/ property unit-shape/ property value-shape/ select measurement-unit> .
+                    ?concept a skos:Concept ;
+    
+roundTripEnergyEfficiency first measurement-shape/ hasValue percent/ property unit-shape/ property value-shape/ select measurement-unit> .
+                    ?concept a skos:Concept ;
+    
+roundTripEnergyEfficiencyFade first measurement-shape/ hasValue percent/ property unit-shape/ property value-shape/ select measurement-unit> .
+                    ?concept a skos:Concept ;
+    
+expectedLifetimeCyclesRest 
+expectedLifetimeYears first unit-shape/ first value-shape/ hasValue year/ minExclusive 0/ select measurement-unit> .
+                    ?concept a skos:Concept ;
+    
+stateOfCertifiedEnergy first measurement-shape/ hasValue percent/ property unit-shape/ property value-shape/ select measurement-unit> .
+                    ?concept a skos:Concept ;
+    
+remainingCapacity first unit-shape/ first value-shape/ hasValue ampereHour/ hasValue milliampereHour/ select measurement-unit> .
+                    ?concept a skos:Concept ;
+    
+remainingPowerCapability first unit-shape/ first value-shape/ hasValue watt/ select measurement-unit> .
+                    ?concept a skos:Concept ;
+    
+remainingRoundTripEfficiency first measurement-shape/ hasValue percent/ property unit-shape/ property value-shape/ select measurement-unit> .
+                    ?concept a skos:Concept ;
+    
+selfDischargingRate first measurement-shape/ hasValue percentPerYear/ pattern ^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(\.\d+)?(Z|[+-]\d{2}:\d{2})$/ property unit-shape/ property value-shape/ select measurement-unit> .
+                    ?concept a skos:Concept ;
+    
+ohmicResistance first unit-shape/ first value-shape/ hasValue ohm/ select measurement-unit> .
+                    ?concept a skos:Concept ;
+    
+batteryStatus select battery-status> .
+                        ?concept a skos:Concept ;
+  
+numberOfChargingAndDischargingCycles 
+negativeEvents select >
+
+                   SELECT $this (?value AS ?path)
+                 
+environmentalConditionHistogramSet first histogram-shape/ first lower-bound-shape/ first observed-characteristic-shape/ first upper-bound-shape/ minInclusive 0/ select measurement-unit> .
+                        ?concept a skos:Concept ;
+/ select observed-characteristic> .
+                    ?concept a skos:Concept
+stateOfChargeHistogram first lower-bound-shape/ first upper-bound-shape/ minInclusive 0/ select measurement-unit> .
+                        ?concept a skos:Concept ;
+
+voluntaryData 

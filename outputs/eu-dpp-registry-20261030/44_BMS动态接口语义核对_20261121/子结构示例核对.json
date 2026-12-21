@@ -1,0 +1,237 @@
+{
+  "official_schema_version": "1.0.0",
+  "scope": "仅校验已提供字段子结构，不把itData单条当完整护照",
+  "field_checks": [
+    {
+      "example": "EVB",
+      "record": 0,
+      "field": "stateOfCertifiedEnergy",
+      "official_field_schema_errors": []
+    },
+    {
+      "example": "EVB",
+      "record": 0,
+      "field": "stateOfChargeHistogram",
+      "official_field_schema_errors": []
+    },
+    {
+      "example": "EVB",
+      "record": 0,
+      "field": "numberOfChargingCycles",
+      "official_field_schema_errors": []
+    },
+    {
+      "example": "EVB",
+      "record": 0,
+      "field": "numberOfDischargingCycles",
+      "official_field_schema_errors": []
+    },
+    {
+      "example": "EVB",
+      "record": 0,
+      "field": "environmentalConditionHistogramSet",
+      "official_field_schema_errors": []
+    },
+    {
+      "example": "EVB",
+      "record": 0,
+      "field": "negativeEvents",
+      "official_field_schema_errors": []
+    },
+    {
+      "example": "LMT",
+      "record": 0,
+      "field": "remainingCapacity",
+      "official_field_schema_errors": []
+    },
+    {
+      "example": "LMT",
+      "record": 0,
+      "field": "remainingPowerCapability",
+      "official_field_schema_errors": []
+    },
+    {
+      "example": "LMT",
+      "record": 0,
+      "field": "remainingRoundTripEfficiency",
+      "official_field_schema_errors": []
+    },
+    {
+      "example": "LMT",
+      "record": 0,
+      "field": "selfDischargingRateSet",
+      "official_field_schema_errors": []
+    },
+    {
+      "example": "LMT",
+      "record": 0,
+      "field": "ohmicResistance",
+      "official_field_schema_errors": []
+    },
+    {
+      "example": "LMT",
+      "record": 0,
+      "field": "stateOfChargeHistogram",
+      "official_field_schema_errors": []
+    },
+    {
+      "example": "LMT",
+      "record": 0,
+      "field": "numberOfChargingCycles",
+      "official_field_schema_errors": []
+    },
+    {
+      "example": "LMT",
+      "record": 0,
+      "field": "numberOfDischargingCycles",
+      "official_field_schema_errors": []
+    },
+    {
+      "example": "LMT",
+      "record": 0,
+      "field": "environmentalConditionHistogramSet",
+      "official_field_schema_errors": []
+    },
+    {
+      "example": "LMT",
+      "record": 0,
+      "field": "negativeEvents",
+      "official_field_schema_errors": []
+    },
+    {
+      "example": "IND-BESS",
+      "record": 0,
+      "field": "remainingCapacity",
+      "official_field_schema_errors": []
+    },
+    {
+      "example": "IND-BESS",
+      "record": 0,
+      "field": "remainingPowerCapability",
+      "official_field_schema_errors": []
+    },
+    {
+      "example": "IND-BESS",
+      "record": 0,
+      "field": "remainingRoundTripEfficiency",
+      "official_field_schema_errors": []
+    },
+    {
+      "example": "IND-BESS",
+      "record": 0,
+      "field": "selfDischargingRateSet",
+      "official_field_schema_errors": []
+    },
+    {
+      "example": "IND-BESS",
+      "record": 0,
+      "field": "ohmicResistance",
+      "official_field_schema_errors": []
+    },
+    {
+      "example": "IND-BESS",
+      "record": 0,
+      "field": "stateOfChargeHistogram",
+      "official_field_schema_errors": []
+    },
+    {
+      "example": "IND-BESS",
+      "record": 0,
+      "field": "numberOfChargingCycles",
+      "official_field_schema_errors": []
+    },
+    {
+      "example": "IND-BESS",
+      "record": 0,
+      "field": "numberOfDischargingCycles",
+      "official_field_schema_errors": []
+    },
+    {
+      "example": "IND-BESS",
+      "record": 0,
+      "field": "environmentalConditionHistogramSet",
+      "official_field_schema_errors": []
+    },
+    {
+      "example": "IND-BESS",
+      "record": 0,
+      "field": "negativeEvents",
+      "official_field_schema_errors": []
+    },
+    {
+      "example": "IND-other",
+      "record": 0,
+      "field": "stateOfChargeHistogram",
+      "official_field_schema_errors": []
+    },
+    {
+      "example": "IND-other",
+      "record": 0,
+      "field": "numberOfChargingCycles",
+      "official_field_schema_errors": []
+    },
+    {
+      "example": "IND-other",
+      "record": 0,
+      "field": "numberOfDischargingCycles",
+      "official_field_schema_errors": []
+    },
+    {
+      "example": "IND-other",
+      "record": 0,
+      "field": "environmentalConditionHistogramSet",
+      "official_field_schema_errors": []
+    },
+    {
+      "example": "IND-other",
+      "record": 0,
+      "field": "negativeEvents",
+      "official_field_schema_errors": []
+    }
+  ],
+  "counterexamples": [
+    {
+      "field": "remainingCapacity",
+      "test_value": {
+        "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#ohm",
+        "value": 45.5
+      },
+      "api_errors": [],
+      "official_json_schema_errors": []
+    },
+    {
+      "field": "negativeEvents",
+      "test_value": {
+        "en-GB": 123
+      },
+      "api_errors": [],
+      "official_json_schema_errors": []
+    },
+    {
+      "field": "stateOfChargeHistogram",
+      "test_value": [
+        {
+          "binRangeUnit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#percent",
+          "binValueUnit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#hour",
+          "bin": [
+            {
+              "lowerBound": 0,
+              "upperBound": 50,
+              "binValue": 8
+            },
+            {
+              "lowerBound": 50,
+              "upperBound": 100,
+              "binValue": 16
+            }
+          ],
+          "wrongExtra": 1
+        }
+      ],
+      "api_errors": [],
+      "official_json_schema_errors": [
+        "Unevaluated properties are not allowed ('wrongExtra' was unexpected)"
+      ]
+    }
+  ]
+}

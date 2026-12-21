@@ -1,0 +1,658 @@
+{
+  "schema": "ppt-master.svg-quality-report.v1",
+  "stage": "final",
+  "target": "/home/ningmengchang/Desktop/注册中心/outputs/eu-dpp-registry-20261030/42_审阅意见修订PPT_20261118/ppt_workspace",
+  "source_fingerprint": {
+    "algorithm": "sha256",
+    "digest": "e6235792bd9d2c18ba6efdb1375fabc6c1425f30795351f7e46111992beaa0fa",
+    "file_count": 23,
+    "files": [
+      {
+        "file": "authoring-svg-flat/slide_01.svg",
+        "sha256": "63bc8b7f4b35f20c3ded195085ac88427a02395edbe337775e0d931c28f75b39"
+      },
+      {
+        "file": "authoring-svg-flat/slide_02.svg",
+        "sha256": "e964da9388818978625f6607dcbd6d0fd855b93f9352110e5ab9194a4fc7cc81"
+      },
+      {
+        "file": "authoring-svg-flat/slide_03.svg",
+        "sha256": "6c5dc6062a1d047bfed8a474b8425e7b7d8ebf47160a71c15b3d540264ca43ef"
+      },
+      {
+        "file": "authoring-svg-flat/slide_04.svg",
+        "sha256": "209cfb4bed5c51b54f405a5798f2d312c254c9714e00e700b45ee4039baaa8be"
+      },
+      {
+        "file": "authoring-svg-flat/slide_05.svg",
+        "sha256": "23fecd6301c237a0c0fd507bf1daf11ec3af4ef8fda9494f3e0f7cbfc46e6b3f"
+      },
+      {
+        "file": "authoring-svg-flat/slide_06.svg",
+        "sha256": "945b9f029040e13e8f23997c37a18ed75fe87ca42a597b91d101ca665bc96efd"
+      },
+      {
+        "file": "authoring-svg-flat/slide_07.svg",
+        "sha256": "ba376fcd07e50e59f7b3dff0c95dfbc288ff2cd864cbc5d033660a29bbb6c35b"
+      },
+      {
+        "file": "authoring-svg-flat/slide_08.svg",
+        "sha256": "1ce0fb33c18dd60af293fbce2bf899fdd7fdf0820c763eba3c3bcec38ce70c15"
+      },
+      {
+        "file": "authoring-svg-flat/slide_09.svg",
+        "sha256": "ef0894383cb358428b5121737d3cf83e219a7d17e3d4da93ed6d628a780d4b3b"
+      },
+      {
+        "file": "authoring-svg-flat/slide_10.svg",
+        "sha256": "f43570093481799db3e6fad7109173abc717b26dd15f385ad171376b0210d6e6"
+      },
+      {
+        "file": "authoring-svg-flat/slide_11.svg",
+        "sha256": "491a8021e544d9736c5dc808198551d6bb2f98e3f9233dd4c2254fef682bc582"
+      },
+      {
+        "file": "authoring-svg-flat/slide_12.svg",
+        "sha256": "02f0577715e38eee9108991bc3ff050100aac17032d56b2dcee96d4d9e3b56e4"
+      },
+      {
+        "file": "authoring-svg-flat/slide_13.svg",
+        "sha256": "0f44733e39917f519618eb768c222659c26aa4a57434ee9859ac746d237a2cf6"
+      },
+      {
+        "file": "authoring-svg-flat/slide_14.svg",
+        "sha256": "66975ee9f7872d5dd42d699564efaf0e2da5325e18a797edf49d86abf4ff2e98"
+      },
+      {
+        "file": "authoring-svg-flat/slide_15.svg",
+        "sha256": "a8e6f702b4e5b458a4cd3bf60c86c3d62544f08b332abcaf0bddc6becc39e639"
+      },
+      {
+        "file": "authoring-svg-flat/slide_16.svg",
+        "sha256": "3fcd6eabfe551cd69ad5c7253355a1b358597277f752f8b52dbb2ee723514a26"
+      },
+      {
+        "file": "authoring-svg-flat/slide_17.svg",
+        "sha256": "77723add8202a6c353e53673cca5829ae3bb389ab673dad119117a6c17fc489e"
+      },
+      {
+        "file": "authoring-svg-flat/slide_18.svg",
+        "sha256": "95bf96a1030f32278df4e838e6fd27b850976f21f88302b7d8e91c72b93d8a1a"
+      },
+      {
+        "file": "authoring-svg-flat/slide_19.svg",
+        "sha256": "d335a9317de3c8e328f8e3f43becdea0fd1403a81ce3829ae36f1ba0aa42fdc8"
+      },
+      {
+        "file": "authoring-svg-flat/slide_20.svg",
+        "sha256": "72b9c7c08d21e1fab669d1dc5c172bb255215ac7d75ae89dcfe2f021d8db237a"
+      },
+      {
+        "file": "authoring-svg-flat/slide_21.svg",
+        "sha256": "e8886ed9a9de19fbca77a7eb30766d215d165c9b5235f4ce20c7c09fb793e73b"
+      },
+      {
+        "file": "authoring-svg-flat/slide_22.svg",
+        "sha256": "dee3f74c4218297198c00b5564a054bb516e42dbc5d774f21071992dd30c4cc0"
+      },
+      {
+        "file": "authoring-svg-flat/slide_23.svg",
+        "sha256": "6d33d6fc1f1778c3426fac8a9fc5cd39da8c3f467084fbdf924b9e4e0ad393eb"
+      }
+    ]
+  },
+  "summary": {
+    "total": 23,
+    "passed": 23,
+    "warnings": 0,
+    "errors": 0
+  },
+  "issue_types": {},
+  "categories": {
+    "blocking": {
+      "count": 0,
+      "issues": []
+    },
+    "introduced": {
+      "count": 0,
+      "issues": []
+    },
+    "inherited": {
+      "count": 0,
+      "issues": []
+    },
+    "source-import": {
+      "count": 0,
+      "summary": {
+        "warning_count": 0,
+        "by_code": {}
+      }
+    }
+  },
+  "drift": {
+    "colors": {},
+    "fonts": {},
+    "sizes": {}
+  },
+  "carrier_receipt": {
+    "scope": "informational-not-a-quota",
+    "pages": 0,
+    "totals": {
+      "text_elements": 0,
+      "image_placements": 0,
+      "icons": 0,
+      "svg_geometry_elements": 0,
+      "preset_shapes": 0,
+      "page_frame_elements": 0,
+      "marker_uses": 0,
+      "inline_emphasis_runs": 0,
+      "gradient_uses": 0,
+      "filter_uses": 0,
+      "text_effects": 0
+    },
+    "pages_with": {
+      "images": 0,
+      "icons": 0,
+      "presets": 0,
+      "charts": 0,
+      "tables": 0,
+      "formulas": 0,
+      "inline_emphasis_runs": 0,
+      "gradient_uses": 0,
+      "filter_uses": 0,
+      "text_effects": 0
+    },
+    "relationship_pages": null,
+    "geometry_elements": {},
+    "preset_names": {},
+    "native_objects": {},
+    "image_page_max_frame_share_range": []
+  },
+  "project_issues": {
+    "template": [],
+    "animation": [],
+    "illustration": [],
+    "communication_trace": [],
+    "pptx_structure": []
+  },
+  "files": [
+    {
+      "file": "slide_01.svg",
+      "path": "/home/ningmengchang/Desktop/注册中心/outputs/eu-dpp-registry-20261030/42_审阅意见修订PPT_20261118/ppt_workspace/authoring-svg-flat/slide_01.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "output_page": 1,
+        "source_slide": 1,
+        "viewbox": "0 0 1280 720",
+        "edited_text_elements": 0,
+        "roundtrip_text_calibration": {
+          "factor": 0.04327836587800329,
+          "measured_unchanged": 19,
+          "positive_unchanged": 1
+        }
+      },
+      "passed": true,
+      "source_sha256": "63bc8b7f4b35f20c3ded195085ac88427a02395edbe337775e0d931c28f75b39"
+    },
+    {
+      "file": "slide_02.svg",
+      "path": "/home/ningmengchang/Desktop/注册中心/outputs/eu-dpp-registry-20261030/42_审阅意见修订PPT_20261118/ppt_workspace/authoring-svg-flat/slide_02.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "output_page": 2,
+        "source_slide": 2,
+        "viewbox": "0 0 1280 720",
+        "edited_text_elements": 0,
+        "roundtrip_text_calibration": {
+          "factor": 0.0,
+          "measured_unchanged": 2,
+          "positive_unchanged": 0
+        }
+      },
+      "passed": true,
+      "source_sha256": "e964da9388818978625f6607dcbd6d0fd855b93f9352110e5ab9194a4fc7cc81"
+    },
+    {
+      "file": "slide_03.svg",
+      "path": "/home/ningmengchang/Desktop/注册中心/outputs/eu-dpp-registry-20261030/42_审阅意见修订PPT_20261118/ppt_workspace/authoring-svg-flat/slide_03.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "output_page": 3,
+        "source_slide": 3,
+        "viewbox": "0 0 1280 720",
+        "edited_text_elements": 0,
+        "roundtrip_text_calibration": {
+          "factor": 0.0,
+          "measured_unchanged": 17,
+          "positive_unchanged": 0
+        }
+      },
+      "passed": true,
+      "source_sha256": "6c5dc6062a1d047bfed8a474b8425e7b7d8ebf47160a71c15b3d540264ca43ef"
+    },
+    {
+      "file": "slide_04.svg",
+      "path": "/home/ningmengchang/Desktop/注册中心/outputs/eu-dpp-registry-20261030/42_审阅意见修订PPT_20261118/ppt_workspace/authoring-svg-flat/slide_04.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "output_page": 4,
+        "source_slide": 4,
+        "viewbox": "0 0 1280 720",
+        "edited_text_elements": 0,
+        "roundtrip_text_calibration": {
+          "factor": 0.003992635867132236,
+          "measured_unchanged": 93,
+          "positive_unchanged": 1
+        }
+      },
+      "passed": true,
+      "source_sha256": "209cfb4bed5c51b54f405a5798f2d312c254c9714e00e700b45ee4039baaa8be"
+    },
+    {
+      "file": "slide_05.svg",
+      "path": "/home/ningmengchang/Desktop/注册中心/outputs/eu-dpp-registry-20261030/42_审阅意见修订PPT_20261118/ppt_workspace/authoring-svg-flat/slide_05.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "output_page": 5,
+        "source_slide": 5,
+        "viewbox": "0 0 1280 720",
+        "edited_text_elements": 0,
+        "roundtrip_text_calibration": {
+          "factor": 0.005679008457092453,
+          "measured_unchanged": 142,
+          "positive_unchanged": 2
+        }
+      },
+      "passed": true,
+      "source_sha256": "23fecd6301c237a0c0fd507bf1daf11ec3af4ef8fda9494f3e0f7cbfc46e6b3f"
+    },
+    {
+      "file": "slide_06.svg",
+      "path": "/home/ningmengchang/Desktop/注册中心/outputs/eu-dpp-registry-20261030/42_审阅意见修订PPT_20261118/ppt_workspace/authoring-svg-flat/slide_06.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "output_page": 6,
+        "source_slide": 6,
+        "viewbox": "0 0 1280 720",
+        "edited_text_elements": 0,
+        "roundtrip_text_calibration": {
+          "factor": 0.0,
+          "measured_unchanged": 79,
+          "positive_unchanged": 0
+        }
+      },
+      "passed": true,
+      "source_sha256": "945b9f029040e13e8f23997c37a18ed75fe87ca42a597b91d101ca665bc96efd"
+    },
+    {
+      "file": "slide_07.svg",
+      "path": "/home/ningmengchang/Desktop/注册中心/outputs/eu-dpp-registry-20261030/42_审阅意见修订PPT_20261118/ppt_workspace/authoring-svg-flat/slide_07.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "output_page": 7,
+        "source_slide": 7,
+        "viewbox": "0 0 1280 720",
+        "edited_text_elements": 0,
+        "roundtrip_text_calibration": {
+          "factor": 0.0,
+          "measured_unchanged": 52,
+          "positive_unchanged": 0
+        }
+      },
+      "passed": true,
+      "source_sha256": "ba376fcd07e50e59f7b3dff0c95dfbc288ff2cd864cbc5d033660a29bbb6c35b"
+    },
+    {
+      "file": "slide_08.svg",
+      "path": "/home/ningmengchang/Desktop/注册中心/outputs/eu-dpp-registry-20261030/42_审阅意见修订PPT_20261118/ppt_workspace/authoring-svg-flat/slide_08.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "output_page": 8,
+        "source_slide": 8,
+        "viewbox": "0 0 1280 720",
+        "edited_text_elements": 0,
+        "roundtrip_text_calibration": {
+          "factor": 0.0,
+          "measured_unchanged": 17,
+          "positive_unchanged": 0
+        }
+      },
+      "passed": true,
+      "source_sha256": "1ce0fb33c18dd60af293fbce2bf899fdd7fdf0820c763eba3c3bcec38ce70c15"
+    },
+    {
+      "file": "slide_09.svg",
+      "path": "/home/ningmengchang/Desktop/注册中心/outputs/eu-dpp-registry-20261030/42_审阅意见修订PPT_20261118/ppt_workspace/authoring-svg-flat/slide_09.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "output_page": 9,
+        "source_slide": 9,
+        "viewbox": "0 0 1280 720",
+        "edited_text_elements": 0,
+        "roundtrip_text_calibration": {
+          "factor": 0.0,
+          "measured_unchanged": 52,
+          "positive_unchanged": 0
+        }
+      },
+      "passed": true,
+      "source_sha256": "ef0894383cb358428b5121737d3cf83e219a7d17e3d4da93ed6d628a780d4b3b"
+    },
+    {
+      "file": "slide_10.svg",
+      "path": "/home/ningmengchang/Desktop/注册中心/outputs/eu-dpp-registry-20261030/42_审阅意见修订PPT_20261118/ppt_workspace/authoring-svg-flat/slide_10.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "output_page": 10,
+        "source_slide": 10,
+        "viewbox": "0 0 1280 720",
+        "edited_text_elements": 0,
+        "roundtrip_text_calibration": {
+          "factor": 0.0,
+          "measured_unchanged": 58,
+          "positive_unchanged": 0
+        }
+      },
+      "passed": true,
+      "source_sha256": "f43570093481799db3e6fad7109173abc717b26dd15f385ad171376b0210d6e6"
+    },
+    {
+      "file": "slide_11.svg",
+      "path": "/home/ningmengchang/Desktop/注册中心/outputs/eu-dpp-registry-20261030/42_审阅意见修订PPT_20261118/ppt_workspace/authoring-svg-flat/slide_11.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "output_page": 11,
+        "source_slide": 11,
+        "viewbox": "0 0 1280 720",
+        "edited_text_elements": 0,
+        "roundtrip_text_calibration": {
+          "factor": 0.021276995040841358,
+          "measured_unchanged": 2,
+          "positive_unchanged": 1
+        }
+      },
+      "passed": true,
+      "source_sha256": "491a8021e544d9736c5dc808198551d6bb2f98e3f9233dd4c2254fef682bc582"
+    },
+    {
+      "file": "slide_12.svg",
+      "path": "/home/ningmengchang/Desktop/注册中心/outputs/eu-dpp-registry-20261030/42_审阅意见修订PPT_20261118/ppt_workspace/authoring-svg-flat/slide_12.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "output_page": 12,
+        "source_slide": 12,
+        "viewbox": "0 0 1280 720",
+        "edited_text_elements": 0,
+        "roundtrip_text_calibration": {
+          "factor": 0.0,
+          "measured_unchanged": 17,
+          "positive_unchanged": 0
+        }
+      },
+      "passed": true,
+      "source_sha256": "02f0577715e38eee9108991bc3ff050100aac17032d56b2dcee96d4d9e3b56e4"
+    },
+    {
+      "file": "slide_13.svg",
+      "path": "/home/ningmengchang/Desktop/注册中心/outputs/eu-dpp-registry-20261030/42_审阅意见修订PPT_20261118/ppt_workspace/authoring-svg-flat/slide_13.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "output_page": 13,
+        "source_slide": 13,
+        "viewbox": "0 0 1280 720",
+        "edited_text_elements": 0,
+        "roundtrip_text_calibration": {
+          "factor": 0.0,
+          "measured_unchanged": 2,
+          "positive_unchanged": 0
+        }
+      },
+      "passed": true,
+      "source_sha256": "0f44733e39917f519618eb768c222659c26aa4a57434ee9859ac746d237a2cf6"
+    },
+    {
+      "file": "slide_14.svg",
+      "path": "/home/ningmengchang/Desktop/注册中心/outputs/eu-dpp-registry-20261030/42_审阅意见修订PPT_20261118/ppt_workspace/authoring-svg-flat/slide_14.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "output_page": 14,
+        "source_slide": 14,
+        "viewbox": "0 0 1280 720",
+        "edited_text_elements": 0,
+        "roundtrip_text_calibration": {
+          "factor": 0.0916731119311196,
+          "measured_unchanged": 31,
+          "positive_unchanged": 6
+        }
+      },
+      "passed": true,
+      "source_sha256": "66975ee9f7872d5dd42d699564efaf0e2da5325e18a797edf49d86abf4ff2e98"
+    },
+    {
+      "file": "slide_15.svg",
+      "path": "/home/ningmengchang/Desktop/注册中心/outputs/eu-dpp-registry-20261030/42_审阅意见修订PPT_20261118/ppt_workspace/authoring-svg-flat/slide_15.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "output_page": 15,
+        "source_slide": 15,
+        "viewbox": "0 0 1280 720",
+        "edited_text_elements": 0,
+        "roundtrip_text_calibration": {
+          "factor": 0.05779625779625781,
+          "measured_unchanged": 19,
+          "positive_unchanged": 2
+        }
+      },
+      "passed": true,
+      "source_sha256": "a8e6f702b4e5b458a4cd3bf60c86c3d62544f08b332abcaf0bddc6becc39e639"
+    },
+    {
+      "file": "slide_16.svg",
+      "path": "/home/ningmengchang/Desktop/注册中心/outputs/eu-dpp-registry-20261030/42_审阅意见修订PPT_20261118/ppt_workspace/authoring-svg-flat/slide_16.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "output_page": 16,
+        "source_slide": 16,
+        "viewbox": "0 0 1280 720",
+        "edited_text_elements": 0,
+        "roundtrip_text_calibration": {
+          "factor": 0.09454720384846639,
+          "measured_unchanged": 54,
+          "positive_unchanged": 3
+        }
+      },
+      "passed": true,
+      "source_sha256": "3fcd6eabfe551cd69ad5c7253355a1b358597277f752f8b52dbb2ee723514a26"
+    },
+    {
+      "file": "slide_17.svg",
+      "path": "/home/ningmengchang/Desktop/注册中心/outputs/eu-dpp-registry-20261030/42_审阅意见修订PPT_20261118/ppt_workspace/authoring-svg-flat/slide_17.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "output_page": 17,
+        "source_slide": 17,
+        "viewbox": "0 0 1280 720",
+        "edited_text_elements": 0,
+        "roundtrip_text_calibration": {
+          "factor": 0.0796701030927835,
+          "measured_unchanged": 43,
+          "positive_unchanged": 3
+        }
+      },
+      "passed": true,
+      "source_sha256": "77723add8202a6c353e53673cca5829ae3bb389ab673dad119117a6c17fc489e"
+    },
+    {
+      "file": "slide_18.svg",
+      "path": "/home/ningmengchang/Desktop/注册中心/outputs/eu-dpp-registry-20261030/42_审阅意见修订PPT_20261118/ppt_workspace/authoring-svg-flat/slide_18.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "output_page": 18,
+        "source_slide": 18,
+        "viewbox": "0 0 1280 720",
+        "edited_text_elements": 25,
+        "fonts": [
+          "微软雅黑"
+        ],
+        "roundtrip_text_calibration": {
+          "factor": 0.0,
+          "measured_unchanged": 16,
+          "positive_unchanged": 0
+        }
+      },
+      "passed": true,
+      "source_sha256": "95bf96a1030f32278df4e838e6fd27b850976f21f88302b7d8e91c72b93d8a1a"
+    },
+    {
+      "file": "slide_19.svg",
+      "path": "/home/ningmengchang/Desktop/注册中心/outputs/eu-dpp-registry-20261030/42_审阅意见修订PPT_20261118/ppt_workspace/authoring-svg-flat/slide_19.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "output_page": 19,
+        "source_slide": 19,
+        "viewbox": "0 0 1280 720",
+        "edited_text_elements": 30,
+        "fonts": [
+          "微软雅黑"
+        ],
+        "roundtrip_text_calibration": {
+          "factor": 0.0,
+          "measured_unchanged": 16,
+          "positive_unchanged": 0
+        }
+      },
+      "passed": true,
+      "source_sha256": "d335a9317de3c8e328f8e3f43becdea0fd1403a81ce3829ae36f1ba0aa42fdc8"
+    },
+    {
+      "file": "slide_20.svg",
+      "path": "/home/ningmengchang/Desktop/注册中心/outputs/eu-dpp-registry-20261030/42_审阅意见修订PPT_20261118/ppt_workspace/authoring-svg-flat/slide_20.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "output_page": 20,
+        "source_slide": 20,
+        "viewbox": "0 0 1280 720",
+        "edited_text_elements": 21,
+        "fonts": [
+          "微软雅黑"
+        ],
+        "roundtrip_text_calibration": {
+          "factor": 0.0,
+          "measured_unchanged": 16,
+          "positive_unchanged": 0
+        }
+      },
+      "passed": true,
+      "source_sha256": "72b9c7c08d21e1fab669d1dc5c172bb255215ac7d75ae89dcfe2f021d8db237a"
+    },
+    {
+      "file": "slide_21.svg",
+      "path": "/home/ningmengchang/Desktop/注册中心/outputs/eu-dpp-registry-20261030/42_审阅意见修订PPT_20261118/ppt_workspace/authoring-svg-flat/slide_21.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "output_page": 21,
+        "source_slide": 21,
+        "viewbox": "0 0 1280 720",
+        "edited_text_elements": 13,
+        "fonts": [
+          "微软雅黑"
+        ],
+        "roundtrip_text_calibration": {
+          "factor": 0.0,
+          "measured_unchanged": 16,
+          "positive_unchanged": 0
+        }
+      },
+      "passed": true,
+      "source_sha256": "e8886ed9a9de19fbca77a7eb30766d215d165c9b5235f4ce20c7c09fb793e73b"
+    },
+    {
+      "file": "slide_22.svg",
+      "path": "/home/ningmengchang/Desktop/注册中心/outputs/eu-dpp-registry-20261030/42_审阅意见修订PPT_20261118/ppt_workspace/authoring-svg-flat/slide_22.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "output_page": 22,
+        "source_slide": 22,
+        "viewbox": "0 0 1280 720",
+        "edited_text_elements": 15,
+        "fonts": [
+          "微软雅黑"
+        ],
+        "roundtrip_text_calibration": {
+          "factor": 0.0,
+          "measured_unchanged": 16,
+          "positive_unchanged": 0
+        }
+      },
+      "passed": true,
+      "source_sha256": "dee3f74c4218297198c00b5564a054bb516e42dbc5d774f21071992dd30c4cc0"
+    },
+    {
+      "file": "slide_23.svg",
+      "path": "/home/ningmengchang/Desktop/注册中心/outputs/eu-dpp-registry-20261030/42_审阅意见修订PPT_20261118/ppt_workspace/authoring-svg-flat/slide_23.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "output_page": 23,
+        "source_slide": 23,
+        "viewbox": "0 0 1280 720",
+        "edited_text_elements": 21,
+        "fonts": [
+          "微软雅黑"
+        ],
+        "roundtrip_text_calibration": {
+          "factor": 0.0,
+          "measured_unchanged": 16,
+          "positive_unchanged": 0
+        }
+      },
+      "passed": true,
+      "source_sha256": "6d33d6fc1f1778c3426fac8a9fc5cd39da8c3f467084fbdf924b9e4e0ad393eb"
+    }
+  ]
+}

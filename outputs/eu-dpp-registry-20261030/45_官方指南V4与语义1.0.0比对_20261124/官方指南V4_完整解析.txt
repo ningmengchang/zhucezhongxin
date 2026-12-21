@@ -1,0 +1,1483 @@
+L0@P0: 1
+L1@P0: Guidance Document: Digital Batteries
+L2@P0: Passport – data points by category
+L3@P0-1: Version 4 – 19 November 20262
+L4@P1: EUROPEAN COMMISSION
+L5@P1: Directorate-General for Internal Market, Industry, Entrepreneurship and SMEs
+L6@P1: Directorate G — Compliance and Responsible Business Conduct
+L7@P1: Unit G2 — Single Market Implementation Tools
+L8@P1: Contact: GROW Digital Product Passport Team
+L9@P1: E-mail: GROW-DIGITAL-PRODUCT-PASSPORT@ec.europa.eu
+L10@P1: European Commission
+L11@P1-2: B-1049 Brussels3
+L12@P2: This guidance document aims to assist economic operators and other relevant stakeholders in preparing the implementation of the
+L13@P2: data requirements for the digital Batteries Passport (BP). It sets out the data points to be provided for electric vehicle (EV) batteries,
+L14@P2: light means of transport (LMT) batteries and industrial batteries, and identifies where information is mandatory, optional, applicable
+L15@P2: only in certain cases, or does not have to be filled/displayed as of February 2027. It should be read together with the applicable
+L16@P2: provisions of Regulation (EU) 2023/1542 and any relevant delegated or implementing acts.
+L17@P2: The document is intended to support a common understanding of the information to be made available in the BP and to promote a
+L18@P2: consistent and workable approach across the batteries value chain by clarifying, to the extent possible, how the different data
+L19@P2: requirements may be understood in practice. In doing so, it is meant to facilitate dialogue among stakeholders, reduce unnecessary
+L20@P2: divergence in implementation approaches, and support a smooth and consistent rollout of the Batteries Passport.
+L21@P2: By presenting the relevant data points in a structured and accessible manner, it seeks to help stakeholders identify the information
+L22@P2: that may need to be collected, assessed and made available, and to support early alignment of internal processes, data systems
+L23@P2: and reporting practices. The following table is structured around five elements: (1) the data point number, (2) the data point name,
+L24@P2: (3) the legal source of the data point in the Batteries Regulation, and (4)-(6) the applicability of the data point for EV, LMT and
+L25@P2: industrial batteries respectively. The applicability columns indicate whether a data point is mandatory, optional, applicable only in
+L26@P2: certain cases, or does not have to be filled/displayed as of February 2027. BR refers to REGULATION (EU) 2023/1542 OF THE
+L27@P2: EUROPEAN PARLIAMENT AND OF THE COUNCIL of 12 July 2023 concerning batteries and waste batteries, amending Directive
+L28@P2: 2008/98/EC and Regulation (EU) 2019/1020 and repealing Directive 2006/66/EC1. For the purposes of this document, EV batteries,
+L29@P2: LMT batteries and industrial batteries correspond to the battery categories defined in Article 3 of the Batteries Regulation.
+L30@P2: This guidance document may be further developed over time to provide additional detail and practical clarification. In particular,
+L31@P2: future updates may include further information on the definitions of the individual data points, as well as indications on possible
+L32@P2: measuring units or formats to be used when reporting those data points, with a view to supporting greater clarity, comparability and
+L33@P2: consistency in the information made available through the Batteries Passport. This document should not be considered as
+L34@P2: representative of the European Commission’s official position. The information in the text does not extend in any way the rights and
+L35@P2: obligations deriving from applicable legislation nor introduce any additional requirement. The expressed views are not authoritative
+L36@P2-3: 1 EUR-Lex - 02023R1542-20250731 - EN - EUR-Lex4
+L37@P3: and cannot prejudge any future actions the European Commission may take, including potential positions before the Court of
+L38@P3: Justice of the European Union.
+L39@P3: Compared to version 3, the following changes have been implemented:
+L40@P3: • Data point 8: “Town” replaced by “Locality”;
+L41@P3: • Data point 12: possibility of adding free text;
+L42@P3: • Data points 17-23 and 45: dates made precise;
+L43@P3: • Data points 43, 47-50: clarification that different documents are to be linked, and added a field on their integrity.
+L44@P3: Manuscript completed on 13 November 2026, 4
+L45@P3: th Edition
+L46@P3: This document has been prepared for the European Commission however it reflects the views only of the authors, and the European
+L47@P3: Commission is not liable for any consequence stemming from the reuse of this publication.
+L48@P3: © European Union, 2026
+L49@P3: The Commission’s reuse policy is implemented under Commission Decision 2011/833/EU of 12 December 2011 on the reuse of Commission
+L50@P3: documents (OJ L 330, 14.12.2011, p. 39, ELI: http://data.europa.eu/eli/dec/2011/833/oj). Unless otherwise noted, the reuse of this document is
+L51@P3: authorised under the Creative Commons Attribution 4.0 International (CC BY 4.0) licence (https://creativecommons.org/licenses/by/4.0/). This
+L52@P3-4: means that reuse is allowed, provided appropriate credit is given and any changes are indicated.5
+L53@P4: Item
+L54@P4: Data point name
+L55@P4: (clarifications stated in
+L56@P4: square brackets [])
+L57@P4: As defined
+L58@P4: in
+L59@P4: Data
+L60@P4: point
+L61@P4: source
+L62@P4: Type of
+L63@P4: information
+L64@P4: Electric vehicles
+L65@P4: (EV)
+L66@P4: Light means of
+L67@P4: transport (LMT) Industrial
+L68@P4: 1. Unique identifier [unique
+L69@P4: product identifier]
+L70@P4: BR Art
+L71@P4: 3(1)(66)
+L72@P4: BR
+L73@P4: Article
+L74@P4: 77 (3)
+L75@P4: Public Mandatory Mandatory Mandatory
+L76@P4: 2.
+L77@P4: Identity of who is registering
+L78@P4: and/or is responsible for the
+L79@P4: battery passport [name]
+L80@P4: BR Art 77(4)
+L81@P4: BR
+L82@P4: Article
+L83@P4: 77 (3)
+L84@P4: Public Mandatory Mandatory Mandatory
+L85@P4: 3.
+L86@P4: Manufacturer name,
+L87@P4: registered trade name or
+L88@P4: registered trademark [at least
+L89@P4: one of]
+L90@P4: BR Art
+L91@P4: 3(1)(33)
+L92@P4: (manufactur
+L93@P4: er)
+L94@P4: BR
+L95@P4: Annex
+L96@P4: VI A (1)
+L97@P4: Public Mandatory Mandatory Mandatory
+L98@P4: 4. Manufacturer single contact
+L99@P4: postal address N/A
+L100@P4: BR
+L101@P4: Annex
+L102@P4: VI A (1)
+L103@P4: Public Mandatory Mandatory Mandatory
+L104@P4: 5.
+L105@P4: If available, manufacturer
+L106@P4: web and email address [both
+L107@P4: optional]
+L108@P4: N/A
+L109@P4: BR
+L110@P4: Annex
+L111@P4: VI A (1)
+L112@P4: Public
+L113@P4: Optional, to be
+L114@P4: filled if such data
+L115@P4: is available
+L116@P4: Optional, to be
+L117@P4: filled if such data
+L118@P4: is available
+L119@P4: Optional, to be
+L120@P4: filled if such data
+L121@P4: is available
+L122@P4: 6. Battery category [3-code list]
+L123@P4: BR Art
+L124@P4: 3(1)(11),
+L125@P4: (13), and
+L126@P4: (14)
+L127@P4: BR
+L128@P4: Annex
+L129@P4: VI A (2)
+L130@P4: Public Mandatory Mandatory Mandatory
+L131@P4: 7.
+L132@P4: Model identification and
+L133@P4: batch or serial number, or
+L134@P4: product number or another
+L135@P4: element allowing their
+L136@P4: identification [at least one of]
+L137@P4: N/A
+L138@P4: BR
+L139@P4: Annex
+L140@P4: VI A (2)
+L141@P4: Public Mandatory Mandatory Mandatory
+L142@P4: 8.
+L143@P4: The place of manufacture
+L144@P4: (geographical location of a
+L145@P4: battery manufacturing plant)
+L146@P4: N/A
+L147@P4: BR
+L148@P4: Annex
+L149@P4: VI A (3)
+L150@P4-5: Public Mandatory Mandatory Mandatory6
+L151@P5: Item
+L152@P5: Data point name
+L153@P5: (clarifications stated in
+L154@P5: square brackets [])
+L155@P5: As defined
+L156@P5: in
+L157@P5: Data
+L158@P5: point
+L159@P5: source
+L160@P5: Type of
+L161@P5: information
+L162@P5: Electric vehicles
+L163@P5: (EV)
+L164@P5: Light means of
+L165@P5: transport (LMT) Industrial
+L166@P5: [locality, region,
+L167@P5: country/jurisdiction]
+L168@P5: 9. The date of manufacturing
+L169@P5: [month and year]
+L170@P5: N/A
+L171@P5: BR
+L172@P5: Annex
+L173@P5: VI A (4)
+L174@P5: Public Mandatory Mandatory Mandatory
+L175@P5: 10. The weight [unit2 kg] N/A
+L176@P5: BR
+L177@P5: Annex
+L178@P5: VI A (5)
+L179@P5: Public Mandatory Mandatory Mandatory
+L180@P5: 11. The capacity [unit Ah] N/A
+L181@P5: BR
+L182@P5: Annex
+L183@P5: VI A (6)
+L184@P5: Public Mandatory Mandatory Mandatory
+L185@P5: 12. The chemistry [code list +
+L186@P5: “other” with free text]
+L187@P5: N/A
+L188@P5: BR
+L189@P5: Annex
+L190@P5: VI A (7)
+L191@P5: Public Mandatory Mandatory Mandatory
+L192@P5: 13.
+L193@P5: The hazardous substances
+L194@P5: present in the battery, other
+L195@P5: than mercury, cadmium or
+L196@P5: lead [free text]
+L197@P5: BR Art
+L198@P5: 3(1)(52)
+L199@P5: BR
+L200@P5: Annex
+L201@P5: VI A (8)
+L202@P5: Public Mandatory Mandatory Mandatory
+L203@P5: 14. Usable extinguishing agent
+L204@P5: [free text]
+L205@P5: N/A
+L206@P5: BR
+L207@P5: Annex
+L208@P5: VI A (9)
+L209@P5: Public Mandatory Mandatory Mandatory
+L210@P5: 15.
+L211@P5: Critical raw materials present
+L212@P5: in the battery in a
+L213@P5: concentration of more than
+L214@P5: 0,1 % weight by weight [code
+L215@P5: list]
+L216@P5: List of raw
+L217@P5: materials in
+L218@P5: Annex X (1)
+L219@P5: BR
+L220@P5: Annex
+L221@P5: VI A
+L222@P5: (10)
+L223@P5: Public Mandatory Mandatory Mandatory
+L224@P5-6: 2 When « unit » is mentioned in the rest of this document, the system will allow also to select multiples or submultiples of that measurement unit.7
+L225@P6: Item
+L226@P6: Data point name
+L227@P6: (clarifications stated in
+L228@P6: square brackets [])
+L229@P6: As defined
+L230@P6: in
+L231@P6: Data
+L232@P6: point
+L233@P6: source
+L234@P6: Type of
+L235@P6: information
+L236@P6: Electric vehicles
+L237@P6: (EV)
+L238@P6: Light means of
+L239@P6: transport (LMT) Industrial
+L240@P6: 16.
+L241@P6: The material composition of
+L242@P6: the battery, including its
+L243@P6: chemistry, hazardous
+L244@P6: substances present in the
+L245@P6: battery, other than mercury,
+L246@P6: cadmium or lead, and critical
+L247@P6: raw materials present in the
+L248@P6: battery
+L249@P6: BR Art
+L250@P6: 3(1)(52); list
+L251@P6: of raw
+L252@P6: materials in
+L253@P6: Annex X (1)
+L254@P6: BR
+L255@P6: Annex
+L256@P6: XIII 1 (b)
+L257@P6: Public
+L258@P6: Not to be
+L259@P6: filled/displayed -
+L260@P6: repetition, same
+L261@P6: data already
+L262@P6: required under
+L263@P6: previous data
+L264@P6: points
+L265@P6: Not to be
+L266@P6: filled/displayed -
+L267@P6: repetition, same
+L268@P6: data already
+L269@P6: required under
+L270@P6: previous data
+L271@P6: points
+L272@P6: Not to be
+L273@P6: filled/displayed -
+L274@P6: repetition, same
+L275@P6: data already
+L276@P6: required under
+L277@P6: previous data
+L278@P6: points
+L279@P6: 17. The carbon footprint
+L280@P6: declaration
+L281@P6: BR Art
+L282@P6: 3(1)(51) for
+L283@P6: carbon
+L284@P6: footprint
+L285@P6: BR
+L286@P6: Annex
+L287@P6: XIII 1 (c)
+L288@P6: Public
+L289@P6: Not to be
+L290@P6: filled/displayed as
+L291@P6: of 18 February
+L292@P6: 2027- format still
+L293@P6: to be specified in
+L294@P6: the upcoming
+L295@P6: implementing act
+L296@P6: Not to be
+L297@P6: filled/displayed as
+L298@P6: of 18 February
+L299@P6: 2027- format still
+L300@P6: to be specified in
+L301@P6: the upcoming
+L302@P6: implementing act
+L303@P6: Not to be
+L304@P6: filled/displayed as
+L305@P6: of 18 February
+L306@P6: 2027- format still
+L307@P6: to be specified in
+L308@P6: the upcoming
+L309@P6: implementing act
+L310@P6: 18. The carbon footprint label
+L311@P6: BR Art
+L312@P6: 3(1)(51) for
+L313@P6: carbon
+L314@P6: footprint
+L315@P6: BR
+L316@P6: Annex
+L317@P6: XIII 1 (c)
+L318@P6: Public
+L319@P6: Not to be
+L320@P6: filled/displayed as
+L321@P6: of 18 February
+L322@P6: 2027- format still
+L323@P6: to be specified in
+L324@P6: the upcoming
+L325@P6: implementing act
+L326@P6: Not to be
+L327@P6: filled/displayed as
+L328@P6: of 18 February
+L329@P6: 2027- format still
+L330@P6: to be specified in
+L331@P6: the upcoming
+L332@P6: implementing act
+L333@P6: Not to be
+L334@P6: filled/displayed as
+L335@P6: of 18 February
+L336@P6: 2027- format still
+L337@P6: to be specified in
+L338@P6: the upcoming
+L339@P6: implementing act
+L340@P6: 19.
+L341@P6: Information on responsible sourcing as indicated in the
+L342@P6: report on battery due
+L343@P6: diligence policy referred to in
+L344@P6: Article 52(3)
+L345@P6: N/A
+L346@P6: BR
+L347@P6: Annex
+L348@P6: XIII 1 (d)
+L349@P6: Public
+L350@P6: Not to be
+L351@P6: filled/displayed as
+L352@P6: of 18 February
+L353@P6: 2027- as
+L354@P6: envisaged by
+L355@P6: Article 52(3),
+L356@P6: required from 18
+L357@P6: August 2028
+L358@P6: Not to be
+L359@P6: filled/displayed as
+L360@P6: of 18 February
+L361@P6: 2027- as
+L362@P6: envisaged by
+L363@P6: Article 52(3),
+L364@P6: required from 18
+L365@P6: August 2028
+L366@P6: Not to be
+L367@P6: filled/displayed as
+L368@P6: of 18 February
+L369@P6: 2027- as
+L370@P6: envisaged by
+L371@P6: Article 52(3),
+L372@P6: required from 18
+L373@P6-7: August 20288
+L374@P7: Item
+L375@P7: Data point name
+L376@P7: (clarifications stated in
+L377@P7: square brackets [])
+L378@P7: As defined
+L379@P7: in
+L380@P7: Data
+L381@P7: point
+L382@P7: source
+L383@P7: Type of
+L384@P7: information
+L385@P7: Electric vehicles
+L386@P7: (EV)
+L387@P7: Light means of
+L388@P7: transport (LMT) Industrial
+L389@P7: 20.
+L390@P7: Percentage share of cobalt
+L391@P7: that is present in active
+L392@P7: materials and that has been
+L393@P7: recovered from battery
+L394@P7: manufacturing waste or post-
+L395@P7: consumer waste [%]
+L396@P7: BR Art
+L397@P7: 3(1)(5) for
+L398@P7: active
+L399@P7: material
+L400@P7: BR
+L401@P7: Annex
+L402@P7: XIII 1 (e)
+L403@P7: Public
+L404@P7: Not to be
+L405@P7: filled/displayed as
+L406@P7: of 18 February
+L407@P7: 2027- to be
+L408@P7: applied as
+L409@P7: envisaged by
+L410@P7: Article 8
+L411@P7: Not to be
+L412@P7: filled/displayed as
+L413@P7: of 18 February
+L414@P7: 2027- to be
+L415@P7: applied as
+L416@P7: envisaged by
+L417@P7: Article 8
+L418@P7: Not to be
+L419@P7: filled/displayed as
+L420@P7: of 18 February
+L421@P7: 2027- to be
+L422@P7: applied as
+L423@P7: envisaged by
+L424@P7: Article 8
+L425@P7: 21.
+L426@P7: Percentage share of lithium
+L427@P7: that is present in active
+L428@P7: materials and that has been
+L429@P7: recovered from battery
+L430@P7: manufacturing waste or post-
+L431@P7: consumer waste [%]
+L432@P7: BR Art
+L433@P7: 3(1)(5) for
+L434@P7: active
+L435@P7: material and
+L436@P7: 3(1)(51) for
+L437@P7: battery
+L438@P7: manufacturin
+L439@P7: g waste
+L440@P7: BR
+L441@P7: Annex
+L442@P7: XIII 1 (e)
+L443@P7: Public
+L444@P7: Not to be
+L445@P7: filled/displayed as of 18 February
+L446@P7: 2027 - to be
+L447@P7: applied as
+L448@P7: envisaged by
+L449@P7: Article 8
+L450@P7: Not to be
+L451@P7: filled/displayed as
+L452@P7: of 18 February
+L453@P7: 2027- to be
+L454@P7: applied as
+L455@P7: envisaged by
+L456@P7: Article 8
+L457@P7: Not to be
+L458@P7: filled/displayed as
+L459@P7: of 18 February
+L460@P7: 2027- to be
+L461@P7: applied as
+L462@P7: envisaged by
+L463@P7: Article 8
+L464@P7: 22.
+L465@P7: Percentage share of nickel
+L466@P7: that is present in active
+L467@P7: materials and that has been
+L468@P7: recovered from battery
+L469@P7: manufacturing waste or post-
+L470@P7: consumer waste [%]
+L471@P7: BR Art
+L472@P7: 3(1)(5) for
+L473@P7: active
+L474@P7: material and
+L475@P7: 3(1)(51) for
+L476@P7: battery
+L477@P7: manufacturin
+L478@P7: g waste
+L479@P7: BR
+L480@P7: Annex
+L481@P7: XIII 1 (e)
+L482@P7: Public
+L483@P7: Not to be
+L484@P7: filled/displayed as
+L485@P7: of 18 February
+L486@P7: 2027 - to be
+L487@P7: applied as
+L488@P7: envisaged by
+L489@P7: Article 8
+L490@P7: Not to be
+L491@P7: filled/displayed as
+L492@P7: of 18 February
+L493@P7: 2027 - to be
+L494@P7: applied as
+L495@P7: envisaged by
+L496@P7: Article 8
+L497@P7: Not to be
+L498@P7: filled/displayed as
+L499@P7: of 18 February
+L500@P7: 2027 - to be
+L501@P7: applied as
+L502@P7: envisaged by
+L503@P7: Article 8
+L504@P7: 23.
+L505@P7: The percentage share of
+L506@P7: lead that is present in the
+L507@P7: battery and that has been
+L508@P7: recovered from waste [%]
+L509@P7: N/A
+L510@P7: BR
+L511@P7: Annex
+L512@P7: XIII 1 (e)
+L513@P7: Public
+L514@P7: Not to be
+L515@P7: filled/displayed as
+L516@P7: of 18 February
+L517@P7: 2027 - to be
+L518@P7: applied as
+L519@P7: envisaged by
+L520@P7: Article 8
+L521@P7: Not to be
+L522@P7: filled/displayed as
+L523@P7: of 18 February
+L524@P7: 2027 - to be
+L525@P7: applied as
+L526@P7: envisaged by
+L527@P7: Article 8
+L528@P7: Not to be
+L529@P7: filled/displayed as
+L530@P7: of 18 February
+L531@P7: 2027 - to be
+L532@P7: applied as
+L533@P7: envisaged by
+L534@P7-8: Article 89
+L535@P8: Item
+L536@P8: Data point name
+L537@P8: (clarifications stated in
+L538@P8: square brackets [])
+L539@P8: As defined
+L540@P8: in
+L541@P8: Data
+L542@P8: point
+L543@P8: source
+L544@P8: Type of
+L545@P8: information
+L546@P8: Electric vehicles
+L547@P8: (EV)
+L548@P8: Light means of
+L549@P8: transport (LMT) Industrial
+L550@P8: 24. The share of renewable
+L551@P8: content [%] N/A
+L552@P8: BR
+L553@P8: Annex
+L554@P8: XIII 1 (f)
+L555@P8: Public Mandatory Mandatory Mandatory
+L556@P8: 25. Rated capacity [unit Ah] N/A
+L557@P8: BR
+L558@P8: Annex
+L559@P8: XIII 1 (g)
+L560@P8: Public
+L561@P8: Not to be
+L562@P8: filled/displayed -
+L563@P8: repetition, same
+L564@P8: data required
+L565@P8: under data point
+L566@P8: 11
+L567@P8: Not to be
+L568@P8: filled/displayed -
+L569@P8: repetition, same
+L570@P8: data required
+L571@P8: under data point
+L572@P8: 11
+L573@P8: Not to be
+L574@P8: filled/displayed -
+L575@P8: repetition, same
+L576@P8: data required
+L577@P8: under data point
+L578@P8: 11
+L579@P8: 26.
+L580@P8: Minimal voltage, with
+L581@P8: temperature range when
+L582@P8: relevant [unit V, optional unit
+L583@P8: °C]
+L584@P8: N/A
+L585@P8: BR
+L586@P8: Annex
+L587@P8: XIII 1 (h)
+L588@P8: Public Mandatory Mandatory Mandatory
+L589@P8: 27.
+L590@P8: Nominal voltage, with
+L591@P8: temperature range when
+L592@P8: relevant [unit V, optional unit
+L593@P8: °C]
+L594@P8: N/A
+L595@P8: BR
+L596@P8: Annex
+L597@P8: XIII 1 (h)
+L598@P8: Public Mandatory Mandatory Mandatory
+L599@P8: 28.
+L600@P8: Maximum voltage, with
+L601@P8: temperature range when
+L602@P8: relevant [unit V, optional unit
+L603@P8: °C]
+L604@P8: N/A
+L605@P8: BR
+L606@P8: Annex
+L607@P8: XIII 1 (h)
+L608@P8: Public Mandatory Mandatory Mandatory
+L609@P8: 29. Original power capability
+L610@P8: [unit W]
+L611@P8: BR Annex IV
+L612@P8: (3) for
+L613@P8: “power” of
+L614@P8: the batteries
+L615@P8: in scope of
+L616@P8: the Annex
+L617@P8: BR
+L618@P8: Annex
+L619@P8: XIII 1 (i)
+L620@P8: Public Mandatory Mandatory Mandatory
+L621@P8-9: 30. Power limits, with BR Annex IV BR Public Mandatory Mandatory Mandatory10
+L622@P9: Item
+L623@P9: Data point name
+L624@P9: (clarifications stated in
+L625@P9: square brackets [])
+L626@P9: As defined
+L627@P9: in
+L628@P9: Data
+L629@P9: point
+L630@P9: source
+L631@P9: Type of
+L632@P9: information
+L633@P9: Electric vehicles
+L634@P9: (EV)
+L635@P9: Light means of
+L636@P9: transport (LMT) Industrial
+L637@P9: temperature range when
+L638@P9: relevant [unit W, optionally
+L639@P9: min_T °C … max_T °C]
+L640@P9: (3) for
+L641@P9: “power” of
+L642@P9: the batteries
+L643@P9: in scope of
+L644@P9: the Annex
+L645@P9: Annex
+L646@P9: XIII 1 (i)
+L647@P9: 31.
+L648@P9: Expected battery lifetime
+L649@P9: expressed in cycles [in
+L650@P9: number]
+L651@P9: BR Art
+L652@P9: 3(1)(59) for
+L653@P9: “lifetime”
+L654@P9: BR
+L655@P9: Annex
+L656@P9: XIII 1 (j)
+L657@P9: Public Mandatory Mandatory
+L658@P9: Only applicable
+L659@P9: for some industrial
+L660@P9: batteries where
+L661@P9: lifetime can be
+L662@P9: expressed in
+L663@P9: cycles
+L664@P9: 32.
+L665@P9: Reference test used for
+L666@P9: expected battery lifetime
+L667@P9: expressed in cycles [free
+L668@P9: text]
+L669@P9: BR Art
+L670@P9: 3(1)(59) for
+L671@P9: “lifetime”
+L672@P9: BR
+L673@P9: Annex
+L674@P9: XIII 1 (j)
+L675@P9: Public Mandatory Mandatory
+L676@P9: Only applicable
+L677@P9: for some industrial
+L678@P9: batteries where
+L679@P9: lifetime can be
+L680@P9: expressed in
+L681@P9: cycles
+L682@P9: 33. Capacity threshold for
+L683@P9: exhaustion [%] N/A
+L684@P9: BR
+L685@P9: Annex
+L686@P9: XIII 1 (k)
+L687@P9: Public Mandatory Not to be
+L688@P9: filled/displayed
+L689@P9: Not to be
+L690@P9: filled/displayed
+L691@P9: 34.
+L692@P9: Temperature range the
+L693@P9: battery can withstand when
+L694@P9: not in use (reference test)
+L695@P9: [min_T °C … max_T °C +
+L696@P9: free text]
+L697@P9: N/A
+L698@P9: BR
+L699@P9: Annex
+L700@P9: XIII 1 (l)
+L701@P9: Public Mandatory Mandatory Mandatory
+L702@P9: 35.
+L703@P9: Period for which the
+L704@P9: commercial warranty for the
+L705@P9: calendar life applies [months]
+L706@P9: N/A
+L707@P9: BR
+L708@P9: Annex
+L709@P9: XIII 1
+L710@P9: (m)
+L711@P9: Public
+L712@P9: If applicable (if
+L713@P9: commercial
+L714@P9: warranty
+L715@P9: envisaged)
+L716@P9: If applicable (if
+L717@P9: commercial
+L718@P9: warranty
+L719@P9: envisaged)
+L720@P9: If applicable (if
+L721@P9: commercial
+L722@P9: warranty
+L723@P9-10: envisaged)11
+L724@P10: Item
+L725@P10: Data point name
+L726@P10: (clarifications stated in
+L727@P10: square brackets [])
+L728@P10: As defined
+L729@P10: in
+L730@P10: Data
+L731@P10: point
+L732@P10: source
+L733@P10: Type of
+L734@P10: information
+L735@P10: Electric vehicles
+L736@P10: (EV)
+L737@P10: Light means of
+L738@P10: transport (LMT) Industrial
+L739@P10: 36. Initial round trip energy
+L740@P10: efficiency [%] N/A
+L741@P10: BR
+L742@P10: Annex
+L743@P10: XIII 1 (n)
+L744@P10: Public Mandatory Mandatory
+L745@P10: Only applicable
+L746@P10: for some industrial
+L747@P10: batteries
+L748@P10: 37. Round trip energy efficiency
+L749@P10: at 50 % of cycle-life [%]
+L750@P10: BR Annex II
+L751@P10: 2(e) for life
+L752@P10: cycle for the
+L753@P10: calculation of
+L754@P10: carbon
+L755@P10: footprint
+L756@P10: BR
+L757@P10: Annex
+L758@P10: XIII 1 (n)
+L759@P10: Public Mandatory Mandatory
+L760@P10: Only applicable
+L761@P10: for some industrial
+L762@P10: batteries
+L763@P10: 38.
+L764@P10: Internal battery cell
+L765@P10: resistance [unit Ω]
+L766@P10: N/A
+L767@P10: BR
+L768@P10: Annex
+L769@P10: XIII 1 (o)
+L770@P10: Public Mandatory Mandatory Mandatory
+L771@P10: Internal battery pack
+L772@P10: resistance [unit Ω]
+L773@P10: 39. Charge C-rate of relevant
+L774@P10: cycle-life test [number]
+L775@P10: N/A
+L776@P10: BR
+L777@P10: Annex
+L778@P10: XIII 1 (p)
+L779@P10: Public Mandatory Mandatory
+L780@P10: Only applicable
+L781@P10: for some industrial
+L782@P10: batteries
+L783@P10: 40. Discharge C-rate of relevant
+L784@P10: cycle-life test [number] N/A
+L785@P10: BR
+L786@P10: Annex
+L787@P10: XIII 1 (p)
+L788@P10: Public Optional Optional Optional
+L789@P10: 41.
+L790@P10: The marking requirements
+L791@P10: laid down in Article 13(4)
+L792@P10: [Yes/No]
+L793@P10: N/A
+L794@P10: BR
+L795@P10: Annex
+L796@P10: XIII 1 (q)
+L797@P10: Public Mandatory Mandatory Mandatory
+L798@P10: 42.
+L799@P10: The marking requirements
+L800@P10: laid down in Article 13(5)
+L801@P10: [code list]
+L802@P10: N/A
+L803@P10: BR
+L804@P10: Annex
+L805@P10: XIII 1 (q)
+L806@P10: Public
+L807@P10: Cadmium or lead
+L808@P10: symbol if
+L809@P10: applicable
+L810@P10: Cadmium or lead
+L811@P10: symbol if
+L812@P10: applicable
+L813@P10: Cadmium or lead
+L814@P10: symbol if
+L815@P10-11: applicable12
+L816@P11: Item
+L817@P11: Data point name
+L818@P11: (clarifications stated in
+L819@P11: square brackets [])
+L820@P11: As defined
+L821@P11: in
+L822@P11: Data
+L823@P11: point
+L824@P11: source
+L825@P11: Type of
+L826@P11: information
+L827@P11: Electric vehicles
+L828@P11: (EV)
+L829@P11: Light means of
+L830@P11: transport (LMT) Industrial
+L831@P11: 43.
+L832@P11: The EU declaration of
+L833@P11: conformity referred to in
+L834@P11: Article 18 [web link to the
+L835@P11: document and corresponding
+L836@P11: integrities]
+L837@P11: N/A
+L838@P11: BR
+L839@P11: Annex
+L840@P11: XIII 1 (r)
+L841@P11: Public Mandatory Mandatory Mandatory
+L842@P11: 44.
+L843@P11: The information regarding
+L844@P11: the prevention and
+L845@P11: management of waste
+L846@P11: batteries laid down in Article
+L847@P11: 74(1), points (a) to (f)
+L848@P11: [multiple free text]
+L849@P11: N/A
+L850@P11: BR
+L851@P11: Annex
+L852@P11: XIII 1 (s)
+L853@P11: Public Mandatory Mandatory Mandatory
+L854@P11: 45.
+L855@P11: Clear, understandable and
+L856@P11: readable instructions for use
+L857@P11: in a format that makes it
+L858@P11: possible to print, download
+L859@P11: and save them on an
+L860@P11: electronic device so that the
+L861@P11: user can access them at all
+L862@P11: times, in particular during a
+L863@P11: breakdown of the battery
+L864@P11: [TBC]
+L865@P11: N/A
+L866@P11: BR
+L867@P11: Annex
+L868@P11: XIII 1 (t) Public
+L869@P11: Not to be
+L870@P11: filled/displayed as
+L871@P11: of 18 February
+L872@P11: 2027 - application
+L873@P11: provisions on hold
+L874@P11: pending Omnibus
+L875@P11: adoption
+L876@P11: Not to be
+L877@P11: filled/displayed as
+L878@P11: of 18 February
+L879@P11: 2027 - application
+L880@P11: provisions on hold
+L881@P11: pending Omnibus
+L882@P11: adoption
+L883@P11: Not to be
+L884@P11: filled/displayed as
+L885@P11: of 18 February
+L886@P11: 2027 - application
+L887@P11: provisions on hold
+L888@P11: pending Omnibus
+L889@P11: adoption
+L890@P11: 46.
+L891@P11: Detailed composition,
+L892@P11: including materials used in
+L893@P11: the cathode, anode and
+L894@P11: electrolyte [free text]
+L895@P11: N/A
+L896@P11: BR
+L897@P11: Annex
+L898@P11: XIII 2 (a)
+L899@P11: Restricted: Only to
+L900@P11: persons with
+L901@P11: legitimate interests,
+L902@P11: notified bodies, MS
+L903@P11: authorities and COM
+L904@P11: Mandatory Mandatory Mandatory
+L905@P11: 47.
+L906@P11: Part numbers for
+L907@P11: components and contact
+L908@P11: details of sources for
+L909@P11: replacement spares [web
+L910@P11: N/A
+L911@P11: BR
+L912@P11: Annex
+L913@P11: XIII 2 (b)
+L914@P11: Restricted: Only to
+L915@P11: persons with
+L916@P11: legitimate interests,
+L917@P11: notified bodies, MS
+L918@P11-12: Mandatory Mandatory Mandatory13
+L919@P12: Item
+L920@P12: Data point name
+L921@P12: (clarifications stated in
+L922@P12: square brackets [])
+L923@P12: As defined
+L924@P12: in
+L925@P12: Data
+L926@P12: point
+L927@P12: source
+L928@P12: Type of
+L929@P12: information
+L930@P12: Electric vehicles
+L931@P12: (EV)
+L932@P12: Light means of
+L933@P12: transport (LMT) Industrial
+L934@P12: link(s) to the document(s)
+L935@P12: and corresponding
+L936@P12: integrities]
+L937@P12: authorities and COM
+L938@P12: 48.
+L939@P12: Dismantling information,
+L940@P12: including at least:
+L941@P12: - exploded diagrams of the
+L942@P12: battery system/pack showing
+L943@P12: the location of battery cells,
+L944@P12: - disassembly sequences,
+L945@P12: - type and number of
+L946@P12: fastening techniques to be
+L947@P12: unlocked,
+L948@P12: - tools required for
+L949@P12: disassembly,
+L950@P12: - warnings if risk of damaging
+L951@P12: parts exist,
+L952@P12: - amount of cells used and
+L953@P12: layout
+L954@P12: [web link(s) to the
+L955@P12: document(s), corresponding
+L956@P12: integrities]
+L957@P12: N/A
+L958@P12: BR
+L959@P12: Annex
+L960@P12: XIII 2 (c)
+L961@P12: Restricted: Only to
+L962@P12: persons with
+L963@P12: legitimate interests,
+L964@P12: notified bodies, MS
+L965@P12: authorities and COM
+L966@P12: Mandatory Mandatory Mandatory
+L967@P12: 49.
+L968@P12: Safety measures [web link(s)
+L969@P12: to the document(s) and
+L970@P12: corresponding integrities]
+L971@P12: N/A
+L972@P12: BR
+L973@P12: Annex
+L974@P12: XIII 2 (d)
+L975@P12: Restricted: Only to
+L976@P12: persons with
+L977@P12: legitimate interests,
+L978@P12: notified bodies, MS
+L979@P12: authorities and COM
+L980@P12: Mandatory Mandatory Mandatory
+L981@P12: 50.
+L982@P12: Results of test reports
+L983@P12: proving compliance with the
+L984@P12: requirements laid down in
+L985@P12: this Regulation or any
+L986@P12: N/A
+L987@P12: BR
+L988@P12: Annex
+L989@P12: XIII 3
+L990@P12: Restricted: Only to
+L991@P12: notified bodies, MS
+L992@P12: authorities and COM
+L993@P12-13: Mandatory Mandatory Mandatory14
+L994@P13: Item
+L995@P13: Data point name
+L996@P13: (clarifications stated in
+L997@P13: square brackets [])
+L998@P13: As defined
+L999@P13: in
+L1000@P13: Data
+L1001@P13: point
+L1002@P13: source
+L1003@P13: Type of
+L1004@P13: information
+L1005@P13: Electric vehicles
+L1006@P13: (EV)
+L1007@P13: Light means of
+L1008@P13: transport (LMT) Industrial
+L1009@P13: delegated or implementing
+L1010@P13: act adopted pursuant to this
+L1011@P13: Regulation [web link(s) to the
+L1012@P13: document(s) and
+L1013@P13: corresponding integrities]
+L1014@P13: 51. Rated capacity [unit Ah]
+L1015@P13: BR Annex IV
+L1016@P13: (1) for the
+L1017@P13: batteries in
+L1018@P13: scope of the
+L1019@P13: Annex
+L1020@P13: BR
+L1021@P13: Annex
+L1022@P13: XIII 4 (a)
+L1023@P13: Restricted: Only to
+L1024@P13: persons with
+L1025@P13: legitimate interest
+L1026@P13: (individual battery)
+L1027@P13: Same as data
+L1028@P13: point 11 (capacity)
+L1029@P13: Same as data
+L1030@P13: point 11 (capacity)
+L1031@P13: Same as data
+L1032@P13: point 11
+L1033@P13: (capacity); only for
+L1034@P13: rechargeable
+L1035@P13: batteries
+L1036@P13: 52. Capacity fade [%]
+L1037@P13: BR Annex III
+L1038@P13: B(1) or BR
+L1039@P13: Annex IV (2)
+L1040@P13: for the
+L1041@P13: batteries in
+L1042@P13: scope of the
+L1043@P13: Annexes
+L1044@P13: BR
+L1045@P13: Annex
+L1046@P13: XIII 4 (a)
+L1047@P13: Restricted: Only to
+L1048@P13: persons with
+L1049@P13: legitimate interest
+L1050@P13: (individual battery)
+L1051@P13: Mandatory Mandatory
+L1052@P13: Only for
+L1053@P13: rechargeable
+L1054@P13: batteries
+L1055@P13: 53. Power [unit W]
+L1056@P13: BR Annex IV
+L1057@P13: (3) for the
+L1058@P13: batteries in
+L1059@P13: scope of the
+L1060@P13: Annex
+L1061@P13: BR
+L1062@P13: Annex
+L1063@P13: XIII 4 (a)
+L1064@P13: Restricted: Only to
+L1065@P13: persons with
+L1066@P13: legitimate interest
+L1067@P13: (individual battery)
+L1068@P13: Mandatory Mandatory
+L1069@P13: Only for
+L1070@P13: rechargeable
+L1071@P13: batteries
+L1072@P13: 54. Power fade [%]
+L1073@P13: BR Annex IV
+L1074@P13: (4) for the
+L1075@P13: batteries in
+L1076@P13: scope of the
+L1077@P13: Annex
+L1078@P13: BR
+L1079@P13: Annex
+L1080@P13: XIII 4 (a)
+L1081@P13: Restricted: Only to
+L1082@P13: persons with
+L1083@P13: legitimate interest
+L1084@P13: (individual battery)
+L1085@P13: Mandatory Mandatory
+L1086@P13: Only for
+L1087@P13: rechargeable
+L1088@P13: batteries
+L1089@P13-14: 55. Internal resistance [unit Ω] BR Annex IV BR Restricted: Only to Mandatory Mandatory Only for 15
+L1090@P14: Item
+L1091@P14: Data point name
+L1092@P14: (clarifications stated in
+L1093@P14: square brackets [])
+L1094@P14: As defined
+L1095@P14: in
+L1096@P14: Data
+L1097@P14: point
+L1098@P14: source
+L1099@P14: Type of
+L1100@P14: information
+L1101@P14: Electric vehicles
+L1102@P14: (EV)
+L1103@P14: Light means of
+L1104@P14: transport (LMT) Industrial
+L1105@P14: (5) for the
+L1106@P14: batteries in
+L1107@P14: scope of the
+L1108@P14: Annex
+L1109@P14: Annex
+L1110@P14: XIII 4 (a)
+L1111@P14: persons with
+L1112@P14: legitimate interest
+L1113@P14: (individual battery)
+L1114@P14: rechargeable
+L1115@P14: batteries
+L1116@P14: 56. Internal resistance increase
+L1117@P14: [%] N/A
+L1118@P14: BR
+L1119@P14: Annex
+L1120@P14: XIII 4 (a)
+L1121@P14: Restricted: Only to
+L1122@P14: persons with
+L1123@P14: legitimate interest
+L1124@P14: (individual battery)
+L1125@P14: Mandatory Mandatory
+L1126@P14: Only for
+L1127@P14: rechargeable
+L1128@P14: batteries
+L1129@P14: 57. Where applicable, energy
+L1130@P14: round trip efficiency [%]
+L1131@P14: BR Annex IV
+L1132@P14: (6) for the
+L1133@P14: batteries in
+L1134@P14: scope of the
+L1135@P14: Annex
+L1136@P14: BR
+L1137@P14: Annex
+L1138@P14: XIII 4 (a)
+L1139@P14: Restricted: Only to
+L1140@P14: persons with
+L1141@P14: legitimate interest
+L1142@P14: (individual battery)
+L1143@P14: If applicable If applicable
+L1144@P14: Only for
+L1145@P14: rechargeable
+L1146@P14: batteries, if
+L1147@P14: applicable
+L1148@P14: 58. Where applicable, energy
+L1149@P14: round trip efficiency fade [%] N/A
+L1150@P14: BR
+L1151@P14: Annex
+L1152@P14: XIII 4 (a)
+L1153@P14: Restricted: Only to
+L1154@P14: persons with
+L1155@P14: legitimate interest
+L1156@P14: (individual battery)
+L1157@P14: If applicable If applicable
+L1158@P14: Only for
+L1159@P14: rechargeable
+L1160@P14: batteries, if
+L1161@P14: applicable
+L1162@P14: 59.
+L1163@P14: The expected lifetime of the
+L1164@P14: battery under the reference
+L1165@P14: conditions for which it has
+L1166@P14: been designed, in terms of
+L1167@P14: cycles, except for non-cycle
+L1168@P14: applications [number]
+L1169@P14: BR Art
+L1170@P14: 3(1)(59) for
+L1171@P14: lifetime
+L1172@P14: BR
+L1173@P14: Annex
+L1174@P14: XIII 4 (a)
+L1175@P14: Restricted: Only to
+L1176@P14: persons with
+L1177@P14: legitimate interest
+L1178@P14: (individual battery)
+L1179@P14: Mandatory Mandatory
+L1180@P14: Only for
+L1181@P14: rechargeable
+L1182@P14: batteries and
+L1183@P14: except for noncycle applications
+L1184@P14: 60.
+L1185@P14: The expected lifetime of the
+L1186@P14: battery under the reference
+L1187@P14: conditions for which it has
+L1188@P14: been designed [years]
+L1189@P14: BR Art
+L1190@P14: 3(1)(59) for
+L1191@P14: lifetime
+L1192@P14: BR
+L1193@P14: Annex
+L1194@P14: XIII 4 (a)
+L1195@P14: Restricted: Only to
+L1196@P14: persons with
+L1197@P14: legitimate interest
+L1198@P14: (individual battery)
+L1199@P14: Mandatory Mandatory
+L1200@P14: Only for
+L1201@P14: rechargeable
+L1202@P14: batteries
+L1203@P14-15: 61. Information on the state of N/A BR Restricted: Only to Mandatory Not to be Not to be 16
+L1204@P15: Item
+L1205@P15: Data point name
+L1206@P15: (clarifications stated in
+L1207@P15: square brackets [])
+L1208@P15: As defined
+L1209@P15: in
+L1210@P15: Data
+L1211@P15: point
+L1212@P15: source
+L1213@P15: Type of
+L1214@P15: information
+L1215@P15: Electric vehicles
+L1216@P15: (EV)
+L1217@P15: Light means of
+L1218@P15: transport (LMT) Industrial
+L1219@P15: health of the battery pursuant
+L1220@P15: to Article 14: state of certified
+L1221@P15: energy (SOCE) [%]
+L1222@P15: Annex
+L1223@P15: XIII 4 (b)
+L1224@P15: persons with
+L1225@P15: legitimate interest
+L1226@P15: (individual battery)
+L1227@P15: filled/displayed filled/displayed
+L1228@P15: 62.
+L1229@P15: Information on the state of
+L1230@P15: health of the battery pursuant
+L1231@P15: to Article 14: remaining
+L1232@P15: capacity [unit Ah]
+L1233@P15: N/A
+L1234@P15: BR
+L1235@P15: Annex
+L1236@P15: XIII 4 (b)
+L1237@P15: Restricted: Only to
+L1238@P15: persons with
+L1239@P15: legitimate interest
+L1240@P15: (individual battery)
+L1241@P15: Not to be
+L1242@P15: filled/displayed Mandatory
+L1243@P15: Only for stationary
+L1244@P15: battery energy
+L1245@P15: storage systems
+L1246@P15: and if they have a
+L1247@P15: battery
+L1248@P15: management
+L1249@P15: system
+L1250@P15: 63.
+L1251@P15: Information on the state of
+L1252@P15: health of the battery pursuant
+L1253@P15: to Article 14: where possible,
+L1254@P15: the remaining power
+L1255@P15: capability [unit W]
+L1256@P15: N/A
+L1257@P15: BR
+L1258@P15: Annex
+L1259@P15: XIII 4 (b)
+L1260@P15: Restricted: Only to
+L1261@P15: persons with
+L1262@P15: legitimate interest
+L1263@P15: (individual battery)
+L1264@P15: Not to be
+L1265@P15: filled/displayed Mandatory
+L1266@P15: Only for stationary
+L1267@P15: battery energy
+L1268@P15: storage systems
+L1269@P15: and if they have a
+L1270@P15: battery
+L1271@P15: management
+L1272@P15: system
+L1273@P15: 64.
+L1274@P15: Information on the state of
+L1275@P15: health of the battery pursuant
+L1276@P15: to Article 14: where possible,
+L1277@P15: the remaining round-trip
+L1278@P15: efficiency [%]
+L1279@P15: N/A
+L1280@P15: BR
+L1281@P15: Annex
+L1282@P15: XIII 4 (b)
+L1283@P15: Restricted: Only to
+L1284@P15: persons with
+L1285@P15: legitimate interest
+L1286@P15: (individual battery)
+L1287@P15: Not to be
+L1288@P15: filled/displayed Mandatory
+L1289@P15: Only for stationary
+L1290@P15: battery energy
+L1291@P15: storage systems
+L1292@P15: and if they have a
+L1293@P15: battery
+L1294@P15: management
+L1295@P15: system
+L1296@P15: 65.
+L1297@P15: Information on the state of
+L1298@P15: health of the battery pursuant
+L1299@P15: to Article 14: where possible,
+L1300@P15: the evolution of selfdischarging rates
+L1301@P15: [timestamp, decrease % per
+L1302@P15: N/A
+L1303@P15: BR
+L1304@P15: Annex
+L1305@P15: XIII 4 (b)
+L1306@P15: Restricted: Only to
+L1307@P15: persons with
+L1308@P15: legitimate interest
+L1309@P15: (individual battery)
+L1310@P15: Not to be
+L1311@P15: filled/displayed Mandatory
+L1312@P15: Only for stationary
+L1313@P15: battery energy
+L1314@P15: storage systems
+L1315@P15: and if they have a
+L1316@P15: battery
+L1317@P15-16: management 17
+L1318@P16: Item
+L1319@P16: Data point name
+L1320@P16: (clarifications stated in
+L1321@P16: square brackets [])
+L1322@P16: As defined
+L1323@P16: in
+L1324@P16: Data
+L1325@P16: point
+L1326@P16: source
+L1327@P16: Type of
+L1328@P16: information
+L1329@P16: Electric vehicles
+L1330@P16: (EV)
+L1331@P16: Light means of
+L1332@P16: transport (LMT) Industrial
+L1333@P16: year] system
+L1334@P16: 66.
+L1335@P16: Information on the state of
+L1336@P16: health of the battery pursuant
+L1337@P16: to Article 14: where possible,
+L1338@P16: the ohmic resistance [unit Ω]
+L1339@P16: N/A
+L1340@P16: BR
+L1341@P16: Annex
+L1342@P16: XIII 4 (b)
+L1343@P16: Restricted: Only to
+L1344@P16: persons with
+L1345@P16: legitimate interest
+L1346@P16: (individual battery)
+L1347@P16: Not to be
+L1348@P16: filled/displayed Mandatory
+L1349@P16: Only for stationary
+L1350@P16: battery energy
+L1351@P16: storage systems
+L1352@P16: and if they have a
+L1353@P16: battery
+L1354@P16: management
+L1355@P16: system
+L1356@P16: 67.
+L1357@P16: Information on the status of
+L1358@P16: the battery, defined as
+L1359@P16: ‘original’, ‘repurposed’, ‘reused’, ‘remanufactured’ or
+L1360@P16: ‘waste’ [code list]
+L1361@P16: BR Art
+L1362@P16: 3(1)(32) for
+L1363@P16: “remanufact
+L1364@P16: uring” and
+L1365@P16: 3(2)(2)(a) for
+L1366@P16: “waste”
+L1367@P16: BR
+L1368@P16: Annex
+L1369@P16: XIII 4 (c)
+L1370@P16: Restricted: Only to
+L1371@P16: persons with
+L1372@P16: legitimate interest
+L1373@P16: (individual battery)
+L1374@P16: Mandatory Mandatory Mandatory
+L1375@P16: 68. The number of charging and
+L1376@P16: discharging cycles [number] N/A
+L1377@P16: BR
+L1378@P16: Annex
+L1379@P16: XIII 4 (d)
+L1380@P16: Restricted: Only to
+L1381@P16: persons with
+L1382@P16: legitimate interest
+L1383@P16: (individual battery)
+L1384@P16: Applicable as
+L1385@P16: soon as the
+L1386@P16: battery starts to
+L1387@P16: be used
+L1388@P16: Applicable as
+L1389@P16: soon as the
+L1390@P16: battery starts to
+L1391@P16: be used
+L1392@P16: Applicable as
+L1393@P16: soon as the
+L1394@P16: battery starts to
+L1395@P16: be used
+L1396@P16: 69. Negative events, such as
+L1397@P16: accidents [multiple free texts] N/A
+L1398@P16: BR
+L1399@P16: Annex
+L1400@P16: XIII 4 (d)
+L1401@P16: Restricted: Only to
+L1402@P16: persons with
+L1403@P16: legitimate interest
+L1404@P16: (individual battery)
+L1405@P16: Applicable as
+L1406@P16: soon as the
+L1407@P16: battery starts to
+L1408@P16: be used
+L1409@P16: Applicable as
+L1410@P16: soon as the
+L1411@P16: battery starts to
+L1412@P16: be used
+L1413@P16: Applicable as
+L1414@P16: soon as the
+L1415@P16: battery starts to
+L1416@P16: be used
+L1417@P16: 70.
+L1418@P16: Periodically recorded
+L1419@P16: information on the operating
+L1420@P16: environmental conditions,
+L1421@P16: including temperature [code
+L1422@P16: list, histogram, related units]
+L1423@P16: N/A
+L1424@P16: BR
+L1425@P16: Annex
+L1426@P16: XIII 4 (d)
+L1427@P16: Restricted: Only to
+L1428@P16: persons with
+L1429@P16: legitimate interest
+L1430@P16: (individual battery)
+L1431@P16: Applicable as
+L1432@P16: soon as the
+L1433@P16: battery starts to
+L1434@P16: be used
+L1435@P16: Applicable as
+L1436@P16: soon as the
+L1437@P16: battery starts to
+L1438@P16: be used
+L1439@P16: Applicable as
+L1440@P16: soon as the
+L1441@P16: battery starts to
+L1442@P16: be used
+L1443@P16-17: 71. Periodically recorded N/A BR Restricted: Only to Applicable as Applicable as Applicable as 18
+L1444@P17: Item
+L1445@P17: Data point name
+L1446@P17: (clarifications stated in
+L1447@P17: square brackets [])
+L1448@P17: As defined
+L1449@P17: in
+L1450@P17: Data
+L1451@P17: point
+L1452@P17: source
+L1453@P17: Type of
+L1454@P17: information
+L1455@P17: Electric vehicles
+L1456@P17: (EV)
+L1457@P17: Light means of
+L1458@P17: transport (LMT) Industrial
+L1459@P17: information on the state of
+L1460@P17: charge [histogram, %]
+L1461@P17: Annex
+L1462@P17: XIII 4 (d)
+L1463@P17: persons with
+L1464@P17: legitimate interest
+L1465@P17: (individual battery)
+L1466@P17: soon as the
+L1467@P17: battery starts to
+L1468@P17: be used
+L1469@P17: soon as the
+L1470@P17: battery starts to
+L1471@P17: be used
+L1472@P17: soon as the
+L1473@P17: battery starts to
+L1474@P17: be used
+L1475@P17: Remarks:
+L1476@P17: A) The dynamic dimension of items 51 – 60 is to reflect that the parameters may need to be updated where there is a status change of the battery, e.g.
+L1477@P17: repurposed or remanufactured.
+L1478@P17: B) Explanation remarks for column ‘type of information’:
+L1479@P17: 1. The information referred relates to the battery model, except when explicitly stated otherwise.
+L1480@P17: 2. Further clarifications on ‘persons with legitimate interest’ will be provided by the implementing regulation which will be adopted in line with the
+L1481@P17: empowerment set in the Batteries Regulation.
+L1482@P17: Electronically signed on 20/11/2026 15:48 (UTC+01) in accordance with Article 11 of Commission Decision (EU) 2021/2121

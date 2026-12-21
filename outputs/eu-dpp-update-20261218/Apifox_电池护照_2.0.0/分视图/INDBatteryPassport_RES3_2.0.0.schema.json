@@ -1,0 +1,428 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "title": "IND 工业电池护照 RES3 2.0.0",
+  "$comment": "Adapted from © European Union 2026, DPP Semantics 2.0.0, https://repository.product-passport.ec.europa.eu/semantics/README.md – https://creativecommons.org/licenses/by/4.0/",
+  "description": "IND 2.0.0，26 个顶层字段，2 个必填。含样例中的核心字段。锁定三层版本与顶层字段，补充词表和单位。改编自 © European Union 2026，CC BY 4.0。",
+  "properties": {
+    "digitalProductPassportId": {"type":"string","title":"电池护照唯一标识符","description":"CORE · 选填。护照本身的标识，与产品 UPI 分开维护。"},
+    "uniqueProductIdentifier": {
+      "type": "string",
+      "format": "uri",
+      "minLength": 8,
+      "pattern": "^[A-Za-z][A-Za-z0-9+.-]*:[^\\s]+$",
+      "title": "唯一产品标识符（UPI）",
+      "description": "CORE · 选填 · V5 #1。至少 8 个字符的 URI，不能含空格。可用 HTTPS 地址或 URN。",
+      "examples": ["https://www.example.org/1234545"]
+    },
+    "granularity": {
+      "type": "string",
+      "pattern": "^[Ii][Tt][Ee][Mm]$",
+      "title": "护照粒度",
+      "description": "CORE · 选填。单件级，建议使用 item。兼容官方 EV 样例中的 Item。",
+      "examples": ["item"]
+    },
+    "dppStatus": {
+      "type": "string",
+      "enum": ["validStatus","invalidStatus"],
+      "title": "电池护照状态",
+      "description": "CORE · 选填。validStatus 表示有效，invalidStatus 表示无效。",
+      "examples": ["validStatus"]
+    },
+    "lastUpdated": {
+      "type": "string",
+      "format": "date-time",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(\\.\\d+)?(Z|[+-]\\d{2}:\\d{2})$",
+      "title": "最后更新时间",
+      "description": "CORE · 选填。使用带时区的日期时间，如 2026-12-18T10:30:00+01:00。",
+      "examples": ["2025-08-22T03:12:00Z"]
+    },
+    "contentSpecificationIds": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "format": "uri",
+        "enum": [
+          "https://repository.product-passport.ec.europa.eu/semantics/core/2.0.0",
+          "https://repository.product-passport.ec.europa.eu/semantics/products/batteries/2.0.0",
+          "https://repository.product-passport.ec.europa.eu/semantics/products/batteries/subgroups/ind/2.0.0"
+        ],
+        "title": "规范 URI",
+        "description": "核心、电池和子类的规范地址各出现一次。"
+      },
+      "minItems": 3,
+      "maxItems": 3,
+      "examples": [
+        [
+          "https://repository.product-passport.ec.europa.eu/semantics/core/2.0.0",
+          "https://repository.product-passport.ec.europa.eu/semantics/products/batteries/2.0.0",
+          "https://repository.product-passport.ec.europa.eu/semantics/products/batteries/subgroups/ind/2.0.0"
+        ]
+      ],
+      "title": "内容规范标识列表",
+      "description": "CORE · 语义必填。由 SHACL 补充必填。核心、电池、当前子类的 2.0.0 规范 URI 各一条，顺序不限。"
+    },
+    "ratedCapacity": {
+      "type": "object",
+      "properties": {
+        "unit": {
+          "type": "string",
+          "minLength": 1,
+          "enum": ["ampereHour","milliampereHour"],
+          "title": "计量单位",
+          "description": "必填。ampereHour（安时） / milliampereHour（毫安时）。"
+        },
+        "value": {"type":"number","title":"数值","description":"必填。使用 JSON 数字，单位另填。"}
+      },
+      "required": ["unit","value"],
+      "additionalProperties": false,
+      "title": "额定容量",
+      "description": "RES3 · 选填 · V5 #51。可充电工业电池适用。单位为 ampereHour（安时） / milliampereHour（毫安时）。"
+    },
+    "capacityFade": {
+      "type": "object",
+      "properties": {
+        "unit": {"type":"string","minLength":1,"enum":["percent"],"title":"计量单位","description":"必填。percent（百分比）。"},
+        "value": {"type":"number","title":"数值","description":"必填。使用 JSON 数字，单位另填。"}
+      },
+      "required": ["unit","value"],
+      "additionalProperties": false,
+      "title": "容量衰减率",
+      "description": "RES3 · 选填 · V5 #52。可充电工业电池适用。单位为 percent（百分比）。"
+    },
+    "powerCapability": {
+      "type": "object",
+      "properties": {
+        "unit": {"type":"string","minLength":1,"enum":["watt"],"title":"计量单位","description":"必填。watt（瓦）。"},
+        "value": {"type":"number","title":"数值","description":"必填。使用 JSON 数字，单位另填。"}
+      },
+      "required": ["unit","value"],
+      "additionalProperties": false,
+      "title": "功率能力",
+      "description": "RES3 · 选填 · V5 #53。可充电工业电池适用。单位为 watt（瓦）。"
+    },
+    "powerFade": {
+      "type": "object",
+      "properties": {
+        "unit": {"type":"string","minLength":1,"enum":["percent"],"title":"计量单位","description":"必填。percent（百分比）。"},
+        "value": {"type":"number","title":"数值","description":"必填。使用 JSON 数字，单位另填。"}
+      },
+      "required": ["unit","value"],
+      "additionalProperties": false,
+      "title": "功率衰减率",
+      "description": "RES3 · 选填 · V5 #54。可充电工业电池适用。单位为 percent（百分比）。"
+    },
+    "internalResistance": {
+      "type": "object",
+      "properties": {
+        "unit": {"type":"string","minLength":1,"enum":["ohm"],"title":"计量单位","description":"必填。ohm（欧姆）。"},
+        "value": {"type":"number","title":"数值","description":"必填。使用 JSON 数字，单位另填。"}
+      },
+      "required": ["unit","value"],
+      "additionalProperties": false,
+      "title": "内阻",
+      "description": "RES3 · 选填 · V5 #55。可充电工业电池适用。单位为 ohm（欧姆）。"
+    },
+    "internalResistanceIncrease": {
+      "type": "object",
+      "properties": {
+        "unit": {"type":"string","minLength":1,"enum":["percent"],"title":"计量单位","description":"必填。percent（百分比）。"},
+        "value": {"type":"number","title":"数值","description":"必填。使用 JSON 数字，单位另填。"}
+      },
+      "required": ["unit","value"],
+      "additionalProperties": false,
+      "title": "内阻增长率",
+      "description": "RES3 · 选填 · V5 #56。可充电工业电池适用。单位为 percent（百分比）。"
+    },
+    "roundTripEnergyEfficiency": {
+      "type": "object",
+      "properties": {
+        "unit": {"type":"string","minLength":1,"enum":["percent"],"title":"计量单位","description":"必填。percent（百分比）。"},
+        "value": {"type":"number","title":"数值","description":"必填。使用 JSON 数字，单位另填。"}
+      },
+      "required": ["unit","value"],
+      "additionalProperties": false,
+      "title": "往返能效",
+      "description": "RES3 · 选填 · V5 #57。可充电工业电池在适用时填写。单位为 percent（百分比）。"
+    },
+    "roundTripEnergyEfficiencyFade": {
+      "type": "object",
+      "properties": {
+        "unit": {"type":"string","minLength":1,"enum":["percent"],"title":"计量单位","description":"必填。percent（百分比）。"},
+        "value": {"type":"number","title":"数值","description":"必填。使用 JSON 数字，单位另填。"}
+      },
+      "required": ["unit","value"],
+      "additionalProperties": false,
+      "title": "往返能效衰减率",
+      "description": "RES3 · 选填 · V5 #58。可充电工业电池在适用时填写。单位为 percent（百分比）。"
+    },
+    "expectedLifetimeCyclesRest": {
+      "type": "integer",
+      "minimum": 1,
+      "title": "参考条件下预期寿命（循环次数）",
+      "description": "RES3 · 选填 · V5 #59。适用于可充电且用于循环应用的工业电池。按参考条件填报，至少 1 次。"
+    },
+    "expectedLifetimeYears": {
+      "type": "object",
+      "properties": {
+        "unit": {"type":"string","minLength":1,"enum":["year"],"title":"计量单位","description":"必填。year（年）。"},
+        "value": {"type":"number","exclusiveMinimum":0,"title":"数值","description":"必填。必须大于 0，可有小数。"}
+      },
+      "required": ["unit","value"],
+      "additionalProperties": false,
+      "title": "预期使用寿命（年）",
+      "description": "RES3 · 选填 · V5 #60。可充电工业电池适用。以年为单位，数值必须大于 0，允许小数。单位为 year（年）。",
+      "examples": [{"value":3,"unit":"year"}]
+    },
+    "remainingCapacity": {
+      "type": "object",
+      "properties": {
+        "unit": {
+          "type": "string",
+          "minLength": 1,
+          "enum": ["ampereHour","milliampereHour"],
+          "title": "计量单位",
+          "description": "必填。ampereHour（安时） / milliampereHour（毫安时）。"
+        },
+        "value": {"type":"number","title":"数值","description":"必填。使用 JSON 数字，单位另填。"}
+      },
+      "required": ["unit","value"],
+      "additionalProperties": false,
+      "title": "剩余容量",
+      "description": "RES3 · 选填 · V5 #62。配备 BMS 的固定式储能工业电池适用。新电池可暂缺。单位为 ampereHour（安时） / milliampereHour（毫安时）。"
+    },
+    "remainingPowerCapability": {
+      "type": "object",
+      "properties": {
+        "unit": {"type":"string","minLength":1,"enum":["watt"],"title":"计量单位","description":"必填。watt（瓦）。"},
+        "value": {"type":"number","title":"数值","description":"必填。使用 JSON 数字，单位另填。"}
+      },
+      "required": ["unit","value"],
+      "additionalProperties": false,
+      "title": "剩余功率能力",
+      "description": "RES3 · 选填 · V5 #63。配备 BMS 的固定式储能工业电池适用。新电池或无法提供时可暂缺。单位为 watt（瓦）。"
+    },
+    "remainingRoundTripEfficiency": {
+      "type": "object",
+      "properties": {
+        "unit": {"type":"string","minLength":1,"enum":["percent"],"title":"计量单位","description":"必填。percent（百分比）。"},
+        "value": {"type":"number","title":"数值","description":"必填。使用 JSON 数字，单位另填。"}
+      },
+      "required": ["unit","value"],
+      "additionalProperties": false,
+      "title": "剩余往返能效",
+      "description": "RES3 · 选填 · V5 #64。配备 BMS 的固定式储能工业电池适用。新电池或无法提供时可暂缺。单位为 percent（百分比）。"
+    },
+    "selfDischargingRate": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "properties": {
+          "value": {"type":"number","title":"数值","description":"必填。使用 JSON 数字，单位另填。"},
+          "unit": {"type":"string","minLength":1,"enum":["percentPerYear"],"title":"计量单位","description":"必填。percentPerYear（每年百分比）。"},
+          "recordedTime": {
+            "type": "string",
+            "format": "date-time",
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(\\.\\d+)?(Z|[+-]\\d{2}:\\d{2})$",
+            "title": "记录时间",
+            "description": "必填。带时区的时间戳，如 2026-03-01T00:00:00Z。"
+          }
+        },
+        "required": ["value","unit","recordedTime"],
+        "additionalProperties": false,
+        "title": "自放电率记录"
+      },
+      "title": "自放电率记录",
+      "description": "RES3 · 选填 · V5 #65。配备 BMS 的固定式储能工业电池适用。新电池或无法提供时可暂缺。每条记录需带时间。单位为 percentPerYear（每年百分比）。"
+    },
+    "ohmicResistance": {
+      "type": "object",
+      "properties": {
+        "unit": {"type":"string","minLength":1,"enum":["ohm"],"title":"计量单位","description":"必填。ohm（欧姆）。"},
+        "value": {"type":"number","title":"数值","description":"必填。使用 JSON 数字，单位另填。"}
+      },
+      "required": ["unit","value"],
+      "additionalProperties": false,
+      "title": "欧姆电阻",
+      "description": "RES3 · 选填 · V5 #66。配备 BMS 的固定式储能工业电池适用。新电池或无法提供时可暂缺。单位为 ohm（欧姆）。"
+    },
+    "batteryStatus": {
+      "type": "string",
+      "minLength": 1,
+      "enum": ["original","reused","repurposed","remanufactured","waste"],
+      "title": "电池状态",
+      "description": "RES3 · 必填 · V5 #67。按实际生命周期阶段填报，如原始状态 original。",
+      "examples": ["original"]
+    },
+    "numberOfChargingAndDischargingCycles": {
+      "type": "integer",
+      "minimum": 0,
+      "title": "充放电循环次数",
+      "description": "RES3 · 选填 · V5 #68。启用后应填。累计充放电循环次数，使用非负整数。",
+      "examples": [42]
+    },
+    "negativeEvents": {
+      "type": "object",
+      "minProperties": 1,
+      "propertyNames": {"pattern":"^[A-Za-z]{2}-[A-Za-z]{2}$"},
+      "additionalProperties": {"type":"string","title":"本地化文本","description":"每个语言标签对应一段文本。"},
+      "title": "负面事件（含事故）",
+      "description": "RES3 · 选填 · V5 #69。新电池可暂缺，开始使用后应填。用语言标签作键，如 {\"en-GB\":\"text\"}，可提供多种语言。",
+      "examples": [{"en-IE":"None recorded","es-ES":"Ninguno registro"}]
+    },
+    "environmentalConditionHistogramSet": {
+      "type": "object",
+      "properties": {
+        "environmentalConditionHistogram": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "properties": {
+              "binRangeUnit": {
+                "type": "string",
+                "minLength": 1,
+                "enum": [
+                  "kilogram",
+                  "gram",
+                  "ampereHour",
+                  "milliampereHour",
+                  "percent",
+                  "volt",
+                  "degreeCelsius",
+                  "watt",
+                  "ohm",
+                  "reciprocalHour",
+                  "hour",
+                  "percentPerYear",
+                  "month",
+                  "year"
+                ],
+                "title": "区间单位",
+                "description": "必填。示例用 degreeCelsius。"
+              },
+              "binValueUnit": {
+                "type": "string",
+                "minLength": 1,
+                "enum": [
+                  "kilogram",
+                  "gram",
+                  "ampereHour",
+                  "milliampereHour",
+                  "percent",
+                  "volt",
+                  "degreeCelsius",
+                  "watt",
+                  "ohm",
+                  "reciprocalHour",
+                  "hour",
+                  "percentPerYear",
+                  "month",
+                  "year"
+                ],
+                "title": "分箱统计单位",
+                "description": "必填。示例用 hour（小时）。"
+              },
+              "bin": {
+                "type": "array",
+                "minItems": 1,
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "lowerBound": {"type":"number","title":"下界","description":"必填。分箱或适用范围的下界。"},
+                    "upperBound": {"type":"number","title":"上界","description":"必填。分箱或适用范围的上界。"},
+                    "binValue": {"type":"number","minimum":0,"title":"分箱统计值","description":"必填。数值不得小于 0。"}
+                  },
+                  "required": ["lowerBound","upperBound","binValue"],
+                  "title": "分箱记录"
+                },
+                "title": "分箱明细",
+                "description": "必填。至少一条分箱记录。"
+              },
+              "observedCharacteristic": {"type":"string","minLength":1,"enum":["temperature"],"title":"观测特性","description":"必填。按当前词表使用 temperature（温度）。"}
+            },
+            "required": ["binRangeUnit","binValueUnit","bin","observedCharacteristic"],
+            "title": "环境直方图"
+          },
+          "title": "环境条件直方图",
+          "description": "必填。至少一个直方图。"
+        }
+      },
+      "required": ["environmentalConditionHistogram"],
+      "title": "环境条件直方图组",
+      "description": "RES3 · 选填 · V5 #70。启用后应填。包含一个或多个环境条件直方图。"
+    },
+    "stateOfChargeHistogram": {
+      "type": "object",
+      "properties": {
+        "binRangeUnit": {
+          "type": "string",
+          "minLength": 1,
+          "enum": [
+            "kilogram",
+            "gram",
+            "ampereHour",
+            "milliampereHour",
+            "percent",
+            "volt",
+            "degreeCelsius",
+            "watt",
+            "ohm",
+            "reciprocalHour",
+            "hour",
+            "percentPerYear",
+            "month",
+            "year"
+          ],
+          "title": "区间单位",
+          "description": "必填。示例用 percent。"
+        },
+        "binValueUnit": {
+          "type": "string",
+          "minLength": 1,
+          "enum": [
+            "kilogram",
+            "gram",
+            "ampereHour",
+            "milliampereHour",
+            "percent",
+            "volt",
+            "degreeCelsius",
+            "watt",
+            "ohm",
+            "reciprocalHour",
+            "hour",
+            "percentPerYear",
+            "month",
+            "year"
+          ],
+          "title": "分箱统计单位",
+          "description": "必填。示例用 hour（小时）。"
+        },
+        "bin": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "properties": {
+              "lowerBound": {"type":"number","title":"下界","description":"必填。分箱或适用范围的下界。"},
+              "upperBound": {"type":"number","title":"上界","description":"必填。分箱或适用范围的上界。"},
+              "binValue": {"type":"number","minimum":0,"title":"分箱统计值","description":"必填。数值不得小于 0。"}
+            },
+            "required": ["lowerBound","upperBound","binValue"],
+            "title": "分箱记录"
+          },
+          "title": "分箱明细",
+          "description": "必填。至少一条分箱记录。"
+        }
+      },
+      "required": ["binRangeUnit","binValueUnit","bin"],
+      "title": "荷电状态直方图",
+      "description": "RES3 · 选填 · V5 #71。启用后应填。使用单个直方图对象，bin 为分箱数组。"
+    }
+  },
+  "required": ["contentSpecificationIds","batteryStatus"],
+  "additionalProperties": false
+}

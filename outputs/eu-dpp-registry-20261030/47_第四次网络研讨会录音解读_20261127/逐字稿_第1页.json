@@ -1,0 +1,3830 @@
+{
+  "dingOpenErrcode": 0,
+  "errorMsg": "ok",
+  "result": {
+    "hasNext": true,
+    "nextToken": "1795702699095999_1749260",
+    "paragraphList": [
+      {
+        "endTime": 17040,
+        "gmtCreate": 1795702697838,
+        "gmtModified": 1795702697838,
+        "nickName": "发言人 1",
+        "paragraph": "have today. So whilst we get that up and running for you, welcome back everybody and thank you for your continued interest in this series of webinars that is being brought to you by the full team behind the digital product passport. So this is webinar4.",
+        "paragraphId": 1795702697842000,
+        "recordId": 205515002,
+        "sentenceList": [
+          {
+            "endTime": 640,
+            "sentence": "have today.",
+            "startTime": 200,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 15360,
+            "sentence": " So whilst we get that up and running for you, welcome back everybody and thank you for your continued interest in this series of webinars that is being brought to you by the full team behind the digital product passport.",
+            "startTime": 760,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 17040,
+            "sentence": " So this is webinar4.",
+            "startTime": 15600,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 1"
+        },
+        "startTime": 200,
+        "unionId": "GfgkiSPvOKn8iE"
+      },
+      {
+        "endTime": 32100,
+        "gmtCreate": 1795702697849,
+        "gmtModified": 1795702697849,
+        "nickName": "发言人 1",
+        "paragraph": "and we are very happy that you have joined us here today. So if we can go to the next slide, please. So for those of you that don't remember me or don't recognize me, so I'm Megan.",
+        "paragraphId": 1795702697852000,
+        "recordId": 205515002,
+        "sentenceList": [
+          {
+            "endTime": 22360,
+            "sentence": "and we are very happy that you have joined us here today.",
+            "startTime": 18280,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 26480,
+            "sentence": " So if we can go to the next slide, please. ",
+            "startTime": 22480,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 32100,
+            "sentence": "So for those of you that don't remember me or don't recognize me, so I'm Megan.",
+            "startTime": 28380,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 1"
+        },
+        "startTime": 18280,
+        "unionId": "GfgkiSPvOKn8iE"
+      },
+      {
+        "endTime": 51300,
+        "gmtCreate": 1795702697859,
+        "gmtModified": 1795702697859,
+        "nickName": "发言人 1",
+        "paragraph": " I am your moderator for today and I'm really happy to introduce all of the DPP team that will be giving you the expert presentations and answering your questions. Before we dive into that, a couple of welcome and housekeeping rules. So your microphones are muted by default.",
+        "paragraphId": 1795702697862000,
+        "recordId": 205515002,
+        "sentenceList": [
+          {
+            "endTime": 42620,
+            "sentence": " I am your moderator for today and I'm really happy to introduce all of the DPP team that will be giving you the expert presentations and answering your questions.",
+            "startTime": 32180,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 47500,
+            "sentence": " Before we dive into that, a couple of welcome and housekeeping rules.",
+            "startTime": 43100,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 51300,
+            "sentence": " So your microphones are muted by default.",
+            "startTime": 47660,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 1"
+        },
+        "startTime": 32180,
+        "unionId": "GfgkiSPvOKn8iE"
+      },
+      {
+        "endTime": 63960,
+        "gmtCreate": 1795702697886,
+        "gmtModified": 1795702697886,
+        "nickName": "发言人 1",
+        "paragraph": " So please remain on mute unless you are invited to speak and this will happen during the QA sessions. Speaking of the QA and asking. Questions, you have two opportunities where you will be able to ask questions.",
+        "paragraphId": 1795702697945000,
+        "recordId": 205515002,
+        "sentenceList": [
+          {
+            "endTime": 57820,
+            "sentence": " So please remain on mute unless you are invited to speak and this will happen during the QA sessions. ",
+            "startTime": 51700,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 59950,
+            "sentence": "Speaking of the QA and asking. ",
+            "startTime": 58390,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 63960,
+            "sentence": "Questions, you have two opportunities where you will be able to ask questions.",
+            "startTime": 60080,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 1"
+        },
+        "startTime": 51700,
+        "unionId": "GfgkiSPvOKn8iE"
+      },
+      {
+        "endTime": 85280,
+        "gmtCreate": 1795702697959,
+        "gmtModified": 1795702697959,
+        "nickName": "发言人 1",
+        "paragraph": " So one after the first presentation that will be given and the second in a larger, more general QA format. In terms of asking questions, you have two options. The first one, for those of you that are here in the webinar with us, you can raise your hand and this will be an opportunity for you to ask your question directly.",
+        "paragraphId": 1795702697963000,
+        "recordId": 205515002,
+        "sentenceList": [
+          {
+            "endTime": 72800,
+            "sentence": " So one after the first presentation that will be given and the second in a larger, more general QA format.",
+            "startTime": 64080,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 75960,
+            "sentence": " In terms of asking questions, you have two options.",
+            "startTime": 73120,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 85280,
+            "sentence": " The first one, for those of you that are here in the webinar with us, you can raise your hand and this will be an opportunity for you to ask your question directly.",
+            "startTime": 76080,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 1"
+        },
+        "startTime": 64080,
+        "unionId": "GfgkiSPvOKn8iE"
+      },
+      {
+        "endTime": 103560,
+        "gmtCreate": 1795702697971,
+        "gmtModified": 1795702697971,
+        "nickName": "发言人 1",
+        "paragraph": " I will invite you to speak, unmute your microphone, and you can ask the speakers directly. The other option is the slider, which should have appeared for you now. And for those of you that are also joining us via the web streaming, you can scan the QR code that was available for that Slido in order to ask your questions there.",
+        "paragraphId": 1795702697976000,
+        "recordId": 205515002,
+        "sentenceList": [
+          {
+            "endTime": 89680,
+            "sentence": " I will invite you to speak, unmute your microphone, and you can ask the speakers directly.",
+            "startTime": 85360,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 93680,
+            "sentence": " The other option is the slider, which should have appeared for you now. ",
+            "startTime": 90000,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 103560,
+            "sentence": "And for those of you that are also joining us via the web streaming, you can scan the QR code that was available for that Slido in order to ask your questions there.",
+            "startTime": 94560,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 1"
+        },
+        "startTime": 85360,
+        "unionId": "GfgkiSPvOKn8iE"
+      },
+      {
+        "endTime": 121600,
+        "gmtCreate": 1795702697982,
+        "gmtModified": 1795702697982,
+        "nickName": "发言人 1",
+        "paragraph": " My colleagues will also be dropping the. the link to the slido in the chat for you so that there you go so you can use that to submit your questions please do not use the chat as there is a lot of activity there and we risk. Losing your question.",
+        "paragraphId": 1795702697985000,
+        "recordId": 205515002,
+        "sentenceList": [
+          {
+            "endTime": 107040,
+            "sentence": " My colleagues will also be dropping the. ",
+            "startTime": 103840,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 119980,
+            "sentence": "the link to the slido in the chat for you so that there you go so you can use that to submit your questions please do not use the chat as there is a lot of activity there and we risk. ",
+            "startTime": 108190,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 121600,
+            "sentence": "Losing your question.",
+            "startTime": 120240,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 1"
+        },
+        "startTime": 103840,
+        "unionId": "GfgkiSPvOKn8iE"
+      },
+      {
+        "endTime": 144480,
+        "gmtCreate": 1795702697993,
+        "gmtModified": 1795702697993,
+        "nickName": "发言人 1",
+        "paragraph": " Finally, please note that the session is recorded. So by joining you agree to the recording and the use of your voice as your cameras are off for documentation purposes. So please just note that. So without further ado, I think we can get into the main content of the session. So if we can go to the next slide, please. ",
+        "paragraphId": 1795702697998000,
+        "recordId": 205515002,
+        "sentenceList": [
+          {
+            "endTime": 125680,
+            "sentence": " Finally, please note that the session is recorded.",
+            "startTime": 122360,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 133800,
+            "sentence": " So by joining you agree to the recording and the use of your voice as your cameras are off for documentation purposes.",
+            "startTime": 125800,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 136040,
+            "sentence": " So please just note that.",
+            "startTime": 133880,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 142000,
+            "sentence": " So without further ado, I think we can get into the main content of the session.",
+            "startTime": 136560,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 144480,
+            "sentence": " So if we can go to the next slide, please. ",
+            "startTime": 142200,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 1"
+        },
+        "startTime": 122360,
+        "unionId": "GfgkiSPvOKn8iE"
+      },
+      {
+        "endTime": 163750,
+        "gmtCreate": 1795702698012,
+        "gmtModified": 1795702698012,
+        "nickName": "发言人 1",
+        "paragraph": "that we have the little reminder on the slider q and a, so the3 ways to access the qr code, the link and also via webex, so if we can go to the next slide. Brief overview of the agenda. So i will briefly be handing over to steph kajumaliva, who will be opening the session today.",
+        "paragraphId": 1795702698015000,
+        "recordId": 205515002,
+        "sentenceList": [
+          {
+            "endTime": 156300,
+            "sentence": "that we have the little reminder on the slider q and a, so the3 ways to access the qr code, the link and also via webex, so if we can go to the next slide. ",
+            "startTime": 146460,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 158990,
+            "sentence": "Brief overview of the agenda.",
+            "startTime": 157790,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 163750,
+            "sentence": " So i will briefly be handing over to steph kajumaliva, who will be opening the session today.",
+            "startTime": 159070,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 1"
+        },
+        "startTime": 146460,
+        "unionId": "GfgkiSPvOKn8iE"
+      },
+      {
+        "endTime": 183880,
+        "gmtCreate": 1795702698024,
+        "gmtModified": 1795702698024,
+        "nickName": "发言人 1",
+        "paragraph": " And then we will go through two expert presentations, and you will also have your favorite part of the session, which is the live qa before we hand back over to steph for the conclusions and the wrap up. Just a reminder, as i am already seeing. A question in the chat, please do submit those via the Slido.",
+        "paragraphId": 1795702698027000,
+        "recordId": 205515002,
+        "sentenceList": [
+          {
+            "endTime": 177750,
+            "sentence": " And then we will go through two expert presentations, and you will also have your favorite part of the session, which is the live qa before we hand back over to steph for the conclusions and the wrap up.",
+            "startTime": 164070,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 179950,
+            "sentence": " Just a reminder, as i am already seeing. ",
+            "startTime": 178150,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 183880,
+            "sentence": "A question in the chat, please do submit those via the Slido.",
+            "startTime": 180320,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 1"
+        },
+        "startTime": 164070,
+        "unionId": "GfgkiSPvOKn8iE"
+      },
+      {
+        "endTime": 202460,
+        "gmtCreate": 1795702698036,
+        "gmtModified": 1795702698036,
+        "nickName": "发言人 1",
+        "paragraph": " Otherwise, we risk losing your questions in the chat. So please use the Slido to submit those questions. All right, we can move to the next slide then. and i'm very happy to hand over to stefka who will introduce today's session for you stefka the floor is yours. ",
+        "paragraphId": 1795702698041000,
+        "recordId": 205515002,
+        "sentenceList": [
+          {
+            "endTime": 186800,
+            "sentence": " Otherwise, we risk losing your questions in the chat.",
+            "startTime": 184040,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 189640,
+            "sentence": " So please use the Slido to submit those questions.",
+            "startTime": 186880,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 192880,
+            "sentence": " All right, we can move to the next slide then. ",
+            "startTime": 190320,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 202460,
+            "sentence": "and i'm very happy to hand over to stefka who will introduce today's session for you stefka the floor is yours. ",
+            "startTime": 194860,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 1"
+        },
+        "startTime": 184040,
+        "unionId": "GfgkiSPvOKn8iE"
+      },
+      {
+        "endTime": 219860,
+        "gmtCreate": 1795702698048,
+        "gmtModified": 1795702698048,
+        "nickName": "发言人 2",
+        "paragraph": " thank you thank you and thank you everyone for joining us again and following with us the fourth webinar on the digital product passport with a special focus on batteries. Um, just a sort, a short one liner. Indeed, this is the core in our.",
+        "paragraphId": 1795702698051000,
+        "recordId": 205515002,
+        "sentenceList": [
+          {
+            "endTime": 214080,
+            "sentence": " thank you thank you and thank you everyone for joining us again and following with us the fourth webinar on the digital product passport with a special focus on batteries. ",
+            "startTime": 202460,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 218180,
+            "sentence": "Um, just a sort, a short one liner.",
+            "startTime": 214580,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 219860,
+            "sentence": " Indeed, this is the core in our.",
+            "startTime": 218340,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 2"
+        },
+        "startTime": 202460,
+        "unionId": "GfgkiSPvOKn8iE"
+      },
+      {
+        "endTime": 237380,
+        "gmtCreate": 1795702698058,
+        "gmtModified": 1795702698058,
+        "nickName": "发言人 2",
+        "paragraph": " So I'll just briefly mention what happens as our last webinar. And the main milestone here is that we have published the DPP registry specifications and the interconnection requirements on30th of October. And we have already received feedback from stakeholders about these specifications.",
+        "paragraphId": 1795702698062000,
+        "recordId": 205515002,
+        "sentenceList": [
+          {
+            "endTime": 223380,
+            "sentence": " So I'll just briefly mention what happens as our last webinar.",
+            "startTime": 219940,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 232500,
+            "sentence": " And the main milestone here is that we have published the DPP registry specifications and the interconnection requirements on30th of October.",
+            "startTime": 223820,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 237380,
+            "sentence": " And we have already received feedback from stakeholders about these specifications.",
+            "startTime": 233020,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 2"
+        },
+        "startTime": 219940,
+        "unionId": "GfgkiSPvOKn8iE"
+      },
+      {
+        "endTime": 256200,
+        "gmtCreate": 1795702698067,
+        "gmtModified": 1795702698067,
+        "nickName": "发言人 2",
+        "paragraph": " So we analyzing those and looking them. mostly with the joint technical committee24 who helped us develop the digital product passport standards. so we're addressing any potential challenges that may have arisen and finding appropriate ways to address them.",
+        "paragraphId": 1795702698071000,
+        "recordId": 205515002,
+        "sentenceList": [
+          {
+            "endTime": 239980,
+            "sentence": " So we analyzing those and looking them. ",
+            "startTime": 237780,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 247080,
+            "sentence": "mostly with the joint technical committee24 who helped us develop the digital product passport standards.",
+            "startTime": 240120,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 256200,
+            "sentence": " so we're addressing any potential challenges that may have arisen and finding appropriate ways to address them.",
+            "startTime": 247440,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 2"
+        },
+        "startTime": 237780,
+        "unionId": "GfgkiSPvOKn8iE"
+      },
+      {
+        "endTime": 288950,
+        "gmtCreate": 1795702698078,
+        "gmtModified": 1795702698078,
+        "nickName": "发言人 2",
+        "paragraph": " again, here a big thank you to all the experts. It have worked on the standards for the tremendous effort that they have done and for very rapid delivery that they have done this standards. That said, it's a new system digital product, passports decentralized with dpp at the center as well as the registry, which makes it an important part for the enforcement that we are looking forward to. ",
+        "paragraphId": 1795702698082000,
+        "recordId": 205515002,
+        "sentenceList": [
+          {
+            "endTime": 260490,
+            "sentence": " again, here a big thank you to all the experts. ",
+            "startTime": 256480,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 269670,
+            "sentence": "It have worked on the standards for the tremendous effort that they have done and for very rapid delivery that they have done this standards.",
+            "startTime": 260830,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 288950,
+            "sentence": " That said, it's a new system digital product, passports decentralized with dpp at the center as well as the registry, which makes it an important part for the enforcement that we are looking forward to. ",
+            "startTime": 270150,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 2"
+        },
+        "startTime": 256480,
+        "unionId": "GfgkiSPvOKn8iE"
+      },
+      {
+        "endTime": 299960,
+        "gmtCreate": 1795702698089,
+        "gmtModified": 1795702698089,
+        "nickName": "发言人 2",
+        "paragraph": "Go for it. So we are all part of it and that's why we're here. We're here to explain how system works, what's new and how best to reach the deadline for the batteries. ",
+        "paragraphId": 1795702698092000,
+        "recordId": 205515002,
+        "sentenceList": [
+          {
+            "endTime": 290120,
+            "sentence": "Go for it.",
+            "startTime": 289480,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 294080,
+            "sentence": " So we are all part of it and that's why we're here.",
+            "startTime": 290560,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 299960,
+            "sentence": " We're here to explain how system works, what's new and how best to reach the deadline for the batteries. ",
+            "startTime": 294200,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 2"
+        },
+        "startTime": 289480,
+        "unionId": "GfgkiSPvOKn8iE"
+      },
+      {
+        "endTime": 327320,
+        "gmtCreate": 1795702698100,
+        "gmtModified": 1795702698100,
+        "nickName": "发言人 2",
+        "paragraph": "that's coming up in February. Just to remind here, there is a newly launched website with legal and technical information that we have already mentioned last month. There's a testing environment for the registry that went live in July, held desk, which is available to raise your questions for the registry.",
+        "paragraphId": 1795702698105000,
+        "recordId": 205515002,
+        "sentenceList": [
+          {
+            "endTime": 301960,
+            "sentence": "that's coming up in February.",
+            "startTime": 300080,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 314960,
+            "sentence": " Just to remind here, there is a newly launched website with legal and technical information that we have already mentioned last month.",
+            "startTime": 302480,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 327320,
+            "sentence": " There's a testing environment for the registry that went live in July, held desk, which is available to raise your questions for the registry.",
+            "startTime": 315320,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 2"
+        },
+        "startTime": 300080,
+        "unionId": "GfgkiSPvOKn8iE"
+      },
+      {
+        "endTime": 347560,
+        "gmtCreate": 1795702698112,
+        "gmtModified": 1795702698112,
+        "nickName": "发言人 2",
+        "paragraph": " But as well, there are series of these series of webinars and the recordings of which you can find online. Plus other outreach and communication activities that we're preparing to make sure that industry and all stakeholders interested in digital product passports. Is well prepared and aware of what is coming ahead.",
+        "paragraphId": 1795702698116000,
+        "recordId": 205515002,
+        "sentenceList": [
+          {
+            "endTime": 334320,
+            "sentence": " But as well, there are series of these series of webinars and the recordings of which you can find online. ",
+            "startTime": 327720,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 343720,
+            "sentence": "Plus other outreach and communication activities that we're preparing to make sure that industry and all stakeholders interested in digital product passports. ",
+            "startTime": 334760,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 347560,
+            "sentence": "Is well prepared and aware of what is coming ahead.",
+            "startTime": 344600,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 2"
+        },
+        "startTime": 327720,
+        "unionId": "GfgkiSPvOKn8iE"
+      },
+      {
+        "endTime": 364470,
+        "gmtCreate": 1795702698123,
+        "gmtModified": 1795702698123,
+        "nickName": "发言人 2",
+        "paragraph": " So with that, I would like you to, I mean, I like to ask you to make the best of this webinar and engage with us, pose your questions. So we. Shall we address them the best way possible? Thank you very much. ",
+        "paragraphId": 1795702698127000,
+        "recordId": 205515002,
+        "sentenceList": [
+          {
+            "endTime": 358760,
+            "sentence": " So with that, I would like you to, I mean, I like to ask you to make the best of this webinar and engage with us, pose your questions.",
+            "startTime": 348840,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 359980,
+            "sentence": " So we. ",
+            "startTime": 359200,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 362600,
+            "sentence": "Shall we address them the best way possible? ",
+            "startTime": 360160,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 364470,
+            "sentence": "Thank you very much. ",
+            "startTime": 363630,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 2"
+        },
+        "startTime": 348840,
+        "unionId": "GfgkiSPvOKn8iE"
+      },
+      {
+        "endTime": 379160,
+        "gmtCreate": 1795702698134,
+        "gmtModified": 1795702698134,
+        "nickName": "发言人 1",
+        "paragraph": "Thank you very much for those opening remarks. Now, i would like to move to the next slide, please. And i'm very happy to introduce evout.",
+        "paragraphId": 1795702698138000,
+        "recordId": 205515002,
+        "sentenceList": [
+          {
+            "endTime": 371200,
+            "sentence": "Thank you very much for those opening remarks.",
+            "startTime": 367560,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 375320,
+            "sentence": " Now, i would like to move to the next slide, please.",
+            "startTime": 372080,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 379160,
+            "sentence": " And i'm very happy to introduce evout.",
+            "startTime": 375440,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 1"
+        },
+        "startTime": 367560,
+        "unionId": "GfgkiSPvOKn8iE"
+      },
+      {
+        "endTime": 396670,
+        "gmtCreate": 1795702698146,
+        "gmtModified": 1795702698146,
+        "nickName": "发言人 1",
+        "paragraph": " So he has been a key part of these webinars and he's back again to give you another presentation. So this time on the recent developments and batteries passport data points guidance. So again, Another quick reminder, please put your questions by the Slido.",
+        "paragraphId": 1795702698150000,
+        "recordId": 205515002,
+        "sentenceList": [
+          {
+            "endTime": 385360,
+            "sentence": " So he has been a key part of these webinars and he's back again to give you another presentation.",
+            "startTime": 379360,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 391240,
+            "sentence": " So this time on the recent developments and batteries passport data points guidance.",
+            "startTime": 385480,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 396670,
+            "sentence": " So again, Another quick reminder, please put your questions by the Slido.",
+            "startTime": 391320,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 1"
+        },
+        "startTime": 379360,
+        "unionId": "GfgkiSPvOKn8iE"
+      },
+      {
+        "endTime": 410990,
+        "gmtCreate": 1795702698157,
+        "gmtModified": 1795702698157,
+        "nickName": "发言人 1",
+        "paragraph": " Also, check if your question has already been asked. Please make sure to put a thumbs up on that question that gives an indication to our speakers which of the questions you are most interested in hearing the answers to. So just a brief reminder on that.",
+        "paragraphId": 1795702698161000,
+        "recordId": 205515002,
+        "sentenceList": [
+          {
+            "endTime": 399830,
+            "sentence": " Also, check if your question has already been asked.",
+            "startTime": 397150,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 408630,
+            "sentence": " Please make sure to put a thumbs up on that question that gives an indication to our speakers which of the questions you are most interested in hearing the answers to.",
+            "startTime": 400470,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 410990,
+            "sentence": " So just a brief reminder on that.",
+            "startTime": 408710,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 1"
+        },
+        "startTime": 397150,
+        "unionId": "GfgkiSPvOKn8iE"
+      },
+      {
+        "endTime": 415770,
+        "gmtCreate": 1795702698168,
+        "gmtModified": 1795702698168,
+        "nickName": "发言人 1",
+        "paragraph": " So Evat, if you're ready. the floor is yours. please take it away. ",
+        "paragraphId": 1795702698172000,
+        "recordId": 205515002,
+        "sentenceList": [
+          {
+            "endTime": 412910,
+            "sentence": " So Evat, if you're ready. ",
+            "startTime": 411430,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 414650,
+            "sentence": "the floor is yours.",
+            "startTime": 413530,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 415770,
+            "sentence": " please take it away. ",
+            "startTime": 414810,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 1"
+        },
+        "startTime": 411430,
+        "unionId": "GfgkiSPvOKn8iE"
+      },
+      {
+        "endTime": 443440,
+        "gmtCreate": 1795702698179,
+        "gmtModified": 1795702698179,
+        "nickName": "发言人 3",
+        "paragraph": "Good day everyone. I'm happy to update you on two points today. next slide please. the first one is on the access to the passports restricted parts. as you know, we as the commission are will be defining who has access to restricted information. ",
+        "paragraphId": 1795702698182000,
+        "recordId": 205515002,
+        "sentenceList": [
+          {
+            "endTime": 418850,
+            "sentence": "Good day everyone.",
+            "startTime": 417890,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 425370,
+            "sentence": " I'm happy to update you on two points today. ",
+            "startTime": 419410,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 427240,
+            "sentence": "next slide please.",
+            "startTime": 426200,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 434760,
+            "sentence": " the first one is on the access to the passports restricted parts.",
+            "startTime": 428040,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 443440,
+            "sentence": " as you know, we as the commission are will be defining who has access to restricted information. ",
+            "startTime": 435680,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 3"
+        },
+        "startTime": 417890,
+        "unionId": "GfgkiSPvOKn8iE"
+      },
+      {
+        "endTime": 473850,
+        "gmtCreate": 1795702698191,
+        "gmtModified": 1795702698191,
+        "nickName": "发言人 3",
+        "paragraph": "So defining that in a so called implementing acts and we're not just defining who has access but look exactly to what they have access and what can be done with the information done. That implementing act, we've published a draft of recently on the so called have your say platform for feedback from stakeholders that has clearly been used. We've noted98 responses there on the platform. ",
+        "paragraphId": 1795702698194000,
+        "recordId": 205515002,
+        "sentenceList": [
+          {
+            "endTime": 453860,
+            "sentence": "So defining that in a so called implementing acts and we're not just defining who has access but look exactly to what they have access and what can be done with the information done. ",
+            "startTime": 443740,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 470570,
+            "sentence": "That implementing act, we've published a draft of recently on the so called have your say platform for feedback from stakeholders that has clearly been used.",
+            "startTime": 455370,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 473850,
+            "sentence": " We've noted98 responses there on the platform. ",
+            "startTime": 470770,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 3"
+        },
+        "startTime": 443740,
+        "unionId": "GfgkiSPvOKn8iE"
+      },
+      {
+        "endTime": 494650,
+        "gmtCreate": 1795702698203,
+        "gmtModified": 1795702698203,
+        "nickName": "发言人 3",
+        "paragraph": "So we're currently going through those responses to see whether that leads us to make any changes, but there's also other aspects that we need to take into account. Next slide, please. we have a few more steps to go, but it doesn't take long anymore to finish this implementing act.",
+        "paragraphId": 1795702698208000,
+        "recordId": 205515002,
+        "sentenceList": [
+          {
+            "endTime": 485740,
+            "sentence": "So we're currently going through those responses to see whether that leads us to make any changes, but there's also other aspects that we need to take into account.",
+            "startTime": 475300,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 487060,
+            "sentence": " Next slide, please. ",
+            "startTime": 486060,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 494650,
+            "sentence": "we have a few more steps to go, but it doesn't take long anymore to finish this implementing act.",
+            "startTime": 489930,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 3"
+        },
+        "startTime": 475300,
+        "unionId": "GfgkiSPvOKn8iE"
+      },
+      {
+        "endTime": 517250,
+        "gmtCreate": 1795702698214,
+        "gmtModified": 1795702698214,
+        "nickName": "发言人 3",
+        "paragraph": " we're not just looking at the responses that we got from all the stakeholders on our online platform. we're also taking into account the consultation that we did recently with the member states. And we also have an ongoing consultation at the WTO TBT and that is still until the25th of December.",
+        "paragraphId": 1795702698219000,
+        "recordId": 205515002,
+        "sentenceList": [
+          {
+            "endTime": 501250,
+            "sentence": " we're not just looking at the responses that we got from all the stakeholders on our online platform.",
+            "startTime": 495050,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 506930,
+            "sentence": " we're also taking into account the consultation that we did recently with the member states. ",
+            "startTime": 501730,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 517250,
+            "sentence": "And we also have an ongoing consultation at the WTO TBT and that is still until the25th of December.",
+            "startTime": 507690,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 3"
+        },
+        "startTime": 495050,
+        "unionId": "GfgkiSPvOKn8iE"
+      },
+      {
+        "endTime": 538700,
+        "gmtCreate": 1795702698226,
+        "gmtModified": 1795702698226,
+        "nickName": "发言人 3",
+        "paragraph": " But very soon after that, our plan is to have a vote by the committee of the member states on this implementing act. In a possibly modified form compared to what we have currently online and then very soon after that adoption and publication. So we hope to finish that. ",
+        "paragraphId": 1795702698230000,
+        "recordId": 205515002,
+        "sentenceList": [
+          {
+            "endTime": 527690,
+            "sentence": " But very soon after that, our plan is to have a vote by the committee of the member states on this implementing act. ",
+            "startTime": 518730,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 536710,
+            "sentence": "In a possibly modified form compared to what we have currently online and then very soon after that adoption and publication.",
+            "startTime": 528430,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 538700,
+            "sentence": " So we hope to finish that. ",
+            "startTime": 536910,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 3"
+        },
+        "startTime": 518730,
+        "unionId": "GfgkiSPvOKn8iE"
+      },
+      {
+        "endTime": 558440,
+        "gmtCreate": 1795702698238,
+        "gmtModified": 1795702698238,
+        "nickName": "发言人 3",
+        "paragraph": "all. In january still before the battery passport starts to apply mid-february. So legally the implementing character would more or less come at the same time when the battery start a passport says to apply but practically it's of relevance. ",
+        "paragraphId": 1795702698242000,
+        "recordId": 205515002,
+        "sentenceList": [
+          {
+            "endTime": 539980,
+            "sentence": "all. ",
+            "startTime": 539630,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 547080,
+            "sentence": "In january still before the battery passport starts to apply mid-february.",
+            "startTime": 540480,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 558440,
+            "sentence": " So legally the implementing character would more or less come at the same time when the battery start a passport says to apply but practically it's of relevance. ",
+            "startTime": 548160,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 3"
+        },
+        "startTime": 539630,
+        "unionId": "GfgkiSPvOKn8iE"
+      },
+      {
+        "endTime": 597340,
+        "gmtCreate": 1795702698249,
+        "gmtModified": 1795702698249,
+        "nickName": "发言人 3",
+        "paragraph": "Normally a lot later because of course, the battery passports will only be for new batteries or in very isolated cases for important secondhand batteries that are placed on the market from18 February2027.and when we look at the information that's in the restricted parts, this is about information that becomes necessary when a battery needs to be repaired, remanufactured or recycled. and so for the vast majority of batteries, that wouldn't be immediate.",
+        "paragraphId": 1795702698253000,
+        "recordId": 205515002,
+        "sentenceList": [
+          {
+            "endTime": 578260,
+            "sentence": "Normally a lot later because of course, the battery passports will only be for new batteries or in very isolated cases for important secondhand batteries that are placed on the market from18 February2027.",
+            "startTime": 559020,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 591700,
+            "sentence": "and when we look at the information that's in the restricted parts, this is about information that becomes necessary when a battery needs to be repaired, remanufactured or recycled.",
+            "startTime": 579980,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 597340,
+            "sentence": " and so for the vast majority of batteries, that wouldn't be immediate.",
+            "startTime": 593020,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 3"
+        },
+        "startTime": 559020,
+        "unionId": "GfgkiSPvOKn8iE"
+      },
+      {
+        "endTime": 616920,
+        "gmtCreate": 1795702698260,
+        "gmtModified": 1795702698260,
+        "nickName": "发言人 3",
+        "paragraph": " hopefully there's still a few years down the road. Road. So, um, so to summarize, we'll have this in place hopefully in january, but the practical application will hopefully for the vast majority of factories only be relevant much later.",
+        "paragraphId": 1795702698264000,
+        "recordId": 205515002,
+        "sentenceList": [
+          {
+            "endTime": 599940,
+            "sentence": " hopefully there's still a few years down the road. ",
+            "startTime": 597660,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 600670,
+            "sentence": "Road. ",
+            "startTime": 600080,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 616920,
+            "sentence": "So, um, so to summarize, we'll have this in place hopefully in january, but the practical application will hopefully for the vast majority of factories only be relevant much later.",
+            "startTime": 601250,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 3"
+        },
+        "startTime": 597660,
+        "unionId": "GfgkiSPvOKn8iE"
+      },
+      {
+        "endTime": 625940,
+        "gmtCreate": 1795702698271,
+        "gmtModified": 1795702698271,
+        "nickName": "发言人 3",
+        "paragraph": " that's the first thing i wanted to update you on. Then come to the second one. Next slide, please.",
+        "paragraphId": 1795702698275000,
+        "recordId": 205515002,
+        "sentenceList": [
+          {
+            "endTime": 621080,
+            "sentence": " that's the first thing i wanted to update you on. ",
+            "startTime": 618600,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 624380,
+            "sentence": "Then come to the second one.",
+            "startTime": 622180,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 625940,
+            "sentence": " Next slide, please.",
+            "startTime": 624900,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 3"
+        },
+        "startTime": 618600,
+        "unionId": "GfgkiSPvOKn8iE"
+      },
+      {
+        "endTime": 642590,
+        "gmtCreate": 1795702698281,
+        "gmtModified": 1795702698281,
+        "nickName": "发言人 3",
+        "paragraph": " Indeed, that's the guidance that we have on the battery passport data points. I hope you're familiar with that guidance put on the right side of the screen is partial screenshots. of that guidance.",
+        "paragraphId": 1795702698291000,
+        "recordId": 205515002,
+        "sentenceList": [
+          {
+            "endTime": 631940,
+            "sentence": " Indeed, that's the guidance that we have on the battery passport data points. ",
+            "startTime": 626300,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 639520,
+            "sentence": "I hope you're familiar with that guidance put on the right side of the screen is partial screenshots. ",
+            "startTime": 633840,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 642590,
+            "sentence": "of that guidance.",
+            "startTime": 641750,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 3"
+        },
+        "startTime": 626300,
+        "unionId": "GfgkiSPvOKn8iE"
+      },
+      {
+        "endTime": 659600,
+        "gmtCreate": 1795702698304,
+        "gmtModified": 1795702698304,
+        "nickName": "发言人 3",
+        "paragraph": " we published the third version of this on19 october and a fourth one earlier this week. Um. They especially the third version campaign contained quite some relevant updates. ",
+        "paragraphId": 1795702698311000,
+        "recordId": 205515002,
+        "sentenceList": [
+          {
+            "endTime": 650670,
+            "sentence": " we published the third version of this on19 october and a fourth one earlier this week. ",
+            "startTime": 642990,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 652000,
+            "sentence": "Um. ",
+            "startTime": 651640,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 659600,
+            "sentence": "They especially the third version campaign contained quite some relevant updates. ",
+            "startTime": 653280,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 3"
+        },
+        "startTime": 642990,
+        "unionId": "GfgkiSPvOKn8iE"
+      },
+      {
+        "endTime": 675560,
+        "gmtCreate": 1795702698319,
+        "gmtModified": 1795702698319,
+        "nickName": "发言人 3",
+        "paragraph": "I would in particular on how to express certain data points. I mean, probably it was obvious to for some data points expresses a percentage, for example. But for several others, we had to make a choice between free text or closed lists. ",
+        "paragraphId": 1795702698322000,
+        "recordId": 205515002,
+        "sentenceList": [
+          {
+            "endTime": 663120,
+            "sentence": "I would in particular on how to express certain data points.",
+            "startTime": 660080,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 668640,
+            "sentence": " I mean, probably it was obvious to for some data points expresses a percentage, for example.",
+            "startTime": 663280,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 675560,
+            "sentence": " But for several others, we had to make a choice between free text or closed lists. ",
+            "startTime": 669720,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 3"
+        },
+        "startTime": 660080,
+        "unionId": "GfgkiSPvOKn8iE"
+      },
+      {
+        "endTime": 691890,
+        "gmtCreate": 1795702698329,
+        "gmtModified": 1795702698329,
+        "nickName": "发言人 3",
+        "paragraph": "So we've done that. This is indicated in the, in the. Document and you can find that actually in the second column of the document that I also have put on the screen in square brackets at the end.",
+        "paragraphId": 1795702698333000,
+        "recordId": 205515002,
+        "sentenceList": [
+          {
+            "endTime": 677660,
+            "sentence": "So we've done that.",
+            "startTime": 676860,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 681030,
+            "sentence": " This is indicated in the, in the. ",
+            "startTime": 677740,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 691890,
+            "sentence": "Document and you can find that actually in the second column of the document that I also have put on the screen in square brackets at the end.",
+            "startTime": 681850,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 3"
+        },
+        "startTime": 676860,
+        "unionId": "GfgkiSPvOKn8iE"
+      },
+      {
+        "endTime": 700270,
+        "gmtCreate": 1795702698340,
+        "gmtModified": 1795702698340,
+        "nickName": "发言人 3",
+        "paragraph": " So the unit or. Or whether it's a list or free text fields. That's quite, that's quite an important update with new information. ",
+        "paragraphId": 1795702698345000,
+        "recordId": 205515002,
+        "sentenceList": [
+          {
+            "endTime": 694090,
+            "sentence": " So the unit or. ",
+            "startTime": 692090,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 696750,
+            "sentence": "Or whether it's a list or free text fields.",
+            "startTime": 694630,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 700270,
+            "sentence": " That's quite, that's quite an important update with new information. ",
+            "startTime": 696950,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 3"
+        },
+        "startTime": 692090,
+        "unionId": "GfgkiSPvOKn8iE"
+      },
+      {
+        "endTime": 719960,
+        "gmtCreate": 1795702698352,
+        "gmtModified": 1795702698352,
+        "nickName": "发言人 3",
+        "paragraph": "for the rest there were some other changes in the dead version. there was an extra column also referencing to relevant definitions in the batteries regulation. and we merged two data points and created another based on all the feedback. ",
+        "paragraphId": 1795702698355000,
+        "recordId": 205515002,
+        "sentenceList": [
+          {
+            "endTime": 704080,
+            "sentence": "for the rest there were some other changes in the dead version.",
+            "startTime": 701040,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 711040,
+            "sentence": " there was an extra column also referencing to relevant definitions in the batteries regulation.",
+            "startTime": 704720,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 719960,
+            "sentence": " and we merged two data points and created another based on all the feedback. ",
+            "startTime": 713320,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 3"
+        },
+        "startTime": 701040,
+        "unionId": "GfgkiSPvOKn8iE"
+      },
+      {
+        "endTime": 737890,
+        "gmtCreate": 1795702698363,
+        "gmtModified": 1795702698363,
+        "nickName": "发言人 3",
+        "paragraph": "That we got. And that's on friday, some other things. Also, maybe want to point out that we specify for two data points that would be, they would be expressed as a histogram. ",
+        "paragraphId": 1795702698367000,
+        "recordId": 205515002,
+        "sentenceList": [
+          {
+            "endTime": 721060,
+            "sentence": "That we got. ",
+            "startTime": 720200,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 725770,
+            "sentence": "And that's on friday, some other things.",
+            "startTime": 723050,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 737890,
+            "sentence": " Also, maybe want to point out that we specify for two data points that would be, they would be expressed as a histogram. ",
+            "startTime": 726090,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 3"
+        },
+        "startTime": 720200,
+        "unionId": "GfgkiSPvOKn8iE"
+      },
+      {
+        "endTime": 754270,
+        "gmtCreate": 1795702698374,
+        "gmtModified": 1795702698374,
+        "nickName": "发言人 3",
+        "paragraph": "That may sound complicated, but actually we're leaving it very free how detailed that histogram would be. We're talking, for example, about. the temperature. ",
+        "paragraphId": 1795702698379000,
+        "recordId": 205515002,
+        "sentenceList": [
+          {
+            "endTime": 747850,
+            "sentence": "That may sound complicated, but actually we're leaving it very free how detailed that histogram would be.",
+            "startTime": 739650,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 751020,
+            "sentence": " We're talking, for example, about. ",
+            "startTime": 748250,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 754270,
+            "sentence": "the temperature. ",
+            "startTime": 752410,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 3"
+        },
+        "startTime": 739650,
+        "unionId": "GfgkiSPvOKn8iE"
+      },
+      {
+        "endTime": 774100,
+        "gmtCreate": 1795702698385,
+        "gmtModified": 1795702698385,
+        "nickName": "发言人 3",
+        "paragraph": "Over the whole lifetime, the temperature the battery is operating in, over the whole lifetime of the battery or the state of charge, what will. where it makes sense to know for how long period it has been in a certain state or temperature. but we're leaving it free to define what the boundaries are here.",
+        "paragraphId": 1795702698389000,
+        "recordId": 205515002,
+        "sentenceList": [
+          {
+            "endTime": 763510,
+            "sentence": "Over the whole lifetime, the temperature the battery is operating in, over the whole lifetime of the battery or the state of charge, what will. ",
+            "startTime": 755370,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 769700,
+            "sentence": "where it makes sense to know for how long period it has been in a certain state or temperature.",
+            "startTime": 764460,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 774100,
+            "sentence": " but we're leaving it free to define what the boundaries are here.",
+            "startTime": 770740,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 3"
+        },
+        "startTime": 755370,
+        "unionId": "GfgkiSPvOKn8iE"
+      },
+      {
+        "endTime": 790080,
+        "gmtCreate": 1795702698396,
+        "gmtModified": 1795702698396,
+        "nickName": "发言人 3",
+        "paragraph": " so if it's only relevant that the battery was above one. Certain temperature. Then it's a very simple histogram, but if it's more, if something more sophisticated is desired, this is also possible. ",
+        "paragraphId": 1795702698400000,
+        "recordId": 205515002,
+        "sentenceList": [
+          {
+            "endTime": 779980,
+            "sentence": " so if it's only relevant that the battery was above one. ",
+            "startTime": 774220,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 780960,
+            "sentence": "Certain temperature.",
+            "startTime": 780080,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 790080,
+            "sentence": " Then it's a very simple histogram, but if it's more, if something more sophisticated is desired, this is also possible. ",
+            "startTime": 781840,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 3"
+        },
+        "startTime": 774220,
+        "unionId": "GfgkiSPvOKn8iE"
+      },
+      {
+        "endTime": 824160,
+        "gmtCreate": 1795702698406,
+        "gmtModified": 1795702698406,
+        "nickName": "发言人 3",
+        "paragraph": "and then as i said more recently just a few days ago we published the fourth version of the document again taking into account feedback that we had this in particular contained the indication that. some documents shouldn't be changed, shouldn't be the case that you have a declaration of conformity in the passport that is then. That is then later on changed.",
+        "paragraphId": 1795702698410000,
+        "recordId": 205515002,
+        "sentenceList": [
+          {
+            "endTime": 808980,
+            "sentence": "and then as i said more recently just a few days ago we published the fourth version of the document again taking into account feedback that we had this in particular contained the indication that. ",
+            "startTime": 792490,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 821500,
+            "sentence": "some documents shouldn't be changed, shouldn't be the case that you have a declaration of conformity in the passport that is then. ",
+            "startTime": 810600,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 824160,
+            "sentence": "That is then later on changed.",
+            "startTime": 822760,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 3"
+        },
+        "startTime": 792490,
+        "unionId": "GfgkiSPvOKn8iE"
+      },
+      {
+        "endTime": 837070,
+        "gmtCreate": 1795702698427,
+        "gmtModified": 1795702698427,
+        "nickName": "发言人 3",
+        "paragraph": " It's something that shouldn't normally change. So we, that's something we provided for, and there's a few smaller changes. It's possible we may still. ",
+        "paragraphId": 1795702698432000,
+        "recordId": 205515002,
+        "sentenceList": [
+          {
+            "endTime": 827160,
+            "sentence": " It's something that shouldn't normally change. ",
+            "startTime": 824360,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 833640,
+            "sentence": "So we, that's something we provided for, and there's a few smaller changes. ",
+            "startTime": 828280,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 837070,
+            "sentence": "It's possible we may still. ",
+            "startTime": 834860,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 3"
+        },
+        "startTime": 824360,
+        "unionId": "GfgkiSPvOKn8iE"
+      },
+      {
+        "endTime": 869570,
+        "gmtCreate": 1795702698439,
+        "gmtModified": 1795702698439,
+        "nickName": "发言人 3",
+        "paragraph": "refine this document in. Preferred version. But i think now we really have the everything important there. So i wouldn't expect any further big changes and even these that we were mostly refinements. That's what i wanted to share. On this document and on the implementing that we that we're working on and i'll still be available for questions. ",
+        "paragraphId": 1795702698443000,
+        "recordId": 205515002,
+        "sentenceList": [
+          {
+            "endTime": 839980,
+            "sentence": "refine this document in. ",
+            "startTime": 838290,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 841200,
+            "sentence": "Preferred version.",
+            "startTime": 840200,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 848920,
+            "sentence": " But i think now we really have the everything important there.",
+            "startTime": 843760,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 857880,
+            "sentence": " So i wouldn't expect any further big changes and even these that we were mostly refinements. ",
+            "startTime": 850440,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 860210,
+            "sentence": "That's what i wanted to share.",
+            "startTime": 859010,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 869570,
+            "sentence": " On this document and on the implementing that we that we're working on and i'll still be available for questions. ",
+            "startTime": 861130,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 3"
+        },
+        "startTime": 838290,
+        "unionId": "GfgkiSPvOKn8iE"
+      },
+      {
+        "endTime": 898370,
+        "gmtCreate": 1795702698450,
+        "gmtModified": 1795702698450,
+        "nickName": "发言人 1",
+        "paragraph": "Thank you very much for the presentation, Eve. So before we move to the next technical presentation, so perhaps we can stop the screen sharing for a bit as we move into the first of our two QA sections. So again, to remind you, you have two options here.",
+        "paragraphId": 1795702698453000,
+        "recordId": 205515002,
+        "sentenceList": [
+          {
+            "endTime": 881530,
+            "sentence": "Thank you very much for the presentation, Eve.",
+            "startTime": 877330,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 895290,
+            "sentence": " So before we move to the next technical presentation, so perhaps we can stop the screen sharing for a bit as we move into the first of our two QA sections.",
+            "startTime": 881650,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 898370,
+            "sentence": " So again, to remind you, you have two options here.",
+            "startTime": 895410,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 1"
+        },
+        "startTime": 877330,
+        "unionId": "GfgkiSPvOKn8iE"
+      },
+      {
+        "endTime": 920280,
+        "gmtCreate": 1795702698461,
+        "gmtModified": 1795702698461,
+        "nickName": "发言人 1",
+        "paragraph": " You can raise your hand for those. Of you that are here in Webex with us, you can raise your hand and I will come to you turn by turn, unmute you, and you can ask your question directly. For those of you that prefer to write your question or that are joining us via the web stream, you do have the Slido ready for you at your disposal, and please check if your question has already been asked. ",
+        "paragraphId": 1795702698464000,
+        "recordId": 205515002,
+        "sentenceList": [
+          {
+            "endTime": 899980,
+            "sentence": " You can raise your hand for those. ",
+            "startTime": 898450,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 908400,
+            "sentence": "Of you that are here in Webex with us, you can raise your hand and I will come to you turn by turn, unmute you, and you can ask your question directly.",
+            "startTime": 900200,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 920280,
+            "sentence": " For those of you that prefer to write your question or that are joining us via the web stream, you do have the Slido ready for you at your disposal, and please check if your question has already been asked. ",
+            "startTime": 908840,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 1"
+        },
+        "startTime": 898450,
+        "unionId": "GfgkiSPvOKn8iE"
+      },
+      {
+        "endTime": 939450,
+        "gmtCreate": 1795702698472,
+        "gmtModified": 1795702698472,
+        "nickName": "发言人 1",
+        "paragraph": "Please put a thumbs up on it again. Friendly reminder, please do not put the questions in the chat as we risk losing them. Also, to let you know, we do have Evat here, but we also have other members of the DPP team that are here in the webinar with us that can answer the different questions that you might have.",
+        "paragraphId": 1795702698476000,
+        "recordId": 205515002,
+        "sentenceList": [
+          {
+            "endTime": 923170,
+            "sentence": "Please put a thumbs up on it again.",
+            "startTime": 921050,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 928010,
+            "sentence": " Friendly reminder, please do not put the questions in the chat as we risk losing them.",
+            "startTime": 923410,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 939450,
+            "sentence": " Also, to let you know, we do have Evat here, but we also have other members of the DPP team that are here in the webinar with us that can answer the different questions that you might have.",
+            "startTime": 928530,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 1"
+        },
+        "startTime": 921050,
+        "unionId": "GfgkiSPvOKn8iE"
+      },
+      {
+        "endTime": 949240,
+        "gmtCreate": 1795702698484,
+        "gmtModified": 1795702698484,
+        "nickName": "发言人 1",
+        "paragraph": " So. I'm going to go to the hands up first again. Please name yourselves with your first name, last name and your company, please.",
+        "paragraphId": 1795702698488000,
+        "recordId": 205515002,
+        "sentenceList": [
+          {
+            "endTime": 940380,
+            "sentence": " So. ",
+            "startTime": 939690,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 943640,
+            "sentence": "I'm going to go to the hands up first again.",
+            "startTime": 940720,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 949240,
+            "sentence": " Please name yourselves with your first name, last name and your company, please.",
+            "startTime": 944160,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 1"
+        },
+        "startTime": 939690,
+        "unionId": "GfgkiSPvOKn8iE"
+      },
+      {
+        "endTime": 959840,
+        "gmtCreate": 1795702698497,
+        "gmtModified": 1795702698497,
+        "nickName": "发言人 1",
+        "paragraph": " So I'm coming to the first raised hand that I can see Yana Vodka. I apologize for the pronunciation there. So I'm going to unmute you. ",
+        "paragraphId": 1795702698500000,
+        "recordId": 205515002,
+        "sentenceList": [
+          {
+            "endTime": 956280,
+            "sentence": " So I'm coming to the first raised hand that I can see Yana Vodka.",
+            "startTime": 949680,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 958280,
+            "sentence": " I apologize for the pronunciation there.",
+            "startTime": 956400,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 959840,
+            "sentence": " So I'm going to unmute you. ",
+            "startTime": 958360,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 1"
+        },
+        "startTime": 949680,
+        "unionId": "GfgkiSPvOKn8iE"
+      },
+      {
+        "endTime": 978290,
+        "gmtCreate": 1795702698506,
+        "gmtModified": 1795702698506,
+        "nickName": "发言人 1",
+        "paragraph": "or try to unmute. So I'm having a slight technical difficulty here, so perhaps if someone could help me unmute Yana, please. Who has her hand up? ",
+        "paragraphId": 1795702698510000,
+        "recordId": 205515002,
+        "sentenceList": [
+          {
+            "endTime": 966920,
+            "sentence": "or try to unmute.",
+            "startTime": 963200,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 975000,
+            "sentence": " So I'm having a slight technical difficulty here, so perhaps if someone could help me unmute Yana, please. ",
+            "startTime": 967040,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 978290,
+            "sentence": "Who has her hand up? ",
+            "startTime": 976210,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 1"
+        },
+        "startTime": 963200,
+        "unionId": "GfgkiSPvOKn8iE"
+      },
+      {
+        "endTime": 997030,
+        "gmtCreate": 1795702698516,
+        "gmtModified": 1795702698516,
+        "nickName": "发言人 1",
+        "paragraph": "Okay。Please bear with me as. Ah, perfect. Okay, all right, Yana, the floor is yours. ",
+        "paragraphId": 1795702698519999,
+        "recordId": 205515002,
+        "sentenceList": [
+          {
+            "endTime": 984660,
+            "sentence": "Okay。",
+            "startTime": 983660,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 989220,
+            "sentence": "Please bear with me as. ",
+            "startTime": 986340,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 991510,
+            "sentence": "Ah, perfect.",
+            "startTime": 990750,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 997030,
+            "sentence": " Okay, all right, Yana, the floor is yours. ",
+            "startTime": 991870,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 1"
+        },
+        "startTime": 983660,
+        "unionId": "GfgkiSPvOKn8iE"
+      },
+      {
+        "endTime": 1008840,
+        "gmtCreate": 1795702698526,
+        "gmtModified": 1795702698526,
+        "nickName": "发言人 1",
+        "paragraph": "Okay，you've put your hand down。no problem. all right, then i will go to the next hand up.",
+        "paragraphId": 1795702698530000,
+        "recordId": 205515002,
+        "sentenceList": [
+          {
+            "endTime": 1002550,
+            "sentence": "Okay，you've put your hand down。",
+            "startTime": 1000710,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 1005320,
+            "sentence": "no problem.",
+            "startTime": 1004680,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 1008840,
+            "sentence": " all right, then i will go to the next hand up.",
+            "startTime": 1005680,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 1"
+        },
+        "startTime": 1000710,
+        "unionId": "GfgkiSPvOKn8iE"
+      },
+      {
+        "endTime": 1040230,
+        "gmtCreate": 1795702698538,
+        "gmtModified": 1795702698538,
+        "nickName": "发言人 1",
+        "paragraph": " so i see richard apia nitia moa and i'm going to unmute you now. And the floor is yours, please ask your. question. oh okay we'll try someone else so i'm going to go to gerald krippo so please be ready whilst i unmute you yeah. Okay, the floor is yours.",
+        "paragraphId": 1795702698541000,
+        "recordId": 205515002,
+        "sentenceList": [
+          {
+            "endTime": 1015840,
+            "sentence": " so i see richard apia nitia moa and i'm going to unmute you now. ",
+            "startTime": 1009000,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 1020520,
+            "sentence": "And the floor is yours, please ask your. ",
+            "startTime": 1017750,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 1023290,
+            "sentence": "question. ",
+            "startTime": 1022390,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 1038400,
+            "sentence": "oh okay we'll try someone else so i'm going to go to gerald krippo so please be ready whilst i unmute you yeah. ",
+            "startTime": 1025840,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 1040230,
+            "sentence": "Okay, the floor is yours.",
+            "startTime": 1039390,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 1"
+        },
+        "startTime": 1009000,
+        "unionId": "GfgkiSPvOKn8iE"
+      },
+      {
+        "endTime": 1046910,
+        "gmtCreate": 1795702698549,
+        "gmtModified": 1795702698549,
+        "nickName": "发言人 3",
+        "paragraph": " Please exactly. Thank you. Yes, I have several questions. The first one is that do you have any news about?",
+        "paragraphId": 1795702698553000,
+        "recordId": 205515002,
+        "sentenceList": [
+          {
+            "endTime": 1041110,
+            "sentence": " Please exactly.",
+            "startTime": 1040310,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 1041670,
+            "sentence": " Thank you.",
+            "startTime": 1041350,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 1043950,
+            "sentence": " Yes, I have several questions.",
+            "startTime": 1041830,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 1046910,
+            "sentence": " The first one is that do you have any news about?",
+            "startTime": 1044150,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 3"
+        },
+        "startTime": 1040310,
+        "unionId": "GfgkiSPvOKn8iE"
+      },
+      {
+        "endTime": 1048110,
+        "gmtCreate": 1795702698560,
+        "gmtModified": 1795702698560,
+        "nickName": "发言人 4",
+        "paragraph": " Yeah, sorry. ",
+        "paragraphId": 1795702698563000,
+        "recordId": 205515002,
+        "sentenceList": [
+          {
+            "endTime": 1048110,
+            "sentence": " Yeah, sorry. ",
+            "startTime": 1047510,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 4"
+        },
+        "startTime": 1047510,
+        "unionId": "GfgkiSPvOKn8iE"
+      },
+      {
+        "endTime": 1062190,
+        "gmtCreate": 1795702698570,
+        "gmtModified": 1795702698570,
+        "nickName": "发言人 1",
+        "paragraph": " just just before you go into it because we do have a lot of people and we want to ensure that everybody has enough time. I'd like you to pick your top question and then you can always come back again and you can also submit via the slider. So please keep it to one.",
+        "paragraphId": 1795702698574000,
+        "recordId": 205515002,
+        "sentenceList": [
+          {
+            "endTime": 1054590,
+            "sentence": " just just before you go into it because we do have a lot of people and we want to ensure that everybody has enough time.",
+            "startTime": 1048230,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 1060710,
+            "sentence": " I'd like you to pick your top question and then you can always come back again and you can also submit via the slider.",
+            "startTime": 1054670,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 1062190,
+            "sentence": " So please keep it to one.",
+            "startTime": 1060790,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 1"
+        },
+        "startTime": 1048230,
+        "unionId": "GfgkiSPvOKn8iE"
+      },
+      {
+        "endTime": 1083850,
+        "gmtCreate": 1795702698581,
+        "gmtModified": 1795702698581,
+        "nickName": "发言人 3",
+        "paragraph": " Okay, so only one any news about the EV batteries legacy spare parts. Because it's so difficult to create a digital battery passport for vehicles no more in production before August. twenty twenty four for example because this regulation don't apply. ",
+        "paragraphId": 1795702698585000,
+        "recordId": 205515002,
+        "sentenceList": [
+          {
+            "endTime": 1067670,
+            "sentence": " Okay, so only one any news about the EV batteries legacy spare parts. ",
+            "startTime": 1062510,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 1079980,
+            "sentence": "Because it's so difficult to create a digital battery passport for vehicles no more in production before August. ",
+            "startTime": 1070380,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 1083850,
+            "sentence": "twenty twenty four for example because this regulation don't apply. ",
+            "startTime": 1080080,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 3"
+        },
+        "startTime": 1062510,
+        "unionId": "GfgkiSPvOKn8iE"
+      },
+      {
+        "endTime": 1092460,
+        "gmtCreate": 1795702698591,
+        "gmtModified": 1795702698591,
+        "nickName": "发言人 1",
+        "paragraph": "Thank you for your question. Gerard, who of our experts would like to take this one? ",
+        "paragraphId": 1795702698595000,
+        "recordId": 205515002,
+        "sentenceList": [
+          {
+            "endTime": 1087060,
+            "sentence": "Thank you for your question.",
+            "startTime": 1085860,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 1092460,
+            "sentence": " Gerard, who of our experts would like to take this one? ",
+            "startTime": 1087460,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 1"
+        },
+        "startTime": 1085860,
+        "unionId": "GfgkiSPvOKn8iE"
+      },
+      {
+        "endTime": 1119320,
+        "gmtCreate": 1795702698602,
+        "gmtModified": 1795702698602,
+        "nickName": "发言人 3",
+        "paragraph": "Yes, I can say something. We have on this topic, we have a number of amendments to the batteries regulation ongoing in negotiations in parliament and council, not originally on this topic, but I remember that on the parliament side there were some amendments proposed in this. On this topic.",
+        "paragraphId": 1795702698619000,
+        "recordId": 205515002,
+        "sentenceList": [
+          {
+            "endTime": 1096400,
+            "sentence": "Yes, I can say something.",
+            "startTime": 1094960,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 1117720,
+            "sentence": " We have on this topic, we have a number of amendments to the batteries regulation ongoing in negotiations in parliament and council, not originally on this topic, but I remember that on the parliament side there were some amendments proposed in this. ",
+            "startTime": 1098360,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 1119320,
+            "sentence": "On this topic.",
+            "startTime": 1118400,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 3"
+        },
+        "startTime": 1094960,
+        "unionId": "GfgkiSPvOKn8iE"
+      },
+      {
+        "endTime": 1129080,
+        "gmtCreate": 1795702698642,
+        "gmtModified": 1795702698642,
+        "nickName": "发言人 3",
+        "paragraph": " And so they may, they may become legislation. What? But of course, we're getting quite close to18 February.",
+        "paragraphId": 1795702698645000,
+        "recordId": 205515002,
+        "sentenceList": [
+          {
+            "endTime": 1125680,
+            "sentence": " And so they may, they may become legislation.",
+            "startTime": 1120840,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 1126240,
+            "sentence": " What?",
+            "startTime": 1125880,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 1129080,
+            "sentence": " But of course, we're getting quite close to18 February.",
+            "startTime": 1126440,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 3"
+        },
+        "startTime": 1120840,
+        "unionId": "GfgkiSPvOKn8iE"
+      },
+      {
+        "endTime": 1165320,
+        "gmtCreate": 1795702698653,
+        "gmtModified": 1795702698653,
+        "nickName": "发言人 3",
+        "paragraph": " The question is whether parliament, the council can finish this on time. What I know is that. The parliament side, particularly they're very. working very hard to see how we can get that finished on time before the18th of february. but of course, since this is in their hands and it was a proposal from their side, so we have to see. We have to follow this process, we're not in charge of it, but of course we advise of them and we understand the reasoning behind this topic. ",
+        "paragraphId": 1795702698658000,
+        "recordId": 205515002,
+        "sentenceList": [
+          {
+            "endTime": 1132280,
+            "sentence": " The question is whether parliament, the council can finish this on time.",
+            "startTime": 1129480,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 1135160,
+            "sentence": " What I know is that. ",
+            "startTime": 1133200,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 1139980,
+            "sentence": "The parliament side, particularly they're very. ",
+            "startTime": 1136420,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 1146480,
+            "sentence": "working very hard to see how we can get that finished on time before the18th of february.",
+            "startTime": 1140080,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 1155960,
+            "sentence": " but of course, since this is in their hands and it was a proposal from their side, so we have to see. ",
+            "startTime": 1146680,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 1165320,
+            "sentence": "We have to follow this process, we're not in charge of it, but of course we advise of them and we understand the reasoning behind this topic. ",
+            "startTime": 1157040,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 3"
+        },
+        "startTime": 1129480,
+        "unionId": "GfgkiSPvOKn8iE"
+      },
+      {
+        "endTime": 1186190,
+        "gmtCreate": 1795702698666,
+        "gmtModified": 1795702698666,
+        "nickName": "发言人 1",
+        "paragraph": "Thank you. Thank you. Thank you for your question. All right, to the next raised hand. So dimitar klimoski. And if you can also introduce yourself with the company that you are representing, you are unmuted. The floor is yours. ",
+        "paragraphId": 1795702698670000,
+        "recordId": 205515002,
+        "sentenceList": [
+          {
+            "endTime": 1170710,
+            "sentence": "Thank you.",
+            "startTime": 1170230,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 1171550,
+            "sentence": " Thank you.",
+            "startTime": 1170950,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 1173630,
+            "sentence": " Thank you for your question.",
+            "startTime": 1172150,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 1176590,
+            "sentence": " All right, to the next raised hand.",
+            "startTime": 1174110,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 1178470,
+            "sentence": " So dimitar klimoski.",
+            "startTime": 1176670,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 1184590,
+            "sentence": " And if you can also introduce yourself with the company that you are representing, you are unmuted.",
+            "startTime": 1178670,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 1186190,
+            "sentence": " The floor is yours. ",
+            "startTime": 1184670,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 1"
+        },
+        "startTime": 1170230,
+        "unionId": "GfgkiSPvOKn8iE"
+      },
+      {
+        "endTime": 1200260,
+        "gmtCreate": 1795702698678,
+        "gmtModified": 1795702698678,
+        "nickName": "发言人 5",
+        "paragraph": "Hello, thank you. Dimitri moscow from mine spider. I would like this with the newest update regarding forest policy integrity for the data points requiring a link to a document. Can you please explain what this means? ",
+        "paragraphId": 1795702698683000,
+        "recordId": 205515002,
+        "sentenceList": [
+          {
+            "endTime": 1187980,
+            "sentence": "Hello, thank you.",
+            "startTime": 1187260,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 1189980,
+            "sentence": " Dimitri moscow from mine spider.",
+            "startTime": 1188060,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 1198380,
+            "sentence": " I would like this with the newest update regarding forest policy integrity for the data points requiring a link to a document.",
+            "startTime": 1190500,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 1200260,
+            "sentence": " Can you please explain what this means? ",
+            "startTime": 1198660,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 5"
+        },
+        "startTime": 1187260,
+        "unionId": "GfgkiSPvOKn8iE"
+      },
+      {
+        "endTime": 1206230,
+        "gmtCreate": 1795702698688,
+        "gmtModified": 1795702698688,
+        "nickName": "发言人 1",
+        "paragraph": "Okay, so looking at our panelists, matthew, do you want to take this one?",
+        "paragraphId": 1795702698693000,
+        "recordId": 205515002,
+        "sentenceList": [
+          {
+            "endTime": 1206230,
+            "sentence": "Okay, so looking at our panelists, matthew, do you want to take this one?",
+            "startTime": 1203070,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 1"
+        },
+        "startTime": 1203070,
+        "unionId": "GfgkiSPvOKn8iE"
+      },
+      {
+        "endTime": 1227310,
+        "gmtCreate": 1795702698700,
+        "gmtModified": 1795702698700,
+        "nickName": "发言人 4",
+        "paragraph": " Yes, i can. I can take this one. So integrity is usually a digital fingerprint of the document that is linked. And the thing is that if we look into the dpp that is registered, you will register a dpp and in according to the registry implementing act, we will take a step. Well, we will calculate an integrity out of it. ",
+        "paragraphId": 1795702698703000,
+        "recordId": 205515002,
+        "sentenceList": [
+          {
+            "endTime": 1207270,
+            "sentence": " Yes, i can.",
+            "startTime": 1206630,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 1208190,
+            "sentence": " I can take this one.",
+            "startTime": 1207350,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 1214150,
+            "sentence": " So integrity is usually a digital fingerprint of the document that is linked.",
+            "startTime": 1208630,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 1224990,
+            "sentence": " And the thing is that if we look into the dpp that is registered, you will register a dpp and in according to the registry implementing act, we will take a step.",
+            "startTime": 1214470,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 1227310,
+            "sentence": " Well, we will calculate an integrity out of it. ",
+            "startTime": 1225110,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 4"
+        },
+        "startTime": 1206630,
+        "unionId": "GfgkiSPvOKn8iE"
+      },
+      {
+        "endTime": 1248770,
+        "gmtCreate": 1795702698710,
+        "gmtModified": 1795702698710,
+        "nickName": "发言人 4",
+        "paragraph": "And if it would be just a link without an integrity of the document that you will receive, then it would be outside of the registration. So the document when it is accompanied with an integrity link, it will be inside that registration fingerprint. That is the thing. ",
+        "paragraphId": 1795702698715000,
+        "recordId": 205515002,
+        "sentenceList": [
+          {
+            "endTime": 1236750,
+            "sentence": "And if it would be just a link without an integrity of the document that you will receive, then it would be outside of the registration.",
+            "startTime": 1228390,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 1246550,
+            "sentence": " So the document when it is accompanied with an integrity link, it will be inside that registration fingerprint. ",
+            "startTime": 1237310,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 1248770,
+            "sentence": "That is the thing. ",
+            "startTime": 1247770,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 4"
+        },
+        "startTime": 1228390,
+        "unionId": "GfgkiSPvOKn8iE"
+      },
+      {
+        "endTime": 1259910,
+        "gmtCreate": 1795702698721,
+        "gmtModified": 1795702698721,
+        "nickName": "发言人 1",
+        "paragraph": "Thank you very much. Thank you. Thank you, Diminta. All right, I'm going to take one more raised hand here. ",
+        "paragraphId": 1795702698725000,
+        "recordId": 205515002,
+        "sentenceList": [
+          {
+            "endTime": 1254110,
+            "sentence": "Thank you very much.",
+            "startTime": 1252950,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 1254910,
+            "sentence": " Thank you.",
+            "startTime": 1254230,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 1256310,
+            "sentence": " Thank you, Diminta.",
+            "startTime": 1255510,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 1259910,
+            "sentence": " All right, I'm going to take one more raised hand here. ",
+            "startTime": 1256390,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 1"
+        },
+        "startTime": 1252950,
+        "unionId": "GfgkiSPvOKn8iE"
+      },
+      {
+        "endTime": 1282680,
+        "gmtCreate": 1795702698731,
+        "gmtModified": 1795702698731,
+        "nickName": "发言人 1",
+        "paragraph": "Before moving to the slido, i see you are very active in the chat and ready for those slido questions. So just before we move to the slido, i would like to give abby sheik kai now the floor. So i'm going to unmute you. Now, if you can also introduce the company that you're representing, the floor is yours. Please ask your question. ",
+        "paragraphId": 1795702698734000,
+        "recordId": 205515002,
+        "sentenceList": [
+          {
+            "endTime": 1265520,
+            "sentence": "Before moving to the slido, i see you are very active in the chat and ready for those slido questions.",
+            "startTime": 1260320,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 1274880,
+            "sentence": " So just before we move to the slido, i would like to give abby sheik kai now the floor.",
+            "startTime": 1265600,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 1276160,
+            "sentence": " So i'm going to unmute you.",
+            "startTime": 1275040,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 1280960,
+            "sentence": " Now, if you can also introduce the company that you're representing, the floor is yours.",
+            "startTime": 1276240,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 1282680,
+            "sentence": " Please ask your question. ",
+            "startTime": 1281080,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 1"
+        },
+        "startTime": 1260320,
+        "unionId": "GfgkiSPvOKn8iE"
+      },
+      {
+        "endTime": 1287840,
+        "gmtCreate": 1795702698741,
+        "gmtModified": 1795702698741,
+        "nickName": "发言人 4",
+        "paragraph": "Thank you, my god. Am i here? Am i audible properly?",
+        "paragraphId": 1795702698744000,
+        "recordId": 205515002,
+        "sentenceList": [
+          {
+            "endTime": 1284760,
+            "sentence": "Thank you, my god.",
+            "startTime": 1283880,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 1286000,
+            "sentence": " Am i here?",
+            "startTime": 1285600,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 1287840,
+            "sentence": " Am i audible properly?",
+            "startTime": 1286200,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 4"
+        },
+        "startTime": 1283880,
+        "unionId": "GfgkiSPvOKn8iE"
+      },
+      {
+        "endTime": 1289080,
+        "gmtCreate": 1795702698750,
+        "gmtModified": 1795702698750,
+        "nickName": "发言人 1",
+        "paragraph": " Yes, we can hear you.",
+        "paragraphId": 1795702698754000,
+        "recordId": 205515002,
+        "sentenceList": [
+          {
+            "endTime": 1289080,
+            "sentence": " Yes, we can hear you.",
+            "startTime": 1288280,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 1"
+        },
+        "startTime": 1288280,
+        "unionId": "GfgkiSPvOKn8iE"
+      },
+      {
+        "endTime": 1296880,
+        "gmtCreate": 1795702698761,
+        "gmtModified": 1795702698761,
+        "nickName": "发言人 4",
+        "paragraph": " Please go ahead. Yeah, so my name is abhishek karna from aura ig germany. So my question was regarding the carbon footprint calculation.",
+        "paragraphId": 1795702698766000,
+        "recordId": 205515002,
+        "sentenceList": [
+          {
+            "endTime": 1289800,
+            "sentence": " Please go ahead.",
+            "startTime": 1289200,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 1293320,
+            "sentence": " Yeah, so my name is abhishek karna from aura ig germany.",
+            "startTime": 1290320,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 1296880,
+            "sentence": " So my question was regarding the carbon footprint calculation.",
+            "startTime": 1293400,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 4"
+        },
+        "startTime": 1289200,
+        "unionId": "GfgkiSPvOKn8iE"
+      },
+      {
+        "endTime": 1309110,
+        "gmtCreate": 1795702698772,
+        "gmtModified": 1795702698772,
+        "nickName": "发言人 4",
+        "paragraph": " So whether we go with the circular footprint formula or is there any further regulation will apply for calculating the carbon footprint? In the battery digital product passport. Thank you. ",
+        "paragraphId": 1795702698776000,
+        "recordId": 205515002,
+        "sentenceList": [
+          {
+            "endTime": 1305160,
+            "sentence": " So whether we go with the circular footprint formula or is there any further regulation will apply for calculating the carbon footprint? ",
+            "startTime": 1296960,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 1308350,
+            "sentence": "In the battery digital product passport.",
+            "startTime": 1306510,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 1309110,
+            "sentence": " Thank you. ",
+            "startTime": 1308550,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 4"
+        },
+        "startTime": 1296960,
+        "unionId": "GfgkiSPvOKn8iE"
+      },
+      {
+        "endTime": 1314460,
+        "gmtCreate": 1795702698782,
+        "gmtModified": 1795702698782,
+        "nickName": "发言人 1",
+        "paragraph": "Thank you for your question. Which of our panelists would like to take this one?",
+        "paragraphId": 1795702698785000,
+        "recordId": 205515002,
+        "sentenceList": [
+          {
+            "endTime": 1311460,
+            "sentence": "Thank you for your question.",
+            "startTime": 1310300,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 1314460,
+            "sentence": " Which of our panelists would like to take this one?",
+            "startTime": 1312140,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 1"
+        },
+        "startTime": 1310300,
+        "unionId": "GfgkiSPvOKn8iE"
+      },
+      {
+        "endTime": 1326490,
+        "gmtCreate": 1795702698792,
+        "gmtModified": 1795702698792,
+        "nickName": "发言人 3",
+        "paragraph": " Sure. I mean, for the moment, you don't have to include anything with carbon footprint. The battery passport, as we've explained both in the guide of talking, but also in the frequently asked questions, there's a few. ",
+        "paragraphId": 1795702698798000,
+        "recordId": 205515002,
+        "sentenceList": [
+          {
+            "endTime": 1315020,
+            "sentence": " Sure.",
+            "startTime": 1314740,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 1319980,
+            "sentence": " I mean, for the moment, you don't have to include anything with carbon footprint. ",
+            "startTime": 1316740,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 1326490,
+            "sentence": "The battery passport, as we've explained both in the guide of talking, but also in the frequently asked questions, there's a few. ",
+            "startTime": 1320160,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 3"
+        },
+        "startTime": 1314740,
+        "unionId": "GfgkiSPvOKn8iE"
+      },
+      {
+        "endTime": 1352280,
+        "gmtCreate": 1795702698805,
+        "gmtModified": 1795702698805,
+        "nickName": "发言人 3",
+        "paragraph": "A data points in the battery passports that will remain empty for a while. From february because the legislation on those other topics has not been finished. So and this includes the carbon footprint calculation. Requirements on that will only start to apply more than a year after the commission actually finishes the methodology and this is not the case. This is not done yet. ",
+        "paragraphId": 1795702698809000,
+        "recordId": 205515002,
+        "sentenceList": [
+          {
+            "endTime": 1331840,
+            "sentence": "A data points in the battery passports that will remain empty for a while.",
+            "startTime": 1327400,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 1339680,
+            "sentence": " From february because the legislation on those other topics has not been finished.",
+            "startTime": 1333840,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 1342720,
+            "sentence": " So and this includes the carbon footprint calculation.",
+            "startTime": 1339840,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 1351200,
+            "sentence": " Requirements on that will only start to apply more than a year after the commission actually finishes the methodology and this is not the case.",
+            "startTime": 1344960,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 1352280,
+            "sentence": " This is not done yet. ",
+            "startTime": 1351360,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 3"
+        },
+        "startTime": 1327400,
+        "unionId": "GfgkiSPvOKn8iE"
+      },
+      {
+        "endTime": 1355640,
+        "gmtCreate": 1795702698816,
+        "gmtModified": 1795702698816,
+        "nickName": "发言人 4",
+        "paragraph": "Okay，thank you。",
+        "paragraphId": 1795702698819999,
+        "recordId": 205515002,
+        "sentenceList": [
+          {
+            "endTime": 1355640,
+            "sentence": "Okay，thank you。",
+            "startTime": 1354680,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 4"
+        },
+        "startTime": 1354680,
+        "unionId": "GfgkiSPvOKn8iE"
+      },
+      {
+        "endTime": 1364630,
+        "gmtCreate": 1795702698827,
+        "gmtModified": 1795702698827,
+        "nickName": "发言人 1",
+        "paragraph": "thank you very much for your question. okay, so by popular demand, so speakers, please get ready. i am looking at the slido and our top question.",
+        "paragraphId": 1795702698832000,
+        "recordId": 205515002,
+        "sentenceList": [
+          {
+            "endTime": 1358070,
+            "sentence": "thank you very much for your question.",
+            "startTime": 1356510,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 1361590,
+            "sentence": " okay, so by popular demand, so speakers, please get ready.",
+            "startTime": 1358350,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 1364630,
+            "sentence": " i am looking at the slido and our top question.",
+            "startTime": 1361710,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 1"
+        },
+        "startTime": 1356510,
+        "unionId": "GfgkiSPvOKn8iE"
+      },
+      {
+        "endTime": 1402230,
+        "gmtCreate": 1795702698839,
+        "gmtModified": 1795702698839,
+        "nickName": "发言人 1",
+        "paragraph": " so we have90, well, the person that asked the question and92 others that would like the answer. so the question comes from muhammad imran from tcs. and the question for you is, given the delays in finalizing the. Battery passport technical requirements is the commission considering a six to twelve month transition period for registry registration access rights and data model compliance while keeping the core battery passport requirements effective from February2027.So which of our panel would like to take this question? ",
+        "paragraphId": 1795702698843000,
+        "recordId": 205515002,
+        "sentenceList": [
+          {
+            "endTime": 1370670,
+            "sentence": " so we have90, well, the person that asked the question and92 others that would like the answer.",
+            "startTime": 1364750,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 1375550,
+            "sentence": " so the question comes from muhammad imran from tcs.",
+            "startTime": 1370790,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 1379980,
+            "sentence": " and the question for you is, given the delays in finalizing the. ",
+            "startTime": 1376070,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 1397680,
+            "sentence": "Battery passport technical requirements is the commission considering a six to twelve month transition period for registry registration access rights and data model compliance while keeping the core battery passport requirements effective from February2027.",
+            "startTime": 1380080,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 1402230,
+            "sentence": "So which of our panel would like to take this question? ",
+            "startTime": 1398390,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 1"
+        },
+        "startTime": 1364750,
+        "unionId": "GfgkiSPvOKn8iE"
+      },
+      {
+        "endTime": 1422650,
+        "gmtCreate": 1795702698848,
+        "gmtModified": 1795702698848,
+        "nickName": "发言人 3",
+        "paragraph": "I can start and maybe my colleagues want to add something. I just mentioned that the parliament is considering a small amendment related to, for example, suppose spare parts, but it doesn't seem to be a political interest. At least, I've not seen it so far to change the date of application of the battery passport or to do anything as you suggest. ",
+        "paragraphId": 1795702698853000,
+        "recordId": 205515002,
+        "sentenceList": [
+          {
+            "endTime": 1407010,
+            "sentence": "I can start and maybe my colleagues want to add something.",
+            "startTime": 1404770,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 1416090,
+            "sentence": " I just mentioned that the parliament is considering a small amendment related to, for example, suppose spare parts, but it doesn't seem to be a political interest.",
+            "startTime": 1407690,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 1422650,
+            "sentence": " At least, I've not seen it so far to change the date of application of the battery passport or to do anything as you suggest. ",
+            "startTime": 1416410,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 3"
+        },
+        "startTime": 1404770,
+        "unionId": "GfgkiSPvOKn8iE"
+      },
+      {
+        "endTime": 1461970,
+        "gmtCreate": 1795702698861,
+        "gmtModified": 1795702698861,
+        "nickName": "发言人 3",
+        "paragraph": "So that's why we're just working very hard together to finish on the system on our side and on your side. Of course, what we will do is talk to the members' market surveillance authorities that if they do checks. they would be lenient for a while on this, but this is normal practice actually in the beginning when requirements apply that it's more about information sharing than about applying penalties. And my colleagues have anything to add or. No, but. ",
+        "paragraphId": 1795702698878997,
+        "recordId": 205515002,
+        "sentenceList": [
+          {
+            "endTime": 1432650,
+            "sentence": "So that's why we're just working very hard together to finish on the system on our side and on your side.",
+            "startTime": 1423090,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 1439970,
+            "sentence": " Of course, what we will do is talk to the members' market surveillance authorities that if they do checks. ",
+            "startTime": 1432690,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 1456840,
+            "sentence": "they would be lenient for a while on this, but this is normal practice actually in the beginning when requirements apply that it's more about information sharing than about applying penalties. ",
+            "startTime": 1440280,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 1460600,
+            "sentence": "And my colleagues have anything to add or. ",
+            "startTime": 1458680,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 1461970,
+            "sentence": "No, but. ",
+            "startTime": 1461060,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 3"
+        },
+        "startTime": 1423090,
+        "unionId": "GfgkiSPvOKn8iE"
+      },
+      {
+        "endTime": 1491380,
+        "gmtCreate": 1795702698892,
+        "gmtModified": 1795702698892,
+        "nickName": "发言人 1",
+        "paragraph": "No, okay, thank you very much, Eva. So. I will take the next question that we have here on Slido. So this is from Alberto Orihuela. Can a service provider register batteries for a brand using the brand's own registry service account? So who of our panelists would like to take this question? ",
+        "paragraphId": 1795702698897000,
+        "recordId": 205515002,
+        "sentenceList": [
+          {
+            "endTime": 1465830,
+            "sentence": "No, okay, thank you very much, Eva.",
+            "startTime": 1462710,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 1466900,
+            "sentence": " So. ",
+            "startTime": 1466030,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 1472530,
+            "sentence": "I will take the next question that we have here on Slido.",
+            "startTime": 1468450,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 1475450,
+            "sentence": " So this is from Alberto Orihuela.",
+            "startTime": 1472650,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 1483970,
+            "sentence": " Can a service provider register batteries for a brand using the brand's own registry service account? ",
+            "startTime": 1476090,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 1491380,
+            "sentence": "So who of our panelists would like to take this question? ",
+            "startTime": 1485980,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 1"
+        },
+        "startTime": 1462710,
+        "unionId": "GfgkiSPvOKn8iE"
+      },
+      {
+        "endTime": 1512520,
+        "gmtCreate": 1795702698904,
+        "gmtModified": 1795702698904,
+        "nickName": "发言人 3",
+        "paragraph": "I'll let my colleagues confirm, but if it's about registration, this. Is not something that can be delegated. So what can be delegated is later updates in the passport that can be delegated by the responsible economic operator, but registration not. ",
+        "paragraphId": 1795702698908000,
+        "recordId": 205515002,
+        "sentenceList": [
+          {
+            "endTime": 1499980,
+            "sentence": "I'll let my colleagues confirm, but if it's about registration, this. ",
+            "startTime": 1495130,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 1502320,
+            "sentence": "Is not something that can be delegated.",
+            "startTime": 1500080,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 1512520,
+            "sentence": " So what can be delegated is later updates in the passport that can be delegated by the responsible economic operator, but registration not. ",
+            "startTime": 1502800,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 3"
+        },
+        "startTime": 1495130,
+        "unionId": "GfgkiSPvOKn8iE"
+      },
+      {
+        "endTime": 1518970,
+        "gmtCreate": 1795702698916,
+        "gmtModified": 1795702698916,
+        "nickName": "发言人 1",
+        "paragraph": "Thank you for the confirmation. ",
+        "paragraphId": 1795702698920000,
+        "recordId": 205515002,
+        "sentenceList": [
+          {
+            "endTime": 1518970,
+            "sentence": "Thank you for the confirmation. ",
+            "startTime": 1517250,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 1"
+        },
+        "startTime": 1517250,
+        "unionId": "GfgkiSPvOKn8iE"
+      },
+      {
+        "endTime": 1523300,
+        "gmtCreate": 1795702698927,
+        "gmtModified": 1795702698927,
+        "nickName": "发言人 6",
+        "paragraph": "Sorry. ",
+        "paragraphId": 1795702698930000,
+        "recordId": 205515002,
+        "sentenceList": [
+          {
+            "endTime": 1523300,
+            "sentence": "Sorry. ",
+            "startTime": 1523020,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 6"
+        },
+        "startTime": 1523020,
+        "unionId": "GfgkiSPvOKn8iE"
+      },
+      {
+        "endTime": 1526500,
+        "gmtCreate": 1795702698937,
+        "gmtModified": 1795702698937,
+        "nickName": "发言人 1",
+        "paragraph": " can you hear me now? Yes, we can hear you now. Please go ahead, Alex.",
+        "paragraphId": 1795702698941000,
+        "recordId": 205515002,
+        "sentenceList": [
+          {
+            "endTime": 1524140,
+            "sentence": " can you hear me now?",
+            "startTime": 1523340,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 1525420,
+            "sentence": " Yes, we can hear you now.",
+            "startTime": 1524380,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 1526500,
+            "sentence": " Please go ahead, Alex.",
+            "startTime": 1525540,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 1"
+        },
+        "startTime": 1523340,
+        "unionId": "GfgkiSPvOKn8iE"
+      },
+      {
+        "endTime": 1545650,
+        "gmtCreate": 1795702698949,
+        "gmtModified": 1795702698949,
+        "nickName": "发言人 6",
+        "paragraph": " Just to confirm that. The way about explained is correct for the timing. The requirement that sets the way of working for the registry under the vehicle design regulation only allows the responsible economic operator for the passports to register these passports in the register. ",
+        "paragraphId": 1795702698955000,
+        "recordId": 205515002,
+        "sentenceList": [
+          {
+            "endTime": 1530100,
+            "sentence": " Just to confirm that. ",
+            "startTime": 1527340,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 1533690,
+            "sentence": "The way about explained is correct for the timing.",
+            "startTime": 1530850,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 1545650,
+            "sentence": " The requirement that sets the way of working for the registry under the vehicle design regulation only allows the responsible economic operator for the passports to register these passports in the register. ",
+            "startTime": 1534010,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 6"
+        },
+        "startTime": 1527340,
+        "unionId": "GfgkiSPvOKn8iE"
+      },
+      {
+        "endTime": 1569960,
+        "gmtCreate": 1795702698960,
+        "gmtModified": 1795702698960,
+        "nickName": "发言人 6",
+        "paragraph": "And. Clarify, there is a slight difference between the batteries regulation and the eco design regulation, which means that, for example, The dpp service providers as they are set up under the eco design regulation. They do not think they do not feature as an actor under the batteries regulation. ",
+        "paragraphId": 1795702698963000,
+        "recordId": 205515002,
+        "sentenceList": [
+          {
+            "endTime": 1551390,
+            "sentence": "And. ",
+            "startTime": 1550760,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 1565040,
+            "sentence": "Clarify, there is a slight difference between the batteries regulation and the eco design regulation, which means that, for example, The dpp service providers as they are set up under the eco design regulation.",
+            "startTime": 1552150,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 1569960,
+            "sentence": " They do not think they do not feature as an actor under the batteries regulation. ",
+            "startTime": 1565320,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 6"
+        },
+        "startTime": 1550760,
+        "unionId": "GfgkiSPvOKn8iE"
+      },
+      {
+        "endTime": 1590400,
+        "gmtCreate": 1795702698970,
+        "gmtModified": 1795702698970,
+        "nickName": "发言人 1",
+        "paragraph": "Okay, thank you to you both for the combined answer to this question. I'm going to go back to the slido to the next question that has25 people that are interested in it. And this question comes from Michael Liu. ",
+        "paragraphId": 1795702698973000,
+        "recordId": 205515002,
+        "sentenceList": [
+          {
+            "endTime": 1577520,
+            "sentence": "Okay, thank you to you both for the combined answer to this question.",
+            "startTime": 1572040,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 1587640,
+            "sentence": " I'm going to go back to the slido to the next question that has25 people that are interested in it.",
+            "startTime": 1578080,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 1590400,
+            "sentence": " And this question comes from Michael Liu. ",
+            "startTime": 1587960,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 1"
+        },
+        "startTime": 1572040,
+        "unionId": "GfgkiSPvOKn8iE"
+      },
+      {
+        "endTime": 1620740,
+        "gmtCreate": 1795702698980,
+        "gmtModified": 1795702698980,
+        "nickName": "发言人 1",
+        "paragraph": "Can a non-EU battery manufacturer, sorry, be verified and register battery passports itself when an EU importer places the battery on the market? Or must the registration come from the importer's account? I think similar type of question about who should be doing the registration. So perhaps Eve out or maybe Alex, you want to just confirm an answer to this specific question. ",
+        "paragraphId": 1795702698983000,
+        "recordId": 205515002,
+        "sentenceList": [
+          {
+            "endTime": 1604420,
+            "sentence": "Can a non-EU battery manufacturer, sorry, be verified and register battery passports itself when an EU importer places the battery on the market?",
+            "startTime": 1591300,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 1608860,
+            "sentence": " Or must the registration come from the importer's account? ",
+            "startTime": 1604780,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 1613910,
+            "sentence": "I think similar type of question about who should be doing the registration.",
+            "startTime": 1609750,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 1620740,
+            "sentence": " So perhaps Eve out or maybe Alex, you want to just confirm an answer to this specific question. ",
+            "startTime": 1614030,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 1"
+        },
+        "startTime": 1591300,
+        "unionId": "GfgkiSPvOKn8iE"
+      },
+      {
+        "endTime": 1642390,
+        "gmtCreate": 1795702698991,
+        "gmtModified": 1795702698991,
+        "nickName": "发言人 3",
+        "paragraph": "Yeah, when it comes to the battery passport, specifically the responsibility is such that it's in fact, the important that has to do this. This be aware that maybe this may be different for other battery passports in future. Sorry, other digital product passports in future for the battery passports. Indeed, in this case, the importer has to register. ",
+        "paragraphId": 1795702698995000,
+        "recordId": 205515002,
+        "sentenceList": [
+          {
+            "endTime": 1629790,
+            "sentence": "Yeah, when it comes to the battery passport, specifically the responsibility is such that it's in fact, the important that has to do this.",
+            "startTime": 1621990,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 1635510,
+            "sentence": " This be aware that maybe this may be different for other battery passports in future.",
+            "startTime": 1630310,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 1639790,
+            "sentence": " Sorry, other digital product passports in future for the battery passports.",
+            "startTime": 1636030,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 1642390,
+            "sentence": " Indeed, in this case, the importer has to register. ",
+            "startTime": 1640030,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 3"
+        },
+        "startTime": 1621990,
+        "unionId": "GfgkiSPvOKn8iE"
+      },
+      {
+        "endTime": 1665450,
+        "gmtCreate": 1795702699003,
+        "gmtModified": 1795702699003,
+        "nickName": "发言人 1",
+        "paragraph": "okay thank you eva so i'm going to come back to the raised hands so again with the naming please first name last name and the company that you are representing so please get ready i have fun young so i'm going to unmute you now. On the floor is please ask your question.",
+        "paragraphId": 1795702699008000,
+        "recordId": 205515002,
+        "sentenceList": [
+          {
+            "endTime": 1662450,
+            "sentence": "okay thank you eva so i'm going to come back to the raised hands so again with the naming please first name last name and the company that you are representing so please get ready i have fun young so i'm going to unmute you now. ",
+            "startTime": 1644590,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 1665450,
+            "sentence": "On the floor is please ask your question.",
+            "startTime": 1663450,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 1"
+        },
+        "startTime": 1644590,
+        "unionId": "GfgkiSPvOKn8iE"
+      },
+      {
+        "endTime": 1666770,
+        "gmtCreate": 1795702699015,
+        "gmtModified": 1795702699015,
+        "nickName": "发言人 5",
+        "paragraph": " Hi. ",
+        "paragraphId": 1795702699018000,
+        "recordId": 205515002,
+        "sentenceList": [
+          {
+            "endTime": 1666770,
+            "sentence": " Hi. ",
+            "startTime": 1666410,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 5"
+        },
+        "startTime": 1666410,
+        "unionId": "GfgkiSPvOKn8iE"
+      },
+      {
+        "endTime": 1668610,
+        "gmtCreate": 1795702699027,
+        "gmtModified": 1795702699027,
+        "nickName": "发言人 1",
+        "paragraph": " can you hear me? Yes, we can.",
+        "paragraphId": 1795702699030000,
+        "recordId": 205515002,
+        "sentenceList": [
+          {
+            "endTime": 1667810,
+            "sentence": " can you hear me?",
+            "startTime": 1667010,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 1668610,
+            "sentence": " Yes, we can.",
+            "startTime": 1668090,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 1"
+        },
+        "startTime": 1667010,
+        "unionId": "GfgkiSPvOKn8iE"
+      },
+      {
+        "endTime": 1679980,
+        "gmtCreate": 1795702699037,
+        "gmtModified": 1795702699037,
+        "nickName": "发言人 5",
+        "paragraph": " Please go ahead. Okay, so I'm from Yang, I'm from Pusuk. I and I have a question about the dictionary reference. We noticed that the current schema provided does not. ",
+        "paragraphId": 1795702699040000,
+        "recordId": 205515002,
+        "sentenceList": [
+          {
+            "endTime": 1669330,
+            "sentence": " Please go ahead.",
+            "startTime": 1668730,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 1672810,
+            "sentence": " Okay, so I'm from Yang, I'm from Pusuk.",
+            "startTime": 1669530,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 1676170,
+            "sentence": " I and I have a question about the dictionary reference.",
+            "startTime": 1673090,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 1679980,
+            "sentence": " We noticed that the current schema provided does not. ",
+            "startTime": 1676250,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 5"
+        },
+        "startTime": 1668730,
+        "unionId": "GfgkiSPvOKn8iE"
+      },
+      {
+        "endTime": 1704320,
+        "gmtCreate": 1795702699048,
+        "gmtModified": 1795702699048,
+        "nickName": "发言人 5",
+        "paragraph": "Could the dictionary reference that is stated in the standards on802223? So I want I want to know how will this requirement be expected to be implemented. Should implement implement add it as a additional property or should we just wait for further update? ",
+        "paragraphId": 1795702699052000,
+        "recordId": 205515002,
+        "sentenceList": [
+          {
+            "endTime": 1687080,
+            "sentence": "Could the dictionary reference that is stated in the standards on802223?",
+            "startTime": 1680200,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 1694000,
+            "sentence": " So I want I want to know how will this requirement be expected to be implemented.",
+            "startTime": 1687480,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 1704320,
+            "sentence": " Should implement implement add it as a additional property or should we just wait for further update? ",
+            "startTime": 1694280,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 5"
+        },
+        "startTime": 1680200,
+        "unionId": "GfgkiSPvOKn8iE"
+      },
+      {
+        "endTime": 1711300,
+        "gmtCreate": 1795702699058,
+        "gmtModified": 1795702699058,
+        "nickName": "发言人 1",
+        "paragraph": "Thank you. Who would like to take this one?",
+        "paragraphId": 1795702699061000,
+        "recordId": 205515002,
+        "sentenceList": [
+          {
+            "endTime": 1708820,
+            "sentence": "Thank you.",
+            "startTime": 1708060,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 1711300,
+            "sentence": " Who would like to take this one?",
+            "startTime": 1709380,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 1"
+        },
+        "startTime": 1708060,
+        "unionId": "GfgkiSPvOKn8iE"
+      },
+      {
+        "endTime": 1735850,
+        "gmtCreate": 1795702699069,
+        "gmtModified": 1795702699069,
+        "nickName": "发言人 4",
+        "paragraph": " I can, I can take this one. So if we look into the example serialization of the of the digital product passport. And and and then look into the api documentation which defines that the compressed serialization is the default one. Then this dictionary reference is not available in the compressed version so it doesn't exist in there. ",
+        "paragraphId": 1795702699072000,
+        "recordId": 205515002,
+        "sentenceList": [
+          {
+            "endTime": 1713620,
+            "sentence": " I can, I can take this one.",
+            "startTime": 1711980,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 1720790,
+            "sentence": " So if we look into the example serialization of the of the digital product passport. ",
+            "startTime": 1713740,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 1728930,
+            "sentence": "And and and then look into the api documentation which defines that the compressed serialization is the default one.",
+            "startTime": 1721450,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 1735850,
+            "sentence": " Then this dictionary reference is not available in the compressed version so it doesn't exist in there. ",
+            "startTime": 1729370,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 4"
+        },
+        "startTime": 1711980,
+        "unionId": "GfgkiSPvOKn8iE"
+      },
+      {
+        "endTime": 1745500,
+        "gmtCreate": 1795702699080,
+        "gmtModified": 1795702699080,
+        "nickName": "发言人 5",
+        "paragraph": "Okay, so it doesn't need to be in the compressed version, but should it be in the like full expression? ",
+        "paragraphId": 1795702699083000,
+        "recordId": 205515002,
+        "sentenceList": [
+          {
+            "endTime": 1745500,
+            "sentence": "Okay, so it doesn't need to be in the compressed version, but should it be in the like full expression? ",
+            "startTime": 1737940,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 5"
+        },
+        "startTime": 1737940,
+        "unionId": "GfgkiSPvOKn8iE"
+      },
+      {
+        "endTime": 1759580,
+        "gmtCreate": 1795702699091,
+        "gmtModified": 1795702699091,
+        "nickName": "发言人 4",
+        "paragraph": "It's not so there's a compressed and expanded versions of yeah. So the compressed doesn't have this this field at all. ",
+        "paragraphId": 1795702699095999,
+        "recordId": 205515002,
+        "sentenceList": [
+          {
+            "endTime": 1755980,
+            "sentence": "It's not so there's a compressed and expanded versions of yeah.",
+            "startTime": 1749260,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          },
+          {
+            "endTime": 1759580,
+            "sentence": " So the compressed doesn't have this this field at all. ",
+            "startTime": 1756180,
+            "unionId": "GfgkiSPvOKn8iE",
+            "wordList": []
+          }
+        ],
+        "speakerDisplay": {
+          "nickName": "发言人 4"
+        },
+        "startTime": 1749260,
+        "unionId": "GfgkiSPvOKn8iE"
+      }
+    ]
+  },
+  "success": true
+}

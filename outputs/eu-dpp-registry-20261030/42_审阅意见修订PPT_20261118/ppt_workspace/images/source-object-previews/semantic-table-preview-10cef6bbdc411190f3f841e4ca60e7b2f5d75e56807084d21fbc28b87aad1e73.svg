@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="1280" height="720" viewBox="0 0 1280 720"><g id="shape-9" data-pptx-object="graphic-frame" data-pptx-frame="38 202 1204 428" data-pptx-import-source="pptx" data-pptx-replace-with="table" data-pptx-native-authority="json" data-pptx-semantic-object="table">
+<rect x="38" y="202" width="235" height="52" fill="#2D638D" />
+<rect x="273" y="202" width="435" height="52" fill="#2D638D" />
+<rect x="708" y="202" width="534" height="52" fill="#2D638D" />
+<rect x="38" y="254" width="235" height="188" fill="#F1F6FB" />
+<rect x="273" y="254" width="435" height="188" fill="#FFFFFF" />
+<rect x="708" y="254" width="534" height="188" fill="#FFF6E6" />
+<rect x="38" y="442" width="235" height="188" fill="#F1F6FB" />
+<rect x="273" y="442" width="435" height="188" fill="#FFFFFF" />
+<rect x="708" y="442" width="534" height="188" fill="#FFF6E6" />
+<text x="52" y="232.66666667" text-anchor="start" xml:space="preserve" font-family="&quot;微软雅黑&quot;, sans-serif" font-size="22.93" fill="#FFFFFF" font-weight="bold" data-pptx-text-baseline="metrics-v1">功能项</text>
+<text x="287" y="232.66666667" text-anchor="start" xml:space="preserve" font-family="&quot;微软雅黑&quot;, sans-serif" font-size="22.93" fill="#FFFFFF" font-weight="bold" data-pptx-text-baseline="metrics-v1">系统侧处理</text>
+<text x="722" y="232.66666667" text-anchor="start" xml:space="preserve" font-family="&quot;微软雅黑&quot;, sans-serif" font-size="22.93" fill="#FFFFFF" font-weight="bold" data-pptx-text-baseline="metrics-v1">客户侧动作</text>
+<text x="52" y="284.66666667" text-anchor="start" xml:space="preserve" font-family="&quot;微软雅黑&quot;, sans-serif" font-size="22.93" fill="#234C6D" font-weight="bold" data-pptx-text-baseline="metrics-v1">手动补数据</text>
+<text x="287" y="284.66666667" text-anchor="start" xml:space="preserve" font-family="&quot;微软雅黑&quot;, sans-serif" font-size="22.93" fill="#243447" data-pptx-text-baseline="metrics-v1"><tspan>提供最新系统功能</tspan><tspan x="287" dy="27.52">支持护照数据重新创建</tspan></text>
+<text x="722" y="284.66666667" text-anchor="start" xml:space="preserve" font-family="&quot;微软雅黑&quot;, sans-serif" font-size="22.93" fill="#8A5912" font-weight="bold" data-pptx-text-baseline="metrics-v1"><tspan>使用最新系统功能</tspan><tspan x="722" dy="27.52">重新创建护照数据</tspan></text>
+<text x="52" y="472.66666667" text-anchor="start" xml:space="preserve" font-family="&quot;微软雅黑&quot;, sans-serif" font-size="22.93" fill="#234C6D" font-weight="bold" data-pptx-text-baseline="metrics-v1">系统割接方案</text>
+<text x="287" y="472.66666667" text-anchor="start" xml:space="preserve" font-family="&quot;微软雅黑&quot;, sans-serif" font-size="22.93" fill="#243447" data-pptx-text-baseline="metrics-v1"><tspan>提供数据补录功能</tspan><tspan x="287" dy="27.52">通过页面交互的方式</tspan><tspan>完成存量数据迁移</tspan></text>
+<text x="722" y="472.66666667" text-anchor="start" xml:space="preserve" font-family="&quot;微软雅黑&quot;, sans-serif" font-size="22.93" fill="#8A5912" font-weight="bold" data-pptx-text-baseline="metrics-v1"><tspan>配合确认迁移数据</tspan><tspan x="722" dy="27.52">手动补录部分新增字段</tspan></text>
+<line x1="38" y1="202" x2="273" y2="202" stroke-width="1" stroke="#D5E0EC" />
+<line x1="273" y1="202" x2="273" y2="254" stroke-width="1" stroke="#D5E0EC" />
+<line x1="38" y1="254" x2="273" y2="254" stroke-width="1" stroke="#D5E0EC" />
+<line x1="38" y1="202" x2="38" y2="254" stroke-width="1" stroke="#D5E0EC" />
+<line x1="273" y1="202" x2="708" y2="202" stroke-width="1" stroke="#D5E0EC" />
+<line x1="708" y1="202" x2="708" y2="254" stroke-width="1" stroke="#D5E0EC" />
+<line x1="273" y1="254" x2="708" y2="254" stroke-width="1" stroke="#D5E0EC" />
+<line x1="273" y1="202" x2="273" y2="254" stroke-width="1" stroke="#D5E0EC" />
+<line x1="708" y1="202" x2="1242" y2="202" stroke-width="1" stroke="#D5E0EC" />
+<line x1="1242" y1="202" x2="1242" y2="254" stroke-width="1" stroke="#D5E0EC" />
+<line x1="708" y1="254" x2="1242" y2="254" stroke-width="1" stroke="#D5E0EC" />
+<line x1="708" y1="202" x2="708" y2="254" stroke-width="1" stroke="#D5E0EC" />
+<line x1="38" y1="254" x2="273" y2="254" stroke-width="1" stroke="#D5E0EC" />
+<line x1="273" y1="254" x2="273" y2="442" stroke-width="1" stroke="#D5E0EC" />
+<line x1="38" y1="442" x2="273" y2="442" stroke-width="1" stroke="#D5E0EC" />
+<line x1="38" y1="254" x2="38" y2="442" stroke-width="1" stroke="#D5E0EC" />
+<line x1="273" y1="254" x2="708" y2="254" stroke-width="1" stroke="#D5E0EC" />
+<line x1="708" y1="254" x2="708" y2="442" stroke-width="1" stroke="#D5E0EC" />
+<line x1="273" y1="442" x2="708" y2="442" stroke-width="1" stroke="#D5E0EC" />
+<line x1="273" y1="254" x2="273" y2="442" stroke-width="1" stroke="#D5E0EC" />
+<line x1="708" y1="254" x2="1242" y2="254" stroke-width="1" stroke="#D5E0EC" />
+<line x1="1242" y1="254" x2="1242" y2="442" stroke-width="1" stroke="#D5E0EC" />
+<line x1="708" y1="442" x2="1242" y2="442" stroke-width="1" stroke="#D5E0EC" />
+<line x1="708" y1="254" x2="708" y2="442" stroke-width="1" stroke="#D5E0EC" />
+<line x1="38" y1="442" x2="273" y2="442" stroke-width="1" stroke="#D5E0EC" />
+<line x1="273" y1="442" x2="273" y2="630" stroke-width="1" stroke="#D5E0EC" />
+<line x1="38" y1="630" x2="273" y2="630" stroke-width="1" stroke="#D5E0EC" />
+<line x1="38" y1="442" x2="38" y2="630" stroke-width="1" stroke="#D5E0EC" />
+<line x1="273" y1="442" x2="708" y2="442" stroke-width="1" stroke="#D5E0EC" />
+<line x1="708" y1="442" x2="708" y2="630" stroke-width="1" stroke="#D5E0EC" />
+<line x1="273" y1="630" x2="708" y2="630" stroke-width="1" stroke="#D5E0EC" />
+<line x1="273" y1="442" x2="273" y2="630" stroke-width="1" stroke="#D5E0EC" />
+<line x1="708" y1="442" x2="1242" y2="442" stroke-width="1" stroke="#D5E0EC" />
+<line x1="1242" y1="442" x2="1242" y2="630" stroke-width="1" stroke="#D5E0EC" />
+<line x1="708" y1="630" x2="1242" y2="630" stroke-width="1" stroke="#D5E0EC" />
+<line x1="708" y1="442" x2="708" y2="630" stroke-width="1" stroke="#D5E0EC" />
+</g>
+</svg>

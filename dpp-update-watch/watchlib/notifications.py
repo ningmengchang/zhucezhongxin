@@ -11,9 +11,11 @@ import os
 from pathlib import Path
 import re
 import subprocess
+from urllib.parse import urlsplit, urlunsplit
 import uuid
 from zoneinfo import ZoneInfo
 
+from .sources import checked_url
 from .storage import now
 
 DEFAULT_EVENTS = ['resource_changed', 'page_changed', 'new_resource', 'check_failed']
@@ -36,6 +38,105 @@ def _time(value):
     return datetime.fromisoformat(value).astimezone(timezone.utc)
 
 
+def _official_source(value):
+    """Display only a validated official URL, never query credentials/fragments."""
+    if not isinstance(value, str) or any(ord(c) < 32 for c in value):
+        return None
+    try:
+        checked_url(value)
+        parsed = urlsplit(value)
+        if parsed.port not in {None, 443}:
+            return None
+    except (ValueError, TypeError):
+        return None
+    # Download UUID paths are sufficient for official links; query strings may
+    # contain signed URLs or tokens and must not be included in message bodies.
+    result = urlunsplit(('https', parsed.netloc, parsed.path or '/', '', ''))
+    return result if len(result) <= 700 else None
+
+
+def _short_scalar(value):
+    if isinstance(value, (dict, list, tuple)):
+        return None
+    if value is None:
+        return '未提供'
+    if isinstance(value, str):
+        if len(value) > 120 or '\n' in value or '\r' in value:
+            return None
+        if not value:
+            return '（空字符串）'
+        if value.lstrip().startswith(('{', '[')):
+            return None
+        # Do not echo query-bearing/credential-bearing URLs through old/new.
+        if value.startswith(('https://', 'http://')):
+            return _official_source(value)
+        return _safe_error(value)
+    if isinstance(value, (bool, int, float)):
+        return json.dumps(value, ensure_ascii=False)
+    return None
+
+
+def _page_change_details(changes):
+    """Read legacy whole-inventory snapshots as concrete changed document fields.
+
+    The stored event and already queued/delivered message are never rewritten.
+    New monitor versions normally supply individual changes directly.
+    """
+    for change in changes:
+        old, new = change.get('old'), change.get('new')
+        try:
+            before = json.loads(old) if isinstance(old, str) else old
+            after = json.loads(new) if isinstance(new, str) else new
+        except (ValueError, TypeError):
+            before = after = None
+        cards = lambda value: isinstance(value, list) and all(isinstance(x, dict) and isinstance(x.get('title'), str) for x in value)
+        if cards(before) and cards(after) and (before or after):
+            before_map = {x['title']: x for x in before}
+            after_map = {x['title']: x for x in after}
+            for title in sorted(set(before_map) | set(after_map)):
+                if title not in before_map or title not in after_map:
+                    yield {'path': title, 'rule': '新增文档' if title in after_map else '移除文档'}
+                    continue
+                for field, label in [('date', '发布日期'), ('url', '下载入口'), ('description', '文档说明')]:
+                    left, right = before_map[title].get(field), after_map[title].get(field)
+                    if left != right:
+                        yield {'path': title, 'rule': label + '变化', 'old': left, 'new': right}
+        else:
+            yield change
+
+
+def _change_lines(event):
+    changes = event.get('changes', [])
+    if not isinstance(changes, list):
+        return []
+    candidates = _page_change_details(changes) if event.get('kind') == 'page_changed' else iter(changes)
+    lines = []
+    for change in candidates:
+        if not isinstance(change, dict):
+            continue
+        path = _safe_error(change.get('path', '具体条目'))[:160]
+        rule = _safe_error(change.get('rule', change.get('impact', '内容调整')))[:100]
+        detail = path + '：' + rule
+        if 'old' in change and 'new' in change:
+            before, after = _short_scalar(change['old']), _short_scalar(change['new'])
+            if before is not None and after is not None and before != after:
+                detail += '（' + before + ' → ' + after + '）'
+        lines.append('  ' + detail)
+        if len(lines) == 4:
+            break
+    return lines
+
+
+def _version_text(value):
+    if isinstance(value, str):
+        values = [value]
+    elif isinstance(value, list):
+        values = [str(x) for x in value if isinstance(x, (str, int, float))]
+    else:
+        return None
+    return '、'.join(_safe_error(x)[:45] for x in values[:6])[:180] or None
+
+
 def _text(config, events, test=False):
     address = config.get('public_url', '监控页面')
     if test:
@@ -52,13 +153,20 @@ def _text(config, events, test=False):
         stamp = '刚才'
     lines = [title, '', stamp + '，监控记录了以下情况：']
     for event in events[:6]:
-        lines.append('• ' + str(event.get('title', '资源变化'))[:160])
-        lines.append(str(event.get('summary', ''))[:320])
+        lines.append('• ' + _safe_error(event.get('title', '资源变化'))[:160])
+        lines.append(_safe_error(event.get('summary', ''))[:320])
+        if event.get('kind') == 'resource_changed':
+            before = _version_text(event.get('versions_before'))
+            after = _version_text(event.get('versions_after'))
+            if before or after:
+                lines.append('版本：' + (before or '未识别') + ' → ' + (after or '未识别'))
+        source = _official_source(event.get('source_url'))
+        if source:
+            lines.append('官方来源：' + source)
         if event.get('severity') == 'high':
             lines.append('涉及可能影响兼容性的规则，请研发重点核对。')
-        for change in event.get('changes', [])[:2]:
-            if event.get('kind') == 'resource_changed':
-                lines.append('  ' + str(change.get('path', ''))[:140] + '：' + str(change.get('rule', change.get('impact', '内容调整')))[:100])
+        if event.get('kind') in {'page_changed', 'resource_changed'}:
+            lines.extend(_change_lines(event))
     if len(events) > 6:
         lines.append(f'还有 {len(events) - 6} 项，见监控页面。')
     report = events[0].get('report_url', '')

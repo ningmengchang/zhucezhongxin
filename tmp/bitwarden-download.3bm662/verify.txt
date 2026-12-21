@@ -1,0 +1,17 @@
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): false
+Verified using v3.1 scheme (APK Signature Scheme v3.1): false
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: CN=Bitwarden, OU=IT, O=Bitwarden
+Signer #1 certificate SHA-256 digest: de6ec91431557995297bf3e65bc80349bc603a04708160618c86bc9994171c90
+Signer #1 certificate SHA-1 digest: 6e8701765efcf3e53a5ba136c5147f43b91e28c2
+Signer #1 certificate MD5 digest: 5d4269ea4edc87bd222fa81f52b76642
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: ced0dcdc11bf5027aa8d80459cfade17983d321096a11d78540ca6b3cb09d077
+Signer #1 public key SHA-1 digest: 3be5c4fb1e53395359edfca766b2f861326dc88d
+Signer #1 public key MD5 digest: 799113ac68a83fc105569d7e01665467

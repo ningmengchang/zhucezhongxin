@@ -1,0 +1,249 @@
+{
+  "schema": "ppt-master.pptx-delivery-check.v1",
+  "status": "passed-with-advisories",
+  "file": {
+    "path": "/home/ningmengchang/Desktop/注册中心/outputs/eu-dpp-registry-20261030/40_系统升级策略PPT_20261118/护照模型升级4.0_全环节及系统升级策略版_20261118.pptx",
+    "bytes": 216336
+  },
+  "package": {
+    "zip_integrity": "passed",
+    "corrupt_member": null,
+    "duplicate_parts": [],
+    "canonical_part_collisions": [],
+    "parts": {
+      "entries": 78,
+      "unique": 78,
+      "slides": 22,
+      "notes": 2,
+      "masters": 3,
+      "layouts": 3,
+      "media": 2
+    },
+    "relationships": {
+      "problems": []
+    }
+  },
+  "slides": {
+    "count": 22,
+    "hidden_count": 0,
+    "hidden": []
+  },
+  "fonts": {
+    "theme": {
+      "title": {
+        "latin": "等线 Light",
+        "scripts": {
+          "Jpan": "游ゴシック Light",
+          "Hang": "맑은 고딕",
+          "Hans": "等线 Light",
+          "Hant": "新細明體"
+        }
+      },
+      "body": {
+        "latin": "等线",
+        "scripts": {
+          "Jpan": "游ゴシック",
+          "Hang": "맑은 고딕",
+          "Hans": "等线",
+          "Hant": "新細明體"
+        }
+      }
+    },
+    "declared": {
+      "latin": [
+        {
+          "value": "微软雅黑",
+          "count": 1081
+        },
+        {
+          "value": "+mn-lt",
+          "count": 243
+        },
+        {
+          "value": "Arial",
+          "count": 143
+        },
+        {
+          "value": "Microsoft YaHei",
+          "count": 98
+        },
+        {
+          "value": "等线",
+          "count": 13
+        },
+        {
+          "value": "等线 Light",
+          "count": 3
+        },
+        {
+          "value": "+mj-lt",
+          "count": 2
+        },
+        {
+          "value": "Times New Roman Bold",
+          "count": 1
+        }
+      ],
+      "ea": [
+        {
+          "value": "微软雅黑",
+          "count": 1081
+        },
+        {
+          "value": "+mn-ea",
+          "count": 251
+        },
+        {
+          "value": "Microsoft YaHei",
+          "count": 98
+        },
+        {
+          "value": "Arial",
+          "count": 27
+        },
+        {
+          "value": "宋体",
+          "count": 24
+        },
+        {
+          "value": "黑体",
+          "count": 3
+        },
+        {
+          "value": "+mj-ea",
+          "count": 2
+        },
+        {
+          "value": "等线",
+          "count": 2
+        },
+        {
+          "value": "Microsoft YaHei Bold",
+          "count": 1
+        }
+      ],
+      "cs": [
+        {
+          "value": "+mn-cs",
+          "count": 607
+        },
+        {
+          "value": "微软雅黑",
+          "count": 150
+        },
+        {
+          "value": "Microsoft YaHei",
+          "count": 98
+        },
+        {
+          "value": "Arial",
+          "count": 27
+        },
+        {
+          "value": "+mj-cs",
+          "count": 2
+        }
+      ]
+    },
+    "embedded_parts": [],
+    "portability_advisory_faces": [
+      "Microsoft YaHei Bold",
+      "Times New Roman Bold",
+      "微软雅黑",
+      "游ゴシック",
+      "游ゴシック Light",
+      "黑体"
+    ]
+  },
+  "media": {
+    "embedded_count": 2,
+    "external_count": 0,
+    "embedded": [
+      {
+        "part": "ppt/media/image2.png",
+        "kind": "image",
+        "content_type": "image/png",
+        "bytes": 49344,
+        "compressed_bytes": 46329,
+        "reference_count": 1,
+        "relationship_types": [
+          "http://schemas.openxmlformats.org/officeDocument/2006/relationships/image"
+        ]
+      },
+      {
+        "part": "ppt/media/image1.png",
+        "kind": "image",
+        "content_type": "image/png",
+        "bytes": 6153,
+        "compressed_bytes": 6094,
+        "reference_count": 2,
+        "relationship_types": [
+          "http://schemas.openxmlformats.org/officeDocument/2006/relationships/image"
+        ]
+      }
+    ],
+    "external": [],
+    "uncompressed_bytes": 55497,
+    "archive_compressed_bytes": 52423,
+    "share_of_archive": 0.242322,
+    "share_of_uncompressed_parts": 0.029642,
+    "top_contributors": [
+      {
+        "part": "ppt/media/image2.png",
+        "kind": "image",
+        "content_type": "image/png",
+        "bytes": 49344,
+        "compressed_bytes": 46329,
+        "reference_count": 1,
+        "relationship_types": [
+          "http://schemas.openxmlformats.org/officeDocument/2006/relationships/image"
+        ]
+      },
+      {
+        "part": "ppt/media/image1.png",
+        "kind": "image",
+        "content_type": "image/png",
+        "bytes": 6153,
+        "compressed_bytes": 6094,
+        "reference_count": 2,
+        "relationship_types": [
+          "http://schemas.openxmlformats.org/officeDocument/2006/relationships/image"
+        ]
+      }
+    ]
+  },
+  "motion": {
+    "transitions": {
+      "carrier_slide_count": 0,
+      "visual_effect_slide_count": 0,
+      "timed_advance_slide_count": 0,
+      "carrier_slides": [],
+      "visual_effect_slides": [],
+      "timed_advance_slides": [],
+      "effects": {}
+    },
+    "object_animations": {
+      "timing_slide_count": 0,
+      "object_animation_slide_count": 0,
+      "audio_timing_slide_count": 0,
+      "timing_slides": [],
+      "object_animation_slides": [],
+      "audio_timing_slides": []
+    }
+  },
+  "errors": [],
+  "advisories": [
+    {
+      "code": "font_portability",
+      "message": "Some fonts declared or referenced by the presentation are outside the common Office/OS portability set; target-system availability was not verified.",
+      "faces": [
+        "Microsoft YaHei Bold",
+        "Times New Roman Bold",
+        "微软雅黑",
+        "游ゴシック",
+        "游ゴシック Light",
+        "黑体"
+      ]
+    }
+  ]
+}

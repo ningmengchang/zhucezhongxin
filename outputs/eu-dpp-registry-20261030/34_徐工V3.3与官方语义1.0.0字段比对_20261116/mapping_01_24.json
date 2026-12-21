@@ -1,0 +1,354 @@
+[
+  {
+    "no": 1,
+    "official_paths": [
+      "PUB:$.batteryIdentification.serialNumber"
+    ],
+    "official_type": "string（非空），父对象batteryIdentification",
+    "assessment": "可对应",
+    "conversion": "来源定义明确为电池序列号，适合写入batteryIdentification.serialNumber，保留原24位/12位/DMC字符串及前导零；不能仅因字段叫barcode就写成Core.uniqueProductIdentifier或digitalProductPassportId。官方语义1.0.0不要求序列号固定24位。需要另行生成/维护UPI及护照实例标识；序列号本身不是可回读的HTTPS UPI。JSON示例p16为12位2233053A0666，与表中length=24需按源接口契约澄清。",
+    "evidence": [
+      "product/batteries/1.0.0/schemas/pub-batteries.schema.json:114",
+      "product/batteries/1.0.0/schemas/pub-batteries.schema.json:130",
+      "core/1.0.0/schemas/core.schema.json:8",
+      "core/1.0.0/schemas/core.schema.json:12",
+      "product/batteries/1.0.0/vocabs/battery-vocabulary.ttl:200"
+    ]
+  },
+  {
+    "no": 2,
+    "official_paths": [],
+    "official_type": "无直接对应；PUB.registrantIdentity是负责/注册主体身份名称string",
+    "assessment": "无直接对应",
+    "conversion": "来源说明是海关进出口登记号码（EORI类标识），应作为平台独立经济运营商标识保存；官方语义1.0.0没有同名EORI/经济运营商ID属性。不得直接将ID复制为registrantIdentity：该字段定义是注册和/或负责护照主体的身份[name]，必须另取真实负责主体名称/身份内容。p16示例值15又像内部ID，需源方确认究竟内部主键还是海关号码。",
+    "evidence": [
+      "product/batteries/1.0.0/vocabs/battery-vocabulary.ttl:44",
+      "product/batteries/1.0.0/vocabs/battery-vocabulary.ttl:53",
+      "product/batteries/1.0.0/schemas/pub-batteries.schema.json:10"
+    ]
+  },
+  {
+    "no": 3,
+    "official_paths": [
+      "PUB:$.manufacturerIdentification.manufacturerName"
+    ],
+    "official_type": "string（非空），父对象manufacturerIdentification",
+    "assessment": "可对应",
+    "conversion": "将来源英文全称嵌入manufacturerIdentification.manufacturerName，不能保留为顶层manufacturerName。官方父对象提供manufacturerName/manufacturerTradeName/manufacturerTrademark三选至少一项，不要求三项全有；该字符串本身不是多语言对象，也未限定只能英文。仅在该电池包公司确为护照对应成品电池的制造商时使用，不能取电芯供应商名称替代。",
+    "evidence": [
+      "product/batteries/1.0.0/schemas/pub-batteries.schema.json:17",
+      "product/batteries/1.0.0/schemas/pub-batteries.schema.json:20",
+      "product/batteries/1.0.0/schemas/pub-batteries.schema.json:42",
+      "product/batteries/1.0.0/vocabs/battery-vocabulary.ttl:56"
+    ]
+  },
+  {
+    "no": 4,
+    "official_paths": [
+      "PUB:$.manufacturerIdentification.manufacturerTrademark"
+    ],
+    "official_type": "string（非空），语义为制造商注册商标",
+    "assessment": "部分对应",
+    "conversion": "来源trademark定义和p16示例均为logo图片URL；官方manufacturerTrademark是manufacturerIdentification内的注册商标文本字符串，并非relatedResource图片对象。图片URL即使是string、可能通过纯类型校验，也不能证明已提供注册商标名称/标识含义；应补取可识别的注册商标文本后写入，原logo附件保留在平台扩展。不能把图片URL伪装成官方图片字段，不能凭URL推断商标。",
+    "evidence": [
+      "product/batteries/1.0.0/schemas/pub-batteries.schema.json:34",
+      "product/batteries/1.0.0/vocabs/battery-vocabulary.ttl:92",
+      "product/batteries/1.0.0/vocabs/battery-vocabulary.ttl:100"
+    ]
+  },
+  {
+    "no": 5,
+    "official_paths": [
+      "PUB:$.manufacturerPostalAddress"
+    ],
+    "official_type": "string（非空）",
+    "assessment": "可对应",
+    "conversion": "可将来源通讯/邮政地址作为manufacturerPostalAddress字符串，确保对应电池制造商且为可联系的完整地址。官方不是分省市区地址对象，也不是多语言map；保留实际语言文本，不擅自要求英文或拼接不存在的国家信息。源length=256是该接口限制，不是官方语义限制。",
+    "evidence": [
+      "product/batteries/1.0.0/schemas/pub-batteries.schema.json:52",
+      "product/batteries/1.0.0/vocabs/battery-vocabulary.ttl:104"
+    ]
+  },
+  {
+    "no": 6,
+    "official_paths": [
+      "PUB:$.manufacturerContactDetails.manufacturerWebsite"
+    ],
+    "official_type": "string，format=uri（非空）",
+    "assessment": "可对应",
+    "conversion": "重命名并嵌入manufacturerContactDetails.manufacturerWebsite。p16示例www.catl.com缺URI scheme，需确认真实可用站点后规范化为https://www.catl.com等绝对URI；不能将裸域名直接视为已满足URI格式。父对象提供时，网站或邮箱至少一项；此处不是relatedResource对象。",
+    "evidence": [
+      "product/batteries/1.0.0/schemas/pub-batteries.schema.json:59",
+      "product/batteries/1.0.0/schemas/pub-batteries.schema.json:62",
+      "product/batteries/1.0.0/schemas/pub-batteries.schema.json:79",
+      "product/batteries/1.0.0/vocabs/battery-vocabulary.ttl:128"
+    ]
+  },
+  {
+    "no": 7,
+    "official_paths": [
+      "PUB:$.manufacturerContactDetails.manufacturerEmail"
+    ],
+    "official_type": "string，format=uri（非空）",
+    "assessment": "可对应",
+    "conversion": "嵌入manufacturerContactDetails.manufacturerEmail，并将裸邮箱地址转换成mailto:URI，例如mailto:CATL-MKT-PR-GLOBAL5@catl.com；避免重复添加mailto:。官方字段为URI字符串，不是普通email format或多语言对象；父对象网站/邮箱至少一项，不要求两者都填。",
+    "evidence": [
+      "product/batteries/1.0.0/schemas/pub-batteries.schema.json:70",
+      "product/batteries/1.0.0/schemas/pub-batteries.schema.json:79",
+      "product/batteries/1.0.0/shapes/pub-batteries-shapes.ttl:525"
+    ]
+  },
+  {
+    "no": 8,
+    "official_paths": [
+      "PUB:$.manufacturingDate"
+    ],
+    "official_type": "string，pattern=^\\d{4}-\\d{2}$",
+    "assessment": "可对应",
+    "conversion": "统一输出YYYY-MM。字段表称披露到年月，但p16实际示例为2026-02-05；应先校验来源真实日期，再按接口业务明确取制造年月2026-02，不得原样传完整日期/时间戳。不能仅截前7位接受无效日期，也不要自行使用接收日期代替制造日期。",
+    "evidence": [
+      "product/batteries/1.0.0/schemas/pub-batteries.schema.json:186",
+      "product/batteries/1.0.0/vocabs/battery-vocabulary.ttl:284"
+    ]
+  },
+  {
+    "no": 9,
+    "official_paths": [
+      "PUB:$.manufacturingPlace.manufacturingCity",
+      "PUB:$.manufacturingPlace.manufacturingRegion",
+      "PUB:$.manufacturingPlace.manufacturingCountry"
+    ],
+    "official_type": "object{manufacturingCountry:string(三位大写), manufacturingCity?:string, manufacturingRegion?:string}；国家必填，城市/地区至少一项",
+    "assessment": "部分对应",
+    "conversion": "来源是一个城镇区域/完整中文地址字符串，官方需要结构化manufacturingPlace对象。需将已确认城市/地区分别映射并补充真实三位大写国家代码，例如CHN；国家必须独立提供，不能把整个地址字符串直接赋给父对象，也不能因为地址含中文就自动认定国家。来源地址与制造商通讯地址相同不代表实际生产地点必然相同。城市和地区可择一，国家不能省略。",
+    "evidence": [
+      "product/batteries/1.0.0/schemas/pub-batteries.schema.json:150",
+      "product/batteries/1.0.0/schemas/pub-batteries.schema.json:167",
+      "product/batteries/1.0.0/schemas/pub-batteries.schema.json:176",
+      "product/batteries/1.0.0/vocabs/battery-vocabulary.ttl:236"
+    ]
+  },
+  {
+    "no": 10,
+    "official_paths": [
+      "PUB:$.batteryCategory"
+    ],
+    "official_type": "string（官方受控类别完整URI）",
+    "assessment": "可对应",
+    "conversion": "将中文/简称按电池实际类别映射成完整词表URI：电动汽车电池→https://repository.product-passport.ec.europa.eu/product/batteries/vocabs/battery-category#electricVehicleBattery；LMT→同前缀lightMeansOfTransportBattery；工业→同前缀industrialBattery。不能直接传中文、EV/EVB/IND短码或显示标签。徐工车辆用途不自动等于EV，应由实际电池用途确认对应子组；同时匹配所选EV/LMT/IND语义模型。",
+    "evidence": [
+      "product/batteries/1.0.0/schemas/pub-batteries.schema.json:88",
+      "product/batteries/1.0.0/vocabs/battery-category.ttl:30",
+      "product/batteries/1.0.0/vocabs/battery-category.ttl:41",
+      "product/batteries/1.0.0/vocabs/battery-category.ttl:52",
+      "product/batteries/1.0.0/shapes/pub-batteries-shapes.ttl:68"
+    ]
+  },
+  {
+    "no": 11,
+    "official_paths": [
+      "PUB:$.batteryWeight"
+    ],
+    "official_type": "object{unit:string(gram或kilogram完整URI),value:number}",
+    "assessment": "可对应",
+    "conversion": "来源String需拆数值与单位，例如p65的535kg转换为{unit:\"https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#kilogram\",value:535}；不得传\"535kg\"或字符串\"535\"作为value。确认该平均/设计重量是本型号电池总质量，不能混用电芯、模块或整车质量；遇到缺单位/复合文本须确认，不能默认为kg。",
+    "evidence": [
+      "product/batteries/1.0.0/schemas/pub-batteries.schema.json:194",
+      "core/1.0.0/schemas/common.schema.json:36",
+      "product/batteries/1.0.0/shapes/pub-batteries-shapes.ttl:117",
+      "product/batteries/1.0.0/vocabs/battery-vocabulary.ttl:296"
+    ]
+  },
+  {
+    "no": 12,
+    "official_paths": [
+      "RES3:$.batteryStatus"
+    ],
+    "official_type": "string（官方受控状态完整URI）",
+    "assessment": "可对应",
+    "conversion": "将来源Original等显示值明确映射为https://repository.product-passport.ec.europa.eu/product/batteries/vocabs/battery-status#original；其余按实际状态映射reused、repurposed、remanufactured、waste。区分再使用与改变用途，不能统一成“再制造利用”。该字段属于单电池受限RES3，不是公开PUB，也不是Core.dppStatus（护照资源有效性状态）。",
+    "evidence": [
+      "product/batteries/1.0.0/schemas/res3-batteries.schema.json:19",
+      "product/batteries/1.0.0/vocabs/battery-status.ttl:22",
+      "product/batteries/1.0.0/vocabs/battery-vocabulary.ttl:1023"
+    ]
+  },
+  {
+    "no": 13,
+    "official_paths": [],
+    "official_type": "无独立DoC编号属性；euDeclarationOfConformity为relatedResource对象",
+    "assessment": "无直接对应",
+    "conversion": "官方1.0.0没有独立euDeclarationOfConformityId属性。来源CE声明编号应在平台扩展保留并用于关联正确电池声明文件；可在可选resourceTitle中作为标题补充，但resourceTitle不是专用编号字段，不能用编号替代euDeclarationOfConformity.url或数字护照标识。",
+    "evidence": [
+      "product/batteries/1.0.0/schemas/pub-batteries.schema.json:355",
+      "core/1.0.0/schemas/common.schema.json:15",
+      "core/1.0.0/schemas/common.schema.json:25",
+      "product/batteries/1.0.0/vocabs/battery-vocabulary.ttl:608"
+    ]
+  },
+  {
+    "no": 14,
+    "official_paths": [
+      "PUB:$.euDeclarationOfConformity"
+    ],
+    "official_type": "relatedResource object{contentType:string,url:string(uri),resourceTitle?:string,language?:string(xx-XX)}",
+    "assessment": "部分对应",
+    "conversion": "来源附件链接需包装relatedResource对象，至少补url与实际contentType，标题和语言可选。确认文件是本成品电池的欧盟符合性声明，编号/版本可关联13号字段；不能把裸URL直接当对象，不能因“盖章版”就声称官方必须盖章/PDF，更不能使用整车CoC替代。contentType应按真实文件确认；源2048长度不等于官方上限。",
+    "evidence": [
+      "product/batteries/1.0.0/schemas/pub-batteries.schema.json:355",
+      "core/1.0.0/schemas/common.schema.json:15",
+      "core/1.0.0/schemas/common.schema.json:33",
+      "product/batteries/1.0.0/vocabs/battery-vocabulary.ttl:608"
+    ]
+  },
+  {
+    "no": 15,
+    "official_paths": [],
+    "official_type": "无独立technicalDocumentation/试验大纲属性；RES2.complianceTestReportResults仅为证明合规的测试报告结果资源",
+    "assessment": "无直接对应",
+    "conversion": "来源明确为性能/耐久内部自评的试验大纲，属于方法/计划文件，不是已经完成的测试报告结果，不能只因都是技术文件就直接等同complianceTestReportResults。原文件作为平台技术资料附件保留；只有其中包含实际测试结果且足以证明适用合规要求时，才可纳入报告结果资源的组织方案。不得把大纲当作安全措施或欧盟符合性声明。",
+    "evidence": [
+      "product/batteries/1.0.0/schemas/res2-batteries.schema.json:7",
+      "product/batteries/1.0.0/vocabs/battery-vocabulary.ttl:807",
+      "product/batteries/1.0.0/vocabs/battery-vocabulary.ttl:816",
+      "core/1.0.0/schemas/common.schema.json:15"
+    ]
+  },
+  {
+    "no": 16,
+    "official_paths": [
+      "RES2:$.complianceTestReportResults"
+    ],
+    "official_type": "relatedResource object{contentType:string,url:string(uri),resourceTitle?:string,language?:string(xx-XX)}",
+    "assessment": "部分对应",
+    "conversion": "来源为性能/耐久合规自评测试报告，可作为证明相应适用要求的报告结果资源候选，需确认实际内容并包装url/contentType等元数据。其覆盖范围不能自动代表所有《电池法规》及其授权/实施法要求都已合规；无需一概要求第三方，不能仅凭文件名判断有效性。官方是单个relatedResource对象；多个报告须由源方组织成一个可访问的报告结果汇集资源，不能擅自改成URL数组。权限应RES2，而非公开。",
+    "evidence": [
+      "product/batteries/1.0.0/schemas/res2-batteries.schema.json:7",
+      "core/1.0.0/schemas/common.schema.json:15",
+      "product/batteries/1.0.0/vocabs/battery-vocabulary.ttl:807",
+      "product/batteries/1.0.0/vocabs/battery-vocabulary.ttl:815"
+    ]
+  },
+  {
+    "no": 17,
+    "official_paths": [
+      "PUB:$.separateCollectionSymbol"
+    ],
+    "official_type": "boolean，const=true",
+    "assessment": "部分对应",
+    "conversion": "来源为分类收集标识图片URL，官方字段却是boolean且固定true。应依据真实电池是否已标有要求的分类收集符号作合规确认，再填true；图片只作平台扩展证明。非空URL、可下载图片并不能自动证明实际电池已贴标；未确认时应报资料/标识缺口，不能机械地URL非空→true，也不能将URL或false直接提交。",
+    "evidence": [
+      "product/batteries/1.0.0/schemas/pub-batteries.schema.json:336",
+      "product/batteries/1.0.0/shapes/pub-batteries-shapes.ttl:396",
+      "product/batteries/1.0.0/vocabs/battery-vocabulary.ttl:584"
+    ]
+  },
+  {
+    "no": 18,
+    "official_paths": [
+      "PUB:$.wasteBatteryPreventionManagementInfo.batteryLabelSymbolMeaning"
+    ],
+    "official_type": "multiLanguage object（至少一个xx-XX语言键，对应解释文本）",
+    "assessment": "部分对应",
+    "conversion": "字段名可对应标签/符号含义，但来源String且p16示例为文件/页面URL，官方为嵌套多语言文本对象。需取得真实简明解释，按实际语言填如{\"en-IE\":\"The crossed-out wheelie bin symbol indicates separate collection is required.\"}；不能只把链接当成释义，不能凭空翻译或给中文文本标英文语言键。依父对象wasteBatteryPreventionManagementInfo组织，不设同名顶层字段。",
+    "evidence": [
+      "product/batteries/1.0.0/schemas/pub-batteries.schema.json:412",
+      "core/1.0.0/schemas/common.schema.json:8",
+      "product/batteries/1.0.0/vocabs/battery-vocabulary.ttl:728"
+    ]
+  },
+  {
+    "no": 19,
+    "official_paths": [
+      "PUB:$.chemicalSymbol"
+    ],
+    "official_type": "array<string>（去重、官方化学符号完整URI）",
+    "assessment": "部分对应",
+    "conversion": "来源为镉/铅标识图片URL，需根据真实标识含义映射至https://repository.product-passport.ec.europa.eu/product/batteries/vocabs/battery-chemical-symbol#cadmiumSymbol、同前缀leadSymbol或noneSymbol；若镉铅均需标识则提供两个对应URI，不能将图片URL直接传入。noneSymbol只能表达确实无相应标识的情况，不能与镉/铅符号混用造成语义自相矛盾。不要从文件名或图片存在自动推断是否超阈值，保留来源实物/检测依据。与17号separateCollectionSymbol是两个字段。",
+    "evidence": [
+      "product/batteries/1.0.0/schemas/pub-batteries.schema.json:343",
+      "product/batteries/1.0.0/vocabs/battery-chemical-symbol.ttl:26",
+      "product/batteries/1.0.0/vocabs/battery-chemical-symbol.ttl:35",
+      "product/batteries/1.0.0/vocabs/battery-chemical-symbol.ttl:44",
+      "product/batteries/1.0.0/vocabs/battery-vocabulary.ttl:596"
+    ]
+  },
+  {
+    "no": 20,
+    "official_paths": [
+      "PUB:$.criticalRawMaterials"
+    ],
+    "official_type": "array<string>（去重、官方关键原材料完整URI）",
+    "assessment": "可对应",
+    "conversion": "来源筛选条件“超过电池包总重量0.1%”与官方词表more than 0.1% weight by weight可对应；需确认统计对象确为本成品电池。将copper、graphite、phosphorus等经过官方词表查验的代码，转为https://repository.product-passport.ec.europa.eu/core/vocabs/critical-raw-material#加官方notation的完整URI并去重；不能把短码数组原样传出，也不能将所有元素或全部BOM材料都视为关键原材料。不是元素的关键原材料同样应按词表处理。",
+    "evidence": [
+      "product/batteries/1.0.0/schemas/pub-batteries.schema.json:234",
+      "product/batteries/1.0.0/vocabs/battery-vocabulary.ttl:356",
+      "product/batteries/1.0.0/vocabs/battery-vocabulary.ttl:365",
+      "product/batteries/1.0.0/shapes/pub-batteries-shapes.ttl:191",
+      "core/1.0.0/vocabs/critical-raw-material.ttl:25"
+    ]
+  },
+  {
+    "no": 21,
+    "official_paths": [
+      "PUB:$.batteryChemistry"
+    ],
+    "official_type": "array<string>（去重、官方电池化学体系完整URI）",
+    "assessment": "可对应",
+    "conversion": "来源单String（p16为LFP）需映射成官方URI数组，如[\"https://repository.product-passport.ec.europa.eu/product/batteries/vocabs/battery-chemistry#lithiumIonLFP\"]。Pb→leadAcid、Ni-Cd→nickelCadmium、Ni-MH→nickelMetalHydride、Li-ion NMC→lithiumIonNMC、LMO→lithiumIonLMO、NCA→lithiumIonNCA、Li-metal→lithiumMetal、Na-ion→sodiumIon，均加同一词表完整前缀；复合体系逐项确认去重，不能把自由说明直接当代码。官方还含lithiumIonLCO，源枚举未列不代表官方不支持。",
+    "evidence": [
+      "product/batteries/1.0.0/schemas/pub-batteries.schema.json:206",
+      "product/batteries/1.0.0/vocabs/battery-chemistry.ttl:28",
+      "product/batteries/1.0.0/vocabs/battery-chemistry.ttl:64",
+      "product/batteries/1.0.0/vocabs/battery-chemistry.ttl:82",
+      "product/batteries/1.0.0/shapes/pub-batteries-shapes.ttl:153"
+    ]
+  },
+  {
+    "no": 22,
+    "official_paths": [
+      "RES1:$.detailedComposition"
+    ],
+    "official_type": "multiLanguage object（至少一个xx-XX语言键，对应详细组成文本）",
+    "assessment": "部分对应",
+    "conversion": "来源描述是含量超过电池总重量1%的“化学元素清单”，p38真实示例却给附件URL；官方要求详细组成，包括正极、负极、电解液使用的材料，并以多语言自由文本表达。元素清单/附件链接均不能直接等同完整的材料组成文本；需提取并组织三部分材料信息，不能把LFP化学体系标签当详细组成。1%是来源筛选规则，官方1.0.0此字段未编码该阈值，不得称其为官方固定阈值；需核对筛选是否遗漏所需详细材料信息。原附件可保留平台扩展，官方输出转为真实语言文本，披露权限为RES1。",
+    "evidence": [
+      "product/batteries/1.0.0/schemas/res1-batteries.schema.json:7",
+      "core/1.0.0/schemas/common.schema.json:8",
+      "product/batteries/1.0.0/vocabs/battery-vocabulary.ttl:752",
+      "product/batteries/1.0.0/vocabs/battery-vocabulary.ttl:761"
+    ]
+  },
+  {
+    "no": 23,
+    "official_paths": [
+      "PUB:$.hazardousSubstances"
+    ],
+    "official_type": "array<string>（自由文本元素，去重）",
+    "assessment": "部分对应",
+    "conversion": "来源Array<Object>没有在当前72字段表定义对象内部结构，不能假定含name/CAS/concentration键；需源方给出对象合同后，将每项真实有害物质信息提取/格式化为官方字符串数组并去重，保留CAS/浓度等扩展信息。官方此字段是电池中除汞/镉/铅外的有害物质，不等同“仅SVHC且含量超规格”的违规清单；即使检测合规，也可能需要披露实际存在的有害物质。应核对来源筛选覆盖范围，不能默认空数组满足SHACL（其minCount=1），也不能编造无有害物质值。",
+    "evidence": [
+      "product/batteries/1.0.0/schemas/pub-batteries.schema.json:218",
+      "product/batteries/1.0.0/vocabs/battery-vocabulary.ttl:332",
+      "product/batteries/1.0.0/vocabs/battery-vocabulary.ttl:340",
+      "product/batteries/1.0.0/vocabs/battery-vocabulary.ttl:341",
+      "product/batteries/1.0.0/shapes/pub-batteries-shapes.ttl:177"
+    ]
+  },
+  {
+    "no": 24,
+    "official_paths": [
+      "PUB:$.wasteBatteryPreventionManagementInfo.batterySubstancesImpact"
+    ],
+    "official_type": "multiLanguage object（至少一个xx-XX语言键，对应影响说明文本）",
+    "assessment": "部分对应",
+    "conversion": "将来源String放入wasteBatteryPreventionManagementInfo.batterySubstancesImpact多语言对象，并依据文本真实语言选择键。官方范围是电池所含物质对环境、人类健康和人员安全的影响；来源只写社会/人类健康安全，需确认实际说明覆盖环境影响，不能因描述相似就认为已完整。它不是23号hazardousSubstances对象中的某个子属性，也不能把单个检测结果或图片URL当影响说明。",
+    "evidence": [
+      "product/batteries/1.0.0/schemas/pub-batteries.schema.json:418",
+      "core/1.0.0/schemas/common.schema.json:8",
+      "product/batteries/1.0.0/vocabs/battery-vocabulary.ttl:740",
+      "product/batteries/1.0.0/vocabs/battery-vocabulary.ttl:748"
+    ]
+  }
+]

@@ -1,0 +1,56 @@
+{
+  "source": "../41_最新PPT审阅_20261118/护照模型升级4.0_客户配合全环节细化版_20261118(1).pptx",
+  "authorization": "用户明确要求先按照审阅方案实现；该授权覆盖前轮审阅意见中的内容和排版调整。",
+  "output_roster": [
+    {
+      "pages": "1–17",
+      "action": "referenced",
+      "reason": "保持原稿及第17页影响面总览"
+    },
+    {
+      "page": 18,
+      "action": "edited",
+      "reason": "API标题明确化、WMS绿色状态及条件换行"
+    },
+    {
+      "page": 19,
+      "action": "edited",
+      "reason": "系统功能标题明确化、期初静态数据口径统一"
+    },
+    {
+      "page": 20,
+      "action": "edited",
+      "reason": "总览映射、凭证清单与新增功能的计划时态"
+    },
+    {
+      "page": 21,
+      "action": "edited",
+      "reason": "割接路径及旧护照/二维码衔接的共同确认责任"
+    },
+    {
+      "page": 22,
+      "action": "edited",
+      "reason": "动态接口过渡确认与恢复正常创建闭环"
+    },
+    {
+      "page": 23,
+      "action": "edited",
+      "reason": "客户行动清单、责任角色与完成节点统一表格"
+    }
+  ],
+  "content_sources": [
+    "用户本轮实施授权",
+    "前轮审阅意见",
+    "源PPT第17—23页",
+    "本对话已确认内容"
+  ],
+  "fact_boundary": "不指定尚未确认的动态接口技术方案；不承诺护照ID或二维码URL不变；不新增EU凭证类型或具体日历期限。",
+  "modules": {
+    "notes": "preserve",
+    "narration": "off",
+    "transitions": "preserve",
+    "object_animation": "preserve",
+    "native_tables": "on"
+  },
+  "page_count": 23
+}

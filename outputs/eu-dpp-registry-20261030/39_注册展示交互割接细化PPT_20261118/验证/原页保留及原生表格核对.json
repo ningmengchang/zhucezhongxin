@@ -1,0 +1,144 @@
+{
+  "result": "passed",
+  "slide_count": 21,
+  "source_slide_count": 20,
+  "unchanged_pages": [
+    {
+      "source_page": 1,
+      "output_page": 1,
+      "xml_identical": true
+    },
+    {
+      "source_page": 2,
+      "output_page": 2,
+      "xml_identical": true
+    },
+    {
+      "source_page": 3,
+      "output_page": 3,
+      "xml_identical": true
+    },
+    {
+      "source_page": 4,
+      "output_page": 4,
+      "xml_identical": true
+    },
+    {
+      "source_page": 5,
+      "output_page": 5,
+      "xml_identical": true
+    },
+    {
+      "source_page": 6,
+      "output_page": 6,
+      "xml_identical": true
+    },
+    {
+      "source_page": 7,
+      "output_page": 7,
+      "xml_identical": true
+    },
+    {
+      "source_page": 8,
+      "output_page": 8,
+      "xml_identical": true
+    },
+    {
+      "source_page": 9,
+      "output_page": 9,
+      "xml_identical": true
+    },
+    {
+      "source_page": 10,
+      "output_page": 10,
+      "xml_identical": true
+    },
+    {
+      "source_page": 11,
+      "output_page": 11,
+      "xml_identical": true
+    },
+    {
+      "source_page": 12,
+      "output_page": 12,
+      "xml_identical": true
+    },
+    {
+      "source_page": 13,
+      "output_page": 13,
+      "xml_identical": true
+    },
+    {
+      "source_page": 14,
+      "output_page": 14,
+      "xml_identical": true
+    },
+    {
+      "source_page": 15,
+      "output_page": 15,
+      "xml_identical": true
+    },
+    {
+      "source_page": 16,
+      "output_page": 16,
+      "xml_identical": true
+    },
+    {
+      "source_page": 17,
+      "output_page": 17,
+      "xml_identical": true
+    },
+    {
+      "source_page": 18,
+      "output_page": 18,
+      "xml_identical": true
+    },
+    {
+      "source_page": 20,
+      "output_page": 21,
+      "xml_identical": true
+    }
+  ],
+  "native_master_layouts_identical": true,
+  "native_tables": {
+    "19": {
+      "rows": 6,
+      "columns": 3,
+      "text": [
+        "功能项",
+        "系统侧处理",
+        "客户侧动作",
+        "02 护照注册\n注册模块",
+        "系统升级",
+        "无需处理",
+        "02 护照注册\nEU Registry凭证管理",
+        "全新功能\n由系统升级完成",
+        "提供相关EU凭证",
+        "03 数据展示环节\n护照扫码页改动",
+        "系统升级",
+        "无需处理",
+        "04 欧盟注册中心交互\nJTC 24接口改动",
+        "系统升级",
+        "无需处理",
+        "04 欧盟注册中心交互\n语义模型1.0转换逻辑",
+        "系统升级",
+        "无需处理"
+      ]
+    },
+    "20": {
+      "rows": 3,
+      "columns": 3,
+      "text": [
+        "功能项",
+        "系统侧处理",
+        "客户侧动作",
+        "手动补数据",
+        "提供最新系统功能\n支持护照数据重新创建",
+        "使用最新系统功能\n重新创建护照数据\n原有护照数据可由IT删除",
+        "系统割接方案",
+        "提供数据补录功能\n尽可能完成存量数据迁移",
+        "配合确认迁移数据\n手动补录部分新增字段"
+      ]
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "returncode": 0,
+  "stdout": "convert /home/ningmengchang/Desktop/注册中心/outputs/eu-dpp-registry-20261030/36_4.0客户告知函_精简版_20261117/复创电池护照语义模型4.0升级告知函_客户精简版_20261117.docx as a Writer document -> /home/ningmengchang/Desktop/注册中心/outputs/eu-dpp-registry-20261030/36_4.0客户告知函_精简版_20261117/验证/复创电池护照语义模型4.0升级告知函_客户精简版_20261117.pdf using filter : writer_pdf_Export\n",
+  "stderr": "Warning: failed to launch javaldx - java may not function correctly\n",
+  "font_note": "字体声明和水印保持模板原样；本地预览沿用已记录的缺字回退配置。"
+}

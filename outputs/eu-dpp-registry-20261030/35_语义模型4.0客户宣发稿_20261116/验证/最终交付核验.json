@@ -1,0 +1,50 @@
+{
+  "file": "/home/ningmengchang/Desktop/注册中心/outputs/eu-dpp-registry-20261030/35_语义模型4.0客户宣发稿_20261116/复创电池护照语义模型4.0升级说明与实施计划_20261116.docx",
+  "size": 1905163,
+  "sha256": "6b80aee32ec1093dbfd073b71c1440c2ac02cafb006cd483ba0363fdf5c7b347",
+  "preview_pages": 6,
+  "short_visible_characters": 339,
+  "protected_template_parts": {
+    "word/_rels/fontTable.xml.rels": true,
+    "word/_rels/header3.xml.rels": true,
+    "word/_rels/header2.xml.rels": true,
+    "word/fontTable.xml": true,
+    "word/header2.xml": true,
+    "word/theme/theme1.xml": true,
+    "word/header1.xml": true,
+    "word/header3.xml": true,
+    "word/fonts/font1.odttf": true,
+    "word/media/image5.png": true,
+    "word/styles.xml": true,
+    "word/fonts/font9.odttf": true,
+    "word/fonts/font8.odttf": true,
+    "word/fonts/font7.odttf": true,
+    "word/fonts/font6.odttf": true,
+    "word/fonts/font5.odttf": true,
+    "word/fonts/font4.odttf": true,
+    "word/fonts/font3.odttf": true,
+    "word/fonts/font2.odttf": true,
+    "word/fonts/font10.odttf": true
+  },
+  "section_settings_identical": true,
+  "all_XML_parse": true,
+  "ZIP_integrity": true,
+  "native_tables": [
+    [
+      7,
+      2
+    ],
+    [
+      7,
+      3
+    ],
+    [
+      6,
+      3
+    ]
+  ],
+  "legacy_body_content_removed": true,
+  "PDF_CJK_coverage_missing": {},
+  "visual_review": "六页逐页检查；两张密集表格页放大核对；表格与注释未跨页分离，计划表完整。",
+  "font_limitation": "最终DOCX保留模板字体声明及内嵌子集；本地缺少完整仿宋及方正小标宋，预览存在字体回退，未将替代字体写入最终DOCX。"
+}

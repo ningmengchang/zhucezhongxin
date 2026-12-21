@@ -1,0 +1,650 @@
+[
+  {
+    "no": 1,
+    "page": 5,
+    "chinese_name": "电池barcode",
+    "description": "电池本体唯一标识符，即电池序列号，一般是国标24位码或12位系统码，或已执行的DMC码",
+    "name": "batteryBarcode",
+    "type": "String",
+    "length": "24"
+  },
+  {
+    "no": 2,
+    "page": 5,
+    "chinese_name": "经济运营商ID",
+    "description": "企业在欧盟做进出口报关时用的海关登记号码",
+    "name": "responsibleEconomicOperatorId",
+    "type": "String",
+    "length": "64"
+  },
+  {
+    "no": 3,
+    "page": 5,
+    "chinese_name": "电池包制造商名称",
+    "description": "电池制造公司的英文全称",
+    "name": "manufacturerName",
+    "type": "String",
+    "length": "128"
+  },
+  {
+    "no": 4,
+    "page": 5,
+    "chinese_name": "注册商标",
+    "description": "电池制造公司logo图片",
+    "name": "trademark",
+    "type": "String",
+    "length": "2048"
+  },
+  {
+    "no": 5,
+    "page": 5,
+    "chinese_name": "通讯地址",
+    "description": "电池制造公司通讯或邮政地址",
+    "name": "manufacturerPostalAddress",
+    "type": "String",
+    "length": "256"
+  },
+  {
+    "no": 6,
+    "page": 5,
+    "chinese_name": "官网",
+    "description": "电池制造公司的官方网站链接",
+    "name": "manufacturerWebAddress",
+    "type": "String",
+    "length": "64"
+  },
+  {
+    "no": 7,
+    "page": 5,
+    "chinese_name": "e-mail",
+    "description": "电池制造公司公开对外的邮箱号码",
+    "name": "manufacturerEmail",
+    "type": "String",
+    "length": "64"
+  },
+  {
+    "no": 8,
+    "page": 5,
+    "chinese_name": "制造日期",
+    "description": "电池生产下线时间，披露到年月",
+    "name": "manufacturingDate",
+    "type": "String",
+    "length": "24"
+  },
+  {
+    "no": 9,
+    "page": 5,
+    "chinese_name": "制造地址",
+    "description": "电池制造组装的城镇区域",
+    "name": "manufacturingPlace",
+    "type": "String",
+    "length": "256"
+  },
+  {
+    "no": 10,
+    "page": 5,
+    "chinese_name": "电池种类",
+    "description": "用于区分工业电池、动力电池、LMT电池用途",
+    "name": "batteryCategory",
+    "type": "String",
+    "length": "64"
+  },
+  {
+    "no": 11,
+    "page": 6,
+    "chinese_name": "电池重量",
+    "description": "电池设计的平均重量",
+    "name": "batteryWeight",
+    "type": "String",
+    "length": "24"
+  },
+  {
+    "no": 12,
+    "page": 6,
+    "chinese_name": "电池状态",
+    "description": "电池全生命周期过程中用于区分不同阶段产品变化的状态类别，例如初始状态、再制造利用、报废",
+    "name": "batteryStatus",
+    "type": "String",
+    "length": "24"
+  },
+  {
+    "no": 13,
+    "page": 6,
+    "chinese_name": "合规声明ID",
+    "description": "CE符合性声明报告中的编码（盖章版）",
+    "name": "euDeclarationOfConformityId",
+    "type": "String",
+    "length": "64"
+  },
+  {
+    "no": 14,
+    "page": 6,
+    "chinese_name": "合规声明（附件）",
+    "description": "CE符合性声明报告（盖章版）",
+    "name": "euDeclarationOfConformity",
+    "type": "String",
+    "length": "2048"
+  },
+  {
+    "no": 15,
+    "page": 6,
+    "chinese_name": "技术文件（试验大纲）",
+    "description": "做CE符合性“性能和耐久合规过程中内部自评”环节的实验大纲文档",
+    "name": "technicalDocumentation",
+    "type": "String",
+    "length": "2048"
+  },
+  {
+    "no": 16,
+    "page": 6,
+    "chinese_name": "技术文件（试验报告）",
+    "description": "做CE符合性“性能和耐久合规过程中内部自评”环节的测试报告文档",
+    "name": "testReports",
+    "type": "String",
+    "length": "2048"
+  },
+  {
+    "no": 17,
+    "page": 6,
+    "chinese_name": "分类收集标识",
+    "description": "电池单独收集标识图",
+    "name": "separateCollectionSymbol",
+    "type": "String",
+    "length": "2048"
+  },
+  {
+    "no": 18,
+    "page": 7,
+    "chinese_name": "标签和标识的注解",
+    "description": "本护照数据集中出现的各类图标文本释义",
+    "name": "meaningOfLabelsAndSymbols",
+    "type": "String",
+    "length": "2048"
+  },
+  {
+    "no": 19,
+    "page": 7,
+    "chinese_name": "镉金属和铅金属标识",
+    "description": "镉金属和铅金属超标标识图",
+    "name": "cadmiumLeadSymbols",
+    "type": "String",
+    "length": "2048"
+  },
+  {
+    "no": 20,
+    "page": 7,
+    "chinese_name": "从Cell-M-P涉及的关键原材料",
+    "description": "依据CRMA附录Ⅱ清单筛选出成分含量超过电池包总重量0.1%的元素清单",
+    "name": "criticalRawMaterials",
+    "type": "String[]",
+    "length": "-"
+  },
+  {
+    "no": 21,
+    "page": 7,
+    "chinese_name": "化学体系",
+    "description": "构成电池的核心材料组合及对应的电化学反应机制，具体分类为：Pb、Ni-Cd、Ni-MH、Li-ionNMC、Li-ionLFP、Li-ionLMO、Li-ionNCA、Li-metal、Na-ion",
+    "name": "batteryChemistry",
+    "type": "String",
+    "length": "24"
+  },
+  {
+    "no": 22,
+    "page": 7,
+    "chinese_name": "正负极、电解液的详细成分",
+    "description": "正负极、电解液中化学元素成分含量超过电池总重量1%的清单",
+    "name": "detailedComposition",
+    "type": "String",
+    "length": "2048"
+  },
+  {
+    "no": 23,
+    "page": 8,
+    "chinese_name": "有害物质名称",
+    "description": "依据SVHC范围做有害物质检测，并整理含量超规格的有害物质清单",
+    "name": "hazardousSubstances",
+    "type": "Array<Object>",
+    "length": "-"
+  },
+  {
+    "no": 24,
+    "page": 8,
+    "chinese_name": "这些有害物质对社会/人类健康安全的影响",
+    "description": "这些有害物质对社会/人类健康安全的影响",
+    "name": "substanceImpact",
+    "type": "String",
+    "length": "2048"
+  },
+  {
+    "no": 25,
+    "page": 8,
+    "chinese_name": "碳足迹数值",
+    "description": "单位碳足迹数值",
+    "name": "batteryCarbonFootprint",
+    "type": "String",
+    "length": "24"
+  },
+  {
+    "no": 26,
+    "page": 8,
+    "chinese_name": "碳足迹标签",
+    "description": "碳足迹标识图",
+    "name": "batteryCarbonFootprintLabel",
+    "type": "String",
+    "length": "2048"
+  },
+  {
+    "no": 27,
+    "page": 8,
+    "chinese_name": "原材料获取和处理阶段碳足迹",
+    "description": "原材料获取及预处理阶段碳足迹",
+    "name": "cfRawMaterialAcquisition",
+    "type": "String",
+    "length": "24"
+  },
+  {
+    "no": 28,
+    "page": 9,
+    "chinese_name": "生产制造阶段碳足迹",
+    "description": "电池生产阶段碳足迹",
+    "name": "cfManufacturing",
+    "type": "String",
+    "length": "24"
+  },
+  {
+    "no": 29,
+    "page": 9,
+    "chinese_name": "运输阶段碳足迹",
+    "description": "电池分销运输阶段碳足迹",
+    "name": "cfDistribution",
+    "type": "String",
+    "length": "24"
+  },
+  {
+    "no": 30,
+    "page": 9,
+    "chinese_name": "回收阶段碳足迹",
+    "description": "电池报废回收阶段碳足迹",
+    "name": "cfEndOfLife",
+    "type": "String",
+    "length": "24"
+  },
+  {
+    "no": 31,
+    "page": 9,
+    "chinese_name": "碳足迹等级",
+    "description": "碳足迹性能等级",
+    "name": "carbonFootprintPerformanceClass",
+    "type": "String",
+    "length": "24"
+  },
+  {
+    "no": 32,
+    "page": 9,
+    "chinese_name": "碳足迹研究报告链接",
+    "description": "碳足迹公布网站链接",
+    "name": "carbonFootprintStudyLink",
+    "type": "String",
+    "length": "64"
+  },
+  {
+    "no": 33,
+    "page": 9,
+    "chinese_name": "尽调政策公示",
+    "description": "暂无",
+    "name": "dueDiligencePolicy",
+    "type": "String",
+    "length": "2048"
+  },
+  {
+    "no": 34,
+    "page": 10,
+    "chinese_name": "风险管控计划",
+    "description": "暂无",
+    "name": "riskManagementPlan",
+    "type": "String",
+    "length": "2048"
+  },
+  {
+    "no": 35,
+    "page": 10,
+    "chinese_name": "第三方认证",
+    "description": "暂无",
+    "name": "thirdPartyAssurances",
+    "type": "String[]",
+    "length": "-"
+  },
+  {
+    "no": 36,
+    "page": 10,
+    "chinese_name": "电池拆解手册",
+    "description": "电池包拆解手册（含安全说明）",
+    "name": "disassemblyManual",
+    "type": "String",
+    "length": "1024"
+  },
+  {
+    "no": 37,
+    "page": 10,
+    "chinese_name": "售后服务的网站",
+    "description": "提供售后服务的联系方式，如联系网址",
+    "name": "sparePartsWebAddress",
+    "type": "String",
+    "length": "64"
+  },
+  {
+    "no": 38,
+    "page": 10,
+    "chinese_name": "备件更换的email",
+    "description": "提供备件售后更换服务的联系方式",
+    "name": "sparePartsEmail",
+    "type": "String",
+    "length": "64"
+  },
+  {
+    "no": 39,
+    "page": 10,
+    "chinese_name": "各部件PN号",
+    "description": "电池结构层级2的部件编码",
+    "name": "componentPartNumbers",
+    "type": "longText",
+    "length": "-"
+  },
+  {
+    "no": 40,
+    "page": 10,
+    "chinese_name": "备件清单",
+    "description": "可用于售后备件更换的部件编码清单",
+    "name": "sparePartsList",
+    "type": "longText",
+    "length": "-"
+  },
+  {
+    "no": 41,
+    "page": 10,
+    "chinese_name": "可用灭火剂",
+    "description": "可用于锂电池灭火的灭火剂类型",
+    "name": "extinguishingAgent",
+    "type": "String[]",
+    "length": "-"
+  },
+  {
+    "no": 42,
+    "page": 10,
+    "chinese_name": "安全保护措施/说明",
+    "description": "电池在存储、使用、运输过程中的安全保护措施说明",
+    "name": "safetyInstructions",
+    "type": "String",
+    "length": "2048"
+  },
+  {
+    "no": 43,
+    "page": 11,
+    "chinese_name": "回收镍金属占比",
+    "description": "暂无",
+    "name": "recycledNickelShare",
+    "type": "String",
+    "length": "24"
+  },
+  {
+    "no": 44,
+    "page": 11,
+    "chinese_name": "回收钴金属占比",
+    "description": "暂无",
+    "name": "recycledCobaltShare",
+    "type": "String",
+    "length": "24"
+  },
+  {
+    "no": 45,
+    "page": 11,
+    "chinese_name": "回收锂金属占比",
+    "description": "暂无",
+    "name": "recycledLithiumShare",
+    "type": "String",
+    "length": "24"
+  },
+  {
+    "no": 46,
+    "page": 11,
+    "chinese_name": "回收铅金属占比",
+    "description": "暂无",
+    "name": "recycledLeadShare",
+    "type": "String",
+    "length": "24"
+  },
+  {
+    "no": 47,
+    "page": 11,
+    "chinese_name": "可再生材料",
+    "description": "使用再生料的成分比例",
+    "name": "renewableContentShare",
+    "type": "String",
+    "length": "24"
+  },
+  {
+    "no": 48,
+    "page": 11,
+    "chinese_name": "终端用户废料预防手册",
+    "description": "终端用户在进行产品使用、报废回收时的指导说明文档",
+    "name": "wastePrevention",
+    "type": "String",
+    "length": "2048"
+  },
+  {
+    "no": 49,
+    "page": 11,
+    "chinese_name": "终端用户废旧电池分类回收手册",
+    "description": "终端用户在进行产品使用、报废回收时的指导说明文档",
+    "name": "separateCollection",
+    "type": "String",
+    "length": "2048"
+  },
+  {
+    "no": 50,
+    "page": 12,
+    "chinese_name": "终端用户再利用手册",
+    "description": "终端用户在进行产品使用、报废回收时的指导说明文档",
+    "name": "recyclingOperations",
+    "type": "String",
+    "length": "2048"
+  },
+  {
+    "no": 51,
+    "page": 12,
+    "chinese_name": "额定容量",
+    "description": "产品设计规格书中的标称容量",
+    "name": "ratedCapacity",
+    "type": "String",
+    "length": "24"
+  },
+  {
+    "no": 52,
+    "page": 12,
+    "chinese_name": "容量衰减量",
+    "description": "25℃下，电芯达到90%SOH时，电池的容量衰减值，（参考性能耐久参数）",
+    "name": "capacityFade",
+    "type": "String",
+    "length": "24"
+  },
+  {
+    "no": 53,
+    "page": 12,
+    "chinese_name": "标称电压（特定温度）",
+    "description": "25℃、海拔2000下电池运行的标准电压数值",
+    "name": "nominalVoltage",
+    "type": "String",
+    "length": "24"
+  },
+  {
+    "no": 54,
+    "page": 12,
+    "chinese_name": "最小电压（特定温度）",
+    "description": "25℃、海拔2000米下电池安全运行的最小电压数值",
+    "name": "minimumVoltage",
+    "type": "String",
+    "length": "24"
+  },
+  {
+    "no": 55,
+    "page": 12,
+    "chinese_name": "最大电压（特定温度）",
+    "description": "25℃、海拔2000下电池安全运行的最大电压数值",
+    "name": "maximumVoltage",
+    "type": "String",
+    "length": "24"
+  },
+  {
+    "no": 56,
+    "page": 13,
+    "chinese_name": "初始功率",
+    "description": "25℃，电池20%、80%SOC状态下放出10秒的能量，（若客户有要求50%则加）",
+    "name": "originalPowerCapability",
+    "type": "String",
+    "length": "24"
+  },
+  {
+    "no": 57,
+    "page": 13,
+    "chinese_name": "功率衰减",
+    "description": "25℃下，电芯达到90%SOH时，分别在20%和80%SOC状态下系统功率衰减率（参考性耐久参数，录入时分2个字段）",
+    "name": "powerCapabilityFade",
+    "type": "String",
+    "length": "24"
+  },
+  {
+    "no": 58,
+    "page": 13,
+    "chinese_name": "最大允许放电功率",
+    "description": "在25℃、90%SOC条件下最大放电功率的限制值",
+    "name": "maxPermittedBatteryPower",
+    "type": "String",
+    "length": "24"
+  },
+  {
+    "no": 59,
+    "page": 13,
+    "chinese_name": "标称功率/能量比",
+    "description": "标准放电功率和标准放电能量的比值",
+    "name": "powerToEnergyRatio",
+    "type": "String",
+    "length": "24"
+  },
+  {
+    "no": 60,
+    "page": 13,
+    "chinese_name": "初始往返效率",
+    "description": "规定的常温或其他温度下通过标准充放电循环确定的能量循环效率（参考性能耐久参数）",
+    "name": "initialRoundTripEfficiency",
+    "type": "String",
+    "length": "24"
+  },
+  {
+    "no": 61,
+    "page": 14,
+    "chinese_name": "50循环寿命的往返效率",
+    "description": "规定的常温或其他温度下，电池在达到预期使用寿命的一半时充放电循环确定的能量效率",
+    "name": "roundTripEfficiencyAt50Percent",
+    "type": "String",
+    "length": "24"
+  },
+  {
+    "no": 62,
+    "page": 14,
+    "chinese_name": "往返效率衰减",
+    "description": "电芯测试衰减至90%SOH时能量往返效率衰减（参考性能耐久参数）",
+    "name": "remainingRoundTripEfficiency",
+    "type": "String",
+    "length": "24"
+  },
+  {
+    "no": 63,
+    "page": 14,
+    "chinese_name": "初始电芯内阻",
+    "description": "参考产品规格书数值或实测值填写",
+    "name": "initialInternalResistanceCell",
+    "type": "String",
+    "length": "24"
+  },
+  {
+    "no": 64,
+    "page": 14,
+    "chinese_name": "初始电池包内阻",
+    "description": "参考产品规格书数值或实测值填写",
+    "name": "initialInternalResistancePack",
+    "type": "String",
+    "length": "24"
+  },
+  {
+    "no": 65,
+    "page": 14,
+    "chinese_name": "内阻上升值",
+    "description": "电池衰减至90%SOH时内阻增长值（参考性能耐久参数）",
+    "name": "irIncrease",
+    "type": "String",
+    "length": "24"
+  },
+  {
+    "no": 66,
+    "page": 14,
+    "chinese_name": "预期寿命",
+    "description": "设计条件下的预期循环或日历寿命（参考性能耐久参数）",
+    "name": "expectedLifetime",
+    "type": "String",
+    "length": "24"
+  },
+  {
+    "no": 67,
+    "page": 14,
+    "chinese_name": "寿命测试条件",
+    "description": "预期寿命测试条件",
+    "name": "cycleLifeReferenceTest",
+    "type": "String",
+    "length": "24"
+  },
+  {
+    "no": 68,
+    "page": 15,
+    "chinese_name": "充电倍率",
+    "description": "寿命测试的充电倍率",
+    "name": "cRateCycleLife",
+    "type": "String",
+    "length": "24"
+  },
+  {
+    "no": 69,
+    "page": 15,
+    "chinese_name": "电池容量衰竭值",
+    "description": "循环至预期寿命最后一个cycle时电池容量值",
+    "name": "capacityThresholdForExhaustion",
+    "type": "String",
+    "length": "24"
+  },
+  {
+    "no": 70,
+    "page": 15,
+    "chinese_name": "质保年限",
+    "description": "质保年限",
+    "name": "warrantyPeriod",
+    "type": "String",
+    "length": "24"
+  },
+  {
+    "no": 71,
+    "page": 15,
+    "chinese_name": "电池可接受环境温度（下限）",
+    "description": "电池静置时可耐受的温度下限",
+    "name": "tempRangeIdleLower",
+    "type": "String",
+    "length": "24"
+  },
+  {
+    "no": 72,
+    "page": 15,
+    "chinese_name": "电池可接受环境温度（上限）",
+    "description": "电池静置时可耐受的温度上限",
+    "name": "tempRangeIdleUpper",
+    "type": "String",
+    "length": "24"
+  }
+]

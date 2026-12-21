@@ -1,0 +1,31 @@
+{
+  "file": "1126第四次网络研讨会_主题与录音结论_20261127.xlsx",
+  "sha256": "cf1031ed98b3ca0ef7cc97c699c802f96f0257f820c44136944b268eefe1ad5e",
+  "recipientName": "宁蒙昌（本人）",
+  "uuid": "0438a08d-e21f-5661-821f-522772720c06",
+  "exitCode": 0,
+  "response": {
+    "arguments": [],
+    "errorCode": null,
+    "errorMsg": null,
+    "result": {
+      "friendlyHint": "",
+      "openTaskId": "21v7rRDanoznr4ViOKhGSBKLt+3IyurJAu7EXusRR9w=",
+      "retryable": false
+    },
+    "success": true
+  },
+  "deliveryStatus": {
+    "arguments": [],
+    "errorCode": null,
+    "errorMsg": null,
+    "result": {
+      "friendlyHint": "",
+      "openConversationId": "cid91baccGIzmKsjTsjAHYG/kJh0wt6rRufd7Ho2zFZkPU=",
+      "openMessageId": "msgx3Mxh1eeowKXobepeQn5JQ==",
+      "retryable": false,
+      "sendStatus": "SUCCESS"
+    },
+    "success": true
+  }
+}

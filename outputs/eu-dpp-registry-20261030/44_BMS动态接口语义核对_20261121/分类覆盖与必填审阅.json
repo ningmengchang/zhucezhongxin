@@ -1,0 +1,111 @@
+{
+  "scope": "本接口是BMS当前健康状态与使用数据子集，不是完整护照，也不是全部RES3动态信息接口。不得因缺完整护照字段或业务传输封装直接判不符合。",
+  "classification_alignment": [
+    {
+      "scenario": "EVB",
+      "document_fields": 6,
+      "assessment": "Annex XIII 4(b)当前健康状态子集采用SOCE，加5类使用数据，方向与官方类别适用一致。"
+    },
+    {
+      "scenario": "LMT",
+      "document_fields": 10,
+      "assessment": "5类LMT健康状态数据，加5类使用数据，方向一致。"
+    },
+    {
+      "scenario": "IND-BESS with BMS",
+      "document_fields": 10,
+      "assessment": "仅配备BMS的固定式储能使用5类健康状态数据，条件方向一致。"
+    },
+    {
+      "scenario": "IND-other",
+      "document_fields": 5,
+      "assessment": "示例仅通用使用数据，不应据此推断其他工业电池不存在Annex XIII 4(a)参数维护要求。"
+    }
+  ],
+  "findings": [
+    {
+      "id": "SCOPE01",
+      "severity": "范围说明需完善",
+      "evidence": "BmsRecord只声明11个官方字段，additionalProperties=false；不含51—60组字段及batteryStatus。",
+      "missing_if_claiming_complete_res3": {
+        "evb": [
+          "batteryStatus",
+          "ratedCapacity",
+          "capacityFade",
+          "powerCapability",
+          "powerFade",
+          "internalResistance",
+          "internalResistanceIncrease",
+          "expectedLifetimeCyclesRest",
+          "expectedLifetimeYears"
+        ],
+        "lmt": [
+          "batteryStatus",
+          "ratedCapacity",
+          "capacityFade",
+          "powerCapability",
+          "powerFade",
+          "internalResistance",
+          "internalResistanceIncrease",
+          "expectedLifetimeCyclesRest",
+          "expectedLifetimeYears"
+        ],
+        "ind": [
+          "batteryStatus"
+        ]
+      },
+      "optional_or_conditional_also_absent": [
+        "roundTripEnergyEfficiency",
+        "roundTripEnergyEfficiencyFade"
+      ],
+      "recommendation": "明确其他参数和batteryStatus由何接口/模块维护；若只提供本BMS子集，则不要称为完整动态字段覆盖。"
+    },
+    {
+      "id": "REQ01",
+      "severity": "校验层次需说明",
+      "evidence": "接口BmsRecord required仅systemSn，文档明确指标存在性不强制。官方EV/LMT完整res3有各自required。",
+      "api_file_line": 1155,
+      "official_files": [
+        "product/batteries/subgroup/evb/1.0.0/schemas/res3-evb.schema.json",
+        "product/batteries/subgroup/lmt/1.0.0/schemas/res3-lmt.schema.json"
+      ],
+      "recommendation": "增量/采集接口可宽进；平台在完整护照生成、展示及需要语义校验的输出处检查完整性。接收成功不能等同于官方语义校验通过。"
+    },
+    {
+      "id": "REQ02",
+      "severity": "业务可取得与机器必填不等同",
+      "fields": [
+        "remainingPowerCapability",
+        "remainingRoundTripEfficiency",
+        "selfDischargingRateSet",
+        "ohmicResistance"
+      ],
+      "evidence": "接口说明LMT可取得时必填，不可取得可省略；官方词表定义有where possible，但JSONSchema将四项均列required，SHACL minCount1。",
+      "official_schema_lines": [
+        123,
+        124,
+        125,
+        126
+      ],
+      "official_shacl_lines": [
+        159,
+        174,
+        189,
+        216
+      ],
+      "recommendation": "解释本接口可缺省只是入站填报规则；缺省并不会自动成为完整LMT护照的有效输出，不得用0伪造。缺数据时需另行补齐或明确待校验状态。"
+    },
+    {
+      "id": "CAT01",
+      "severity": "服务端实现待验证",
+      "evidence": "文档按systemSn归属选择分类字段；没有category请求字段，可由SN路由确认；统一schema允许所有11字段，未以schema强制EV/LMT/IND禁用项。",
+      "recommendation": "确认服务端按SN实际类别检查SOCE与remaining...等类别适用规则；不要求为匹配官方而增加无必要传输字段。"
+    }
+  ],
+  "not_findings": [
+    "bcInfo、itData、systemSn为业务传输封装，不因非官方字段名判语义不符合。",
+    "初始internalCellResistance/internalPackResistance属于PUB，不要求此BMS动态接口直接包含。",
+    "IND-other不报固定式储能健康状态5项本身符合其条件范围；但不代表其余参数无需在其他模块维护。",
+    "标使用后的5项与词表Applicable as soon as battery starts to be used方向一致。"
+  ]
+}

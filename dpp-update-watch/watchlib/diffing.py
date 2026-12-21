@@ -13,6 +13,7 @@ import re
 import stat
 import zipfile
 from pathlib import PurePosixPath
+from .pdfmeta import inspect_pdf_metadata
 
 MAX_MEMBERS = 2000
 MAX_FILE_BYTES = 10 * 1024 * 1024
@@ -94,7 +95,8 @@ def _inspect(data: bytes, kind: str, title: str = ""):
             if not data.startswith(b"%PDF-"):
                 raise ArtifactError("指南下载内容不是 PDF，可能是错误页。")
             name = title or "guide.pdf"
-            result = {"sha256": _sha(data), "payload_sha256": _sha(data), "files": {name: {"sha256": _sha(data), "payload_sha256": _sha(data), "size": len(data), "kind": "pdf"}}, "schemas": {}, "versions": [], "kind": kind}
+            result = {"sha256": _sha(data), "payload_sha256": _sha(data), "files": {name: {"sha256": _sha(data), "payload_sha256": _sha(data), "size": len(data), "kind": "pdf"}}, "schemas": {}, "kind": kind,
+                      **inspect_pdf_metadata(data)}
             return result, {name: data}
         raise ArtifactError("不支持的资源类型：" + kind)
     if not data.startswith((b"PK\x03\x04", b"PK\x05\x06")):
@@ -253,6 +255,13 @@ def compare_artifacts(oldbytes: bytes, newbytes: bytes, kind: str, title: str = 
                 counts["schema_changes"] += 1
 
     if changed:
+        if 'pdf' in kind.lower():
+            if old['versions'] and new['versions'] and old['versions'] != new['versions']:
+                add(title + ' / 封面版本', '文档版本变化', old['versions'], new['versions'],
+                    'PDF封面明确标注的文档版本变化；不等同于JSON Schema版本变化。', 'medium')
+            if old.get('document_date') and new.get('document_date') and old['document_date'] != new['document_date']:
+                add(title + ' / 封面日期', '文档日期变化', old['document_date'], new['document_date'],
+                    'PDF封面的版本日期变化，不据此判定网站实际上传时间。', 'info')
         # Published releases commonly move every file from /1.0.0/ to /1.1.0/.
         # Match unambiguous removed/added file families so rule differences remain
         # visible, while still recording the physical version-path movement.
@@ -304,6 +313,13 @@ def compare_artifacts(oldbytes: bytes, newbytes: bytes, kind: str, title: str = 
     severity = max((c["severity"] for c in changes), key={"info": 0, "medium": 1, "high": 2}.get, default="info")
     if changed:
         summary = f"资源内容变化：新增{counts['files_added']}个文件、移除{counts['files_removed']}个文件、修改{counts['files_modified']}个文件" + (f"、{counts['file_version_moves']}个文件升级版本目录" if counts['file_version_moves'] else "") + f"；共{counts['total_changes']}项差异。"
+        if 'pdf' in kind.lower():
+            summary = 'PDF原文内容有变化。'
+            if old['versions'] and new['versions'] and old['versions'] != new['versions']:
+                summary = '文档版本 ' + '、'.join(old['versions']) + ' → ' + '、'.join(new['versions']) + '。'
+            if new.get('document_date'):
+                summary += '新版封面日期：' + new['document_date'] + '。'
+            summary += '已保存新旧原文，请核对新版的字段说明和适用时间。'
     elif packaging_only:
         summary = "下载文件字节变化，但模型内容相同（ZIP重新打包、JSON排版或换行变化）。"
     else:

@@ -1,0 +1,241 @@
+{
+  "source_docx": "/home/ningmengchang/Desktop/注册中心/outputs/eu-dpp-registry-20261030/35_语义模型4.0客户宣发稿_20261116/来源/15_DPP供应链数据范围清单.docx",
+  "deobfuscation": "按OOXML fontKey移除括号/连字符，转换16字节后倒序，与字体前32字节循环异或；输出sfnt头00010000且fc-scan成功识别。",
+  "embedded_fonts": [
+    {
+      "docx_font_name": "Symbol",
+      "style": "embedRegular",
+      "embedded_part": "word/fonts/font1.odttf",
+      "font_key": "{01014A78-CABC-4EF0-12AC-5CD89AEFDE01}",
+      "usable_path": "/home/ningmengchang/Desktop/注册中心/outputs/eu-dpp-registry-20261030/35_语义模型4.0客户宣发稿_20261116/验证/字体/font1.ttf",
+      "sha256": "bffdc2fd675d9af414824ae84d8456504542480afb34fbc6bfd6903656c4f854",
+      "fc_scan": "Symbol\tRegular,Normal,obyčejné,Standard,Κανονικά,Normaali,Normál,Normale,Standaard,Normalny,Обычный,Normálne,Navadno,Arrunta\tSymbolMT",
+      "sfnt_analysis": {
+        "glyph_slots": 192,
+        "unicode_mapped_characters": 188,
+        "unicode_mapped_cjk": 0,
+        "nonempty_outline_glyphs": 189,
+        "fsType": 8
+      },
+      "is_subset": null
+    },
+    {
+      "docx_font_name": "Liberation Serif",
+      "style": "embedRegular",
+      "embedded_part": "word/fonts/font2.odttf",
+      "font_key": "{02014A78-CABC-4EF0-12AC-5CD89AEFDE02}",
+      "usable_path": "/home/ningmengchang/Desktop/注册中心/outputs/eu-dpp-registry-20261030/35_语义模型4.0客户宣发稿_20261116/验证/字体/font2.ttf",
+      "sha256": "9caef765d2e891c10dd73658894f01e660fe0c1c83e0bda7d6edf561d8f623d4",
+      "fc_scan": "Liberation Serif\tRegular\tLiberationSerif",
+      "sfnt_analysis": {
+        "glyph_slots": 2602,
+        "unicode_mapped_characters": 2321,
+        "unicode_mapped_cjk": 0,
+        "nonempty_outline_glyphs": 2585,
+        "fsType": 0
+      },
+      "is_subset": null
+    },
+    {
+      "docx_font_name": "Liberation Serif",
+      "style": "embedBold",
+      "embedded_part": "word/fonts/font3.odttf",
+      "font_key": "{03014A78-CABC-4EF0-12AC-5CD89AEFDE03}",
+      "usable_path": "/home/ningmengchang/Desktop/注册中心/outputs/eu-dpp-registry-20261030/35_语义模型4.0客户宣发稿_20261116/验证/字体/font3.ttf",
+      "sha256": "443a4dbd694b6e4689925947b456e0532e10b19c90fa32eb39ea6c2cd9db9ebd",
+      "fc_scan": "Liberation Serif\tBold\tLiberationSerif-Bold",
+      "sfnt_analysis": {
+        "glyph_slots": 2602,
+        "unicode_mapped_characters": 2321,
+        "unicode_mapped_cjk": 0,
+        "nonempty_outline_glyphs": 2585,
+        "fsType": 0
+      },
+      "is_subset": null
+    },
+    {
+      "docx_font_name": "Liberation Serif",
+      "style": "embedItalic",
+      "embedded_part": "word/fonts/font4.odttf",
+      "font_key": "{04014A78-CABC-4EF0-12AC-5CD89AEFDE04}",
+      "usable_path": "/home/ningmengchang/Desktop/注册中心/outputs/eu-dpp-registry-20261030/35_语义模型4.0客户宣发稿_20261116/验证/字体/font4.ttf",
+      "sha256": "de18fe26337e03241952dca46398d5b66f3c5738d080bfd284f66e67b926f597",
+      "fc_scan": "Liberation Serif\tItalic\tLiberationSerif-Italic",
+      "sfnt_analysis": {
+        "glyph_slots": 2610,
+        "unicode_mapped_characters": 2329,
+        "unicode_mapped_cjk": 0,
+        "nonempty_outline_glyphs": 2593,
+        "fsType": 0
+      },
+      "is_subset": null
+    },
+    {
+      "docx_font_name": "Liberation Serif",
+      "style": "embedBoldItalic",
+      "embedded_part": "word/fonts/font5.odttf",
+      "font_key": "{05014A78-CABC-4EF0-12AC-5CD89AEFDE05}",
+      "usable_path": "/home/ningmengchang/Desktop/注册中心/outputs/eu-dpp-registry-20261030/35_语义模型4.0客户宣发稿_20261116/验证/字体/font5.ttf",
+      "sha256": "4b2635d2ec4d992373dcae577c742a98ecfd841ffc1b8a103b5f10db163dbc7a",
+      "fc_scan": "Liberation Serif\tBold Italic\tLiberationSerif-BoldItalic",
+      "sfnt_analysis": {
+        "glyph_slots": 2605,
+        "unicode_mapped_characters": 2322,
+        "unicode_mapped_cjk": 0,
+        "nonempty_outline_glyphs": 2588,
+        "fsType": 0
+      },
+      "is_subset": null
+    },
+    {
+      "docx_font_name": "Liberation Sans",
+      "style": "embedRegular",
+      "embedded_part": "word/fonts/font6.odttf",
+      "font_key": "{06014A78-CABC-4EF0-12AC-5CD89AEFDE06}",
+      "usable_path": "/home/ningmengchang/Desktop/注册中心/outputs/eu-dpp-registry-20261030/35_语义模型4.0客户宣发稿_20261116/验证/字体/font6.ttf",
+      "sha256": "bade59d822652f76e6941aa87b40a87c13d1cc70db98ededb5011127efafd1d3",
+      "fc_scan": "Liberation Sans\tRegular\tLiberationSans",
+      "sfnt_analysis": {
+        "glyph_slots": 2620,
+        "unicode_mapped_characters": 2327,
+        "unicode_mapped_cjk": 0,
+        "nonempty_outline_glyphs": 2605,
+        "fsType": 0
+      },
+      "is_subset": null
+    },
+    {
+      "docx_font_name": "Liberation Sans",
+      "style": "embedBold",
+      "embedded_part": "word/fonts/font7.odttf",
+      "font_key": "{07014A78-CABC-4EF0-12AC-5CD89AEFDE07}",
+      "usable_path": "/home/ningmengchang/Desktop/注册中心/outputs/eu-dpp-registry-20261030/35_语义模型4.0客户宣发稿_20261116/验证/字体/font7.ttf",
+      "sha256": "1b5f2da6f4cadce4c05b9ecebe3a6fcd374eb95ae443605e799f4c3287978939",
+      "fc_scan": "Liberation Sans\tBold\tLiberationSans-Bold",
+      "sfnt_analysis": {
+        "glyph_slots": 2620,
+        "unicode_mapped_characters": 2327,
+        "unicode_mapped_cjk": 0,
+        "nonempty_outline_glyphs": 2603,
+        "fsType": 0
+      },
+      "is_subset": null
+    },
+    {
+      "docx_font_name": "Liberation Sans",
+      "style": "embedItalic",
+      "embedded_part": "word/fonts/font8.odttf",
+      "font_key": "{08014A78-CABC-4EF0-12AC-5CD89AEFDE08}",
+      "usable_path": "/home/ningmengchang/Desktop/注册中心/outputs/eu-dpp-registry-20261030/35_语义模型4.0客户宣发稿_20261116/验证/字体/font8.ttf",
+      "sha256": "93ff5260834141b6f9d8f2b846d427f3a5dc492dbdce8ebdad406e38a38f34bb",
+      "fc_scan": "Liberation Sans\tItalic\tLiberationSans-Italic",
+      "sfnt_analysis": {
+        "glyph_slots": 2622,
+        "unicode_mapped_characters": 2327,
+        "unicode_mapped_cjk": 0,
+        "nonempty_outline_glyphs": 2606,
+        "fsType": 0
+      },
+      "is_subset": null
+    },
+    {
+      "docx_font_name": "Liberation Sans",
+      "style": "embedBoldItalic",
+      "embedded_part": "word/fonts/font9.odttf",
+      "font_key": "{09014A78-CABC-4EF0-12AC-5CD89AEFDE09}",
+      "usable_path": "/home/ningmengchang/Desktop/注册中心/outputs/eu-dpp-registry-20261030/35_语义模型4.0客户宣发稿_20261116/验证/字体/font9.ttf",
+      "sha256": "352e9dc2be89f210dbd3c0fd5dfaf97135de70e0beb5f22378601861462493a7",
+      "fc_scan": "Liberation Sans\tBold Italic\tLiberationSans-BoldItalic",
+      "sfnt_analysis": {
+        "glyph_slots": 2622,
+        "unicode_mapped_characters": 2327,
+        "unicode_mapped_cjk": 0,
+        "nonempty_outline_glyphs": 2604,
+        "fsType": 0
+      },
+      "is_subset": null
+    },
+    {
+      "docx_font_name": "仿宋_GB2312",
+      "style": "embedRegular",
+      "embedded_part": "word/fonts/font10.odttf",
+      "font_key": "{0A014A78-CABC-4EF0-12AC-5CD89AEFDE0A}",
+      "usable_path": "/home/ningmengchang/Desktop/注册中心/outputs/eu-dpp-registry-20261030/35_语义模型4.0客户宣发稿_20261116/验证/字体/font10.ttf",
+      "sha256": "4f8bd7254fdc04c618899370432a36e95649d126231a93d1bb607ac07cc60897",
+      "fc_scan": "FangSong_GB2312,仿宋_GB2312\tRegular\tFangSong_GB2312",
+      "sfnt_analysis": {
+        "glyph_slots": 7580,
+        "unicode_mapped_characters": 355,
+        "unicode_mapped_cjk": 317,
+        "nonempty_outline_glyphs": 364,
+        "fsType": 0
+      },
+      "is_subset": true
+    }
+  ],
+  "bounded_search": {
+    "scan_file": "/home/ningmengchang/Desktop/注册中心/outputs/eu-dpp-registry-20261030/35_语义模型4.0客户宣发稿_20261116/验证/字体/本机有界字体扫描.json",
+    "font_files_scanned": 71,
+    "full_fangsong_found": false,
+    "fangzheng_xiaobiaosong_found": false
+  },
+  "coverage_check": {
+    "source": "/home/ningmengchang/Desktop/注册中心/outputs/eu-dpp-registry-20261030/35_语义模型4.0客户宣发稿_20261116/成稿文字核对.txt",
+    "cjk_distinct": 390,
+    "fangsong_missing_cjk": 184,
+    "missing_cjk": "义也五京仍代以优估位侧修倍充先关况准减切划列创初到前功加区升南历原反发变史号司各启品响售回团图型填增处复够大套始安官客宣害容寿少尽展差布帮序异式影循态总情户执扩批技投指按换排推描支收改料新旧易晰更术杂材来析果校样档梳此求沟流清温澄版物状率环盖目直相码研碳示移稿端简系线结绕续维编置考联致荷获衔表覆言讲试语说象账质贯足跟辑达迁过进连述迹适逐通造释量键队阶际随集项顾题馈首",
+    "note": "以最终成稿的正文、表格等全部文字核验原仿宋子集覆盖；新字符须字体回退。当前预览不能称为严格字体一致。DOCX字体声明与原嵌入字体均应保留。"
+  },
+  "fontconfig": {
+    "path": "/home/ningmengchang/Desktop/注册中心/outputs/eu-dpp-registry-20261030/35_语义模型4.0客户宣发稿_20261116/验证/字体/任务隔离-fontconfig.conf",
+    "scope": "仅本任务进程，不写系统配置；缓存仅位于验证/字体/缓存。",
+    "env": {
+      "FONTCONFIG_FILE": "/home/ningmengchang/Desktop/注册中心/outputs/eu-dpp-registry-20261030/35_语义模型4.0客户宣发稿_20261116/验证/字体/任务隔离-fontconfig.conf",
+      "FONTCONFIG_PATH": "/home/ningmengchang/Desktop/注册中心/outputs/eu-dpp-registry-20261030/35_语义模型4.0客户宣发稿_20261116/验证/字体",
+      "XDG_CACHE_HOME": "/home/ningmengchang/Desktop/注册中心/outputs/eu-dpp-registry-20261030/35_语义模型4.0客户宣发稿_20261116/验证/字体/缓存"
+    },
+    "match_checks": [
+      {
+        "requested_family": "仿宋_GB2312",
+        "selected": "FangSong_GB2312,仿宋_GB2312\tRegular\t/home/ningmengchang/Desktop/注册中心/outputs/eu-dpp-registry-20261030/35_语义模型4.0客户宣发稿_20261116/验证/字体/font10.ttf",
+        "diagnostic": ""
+      },
+      {
+        "requested_family": "仿宋",
+        "selected": "FangSong_GB2312,仿宋_GB2312\tRegular\t/home/ningmengchang/Desktop/注册中心/outputs/eu-dpp-registry-20261030/35_语义模型4.0客户宣发稿_20261116/验证/字体/font10.ttf",
+        "diagnostic": ""
+      },
+      {
+        "requested_family": "Times New Roman",
+        "selected": "Liberation Serif\tRegular\t/home/ningmengchang/Desktop/注册中心/outputs/eu-dpp-registry-20261030/35_语义模型4.0客户宣发稿_20261116/验证/字体/font2.ttf",
+        "diagnostic": ""
+      },
+      {
+        "requested_family": "方正小标宋简体",
+        "selected": "Open Sans\tRegular\t/usr/share/fonts/truetype/open-sans/OpenSans-Regular.ttf",
+        "diagnostic": ""
+      },
+      {
+        "requested_family": "方正小标宋简体:lang=zh-cn:charset=62a4",
+        "selected": "Noto Sans CJK JP\tRegular\t/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc",
+        "diagnostic": ""
+      }
+    ],
+    "aliases_required": true,
+    "notes": [
+      "仿宋与FangSong_GB2312名称变体映射到解出的真实仿宋子集，缺字允许Noto Serif CJK SC回退。",
+      "Times New Roman请求匹配Liberation Serif，这是模板自身嵌入的英文替代字体；不宣称为真实TNR。",
+      "方正小标宋简体没有嵌入且本机有界查找未找到，不创建同款别名；渲染时发生替代，DOCX应保留原声明。"
+    ]
+  },
+  "verification_limitations": [
+    "仿宋新字符缺字会导致混用替代字形；需要全量授权字体的环境才能验收严格字体一致性。",
+    "标题方正小标宋简体不可在当前机器按真实字形渲染。",
+    "此报告是字体和字符覆盖核验；未替代最终DOCX的视觉分页检查。"
+  ],
+  "rerun_command": [
+    "python",
+    "/home/ningmengchang/Desktop/注册中心/outputs/eu-dpp-registry-20261030/35_语义模型4.0客户宣发稿_20261116/验证/字体/check_font_coverage.py",
+    "<最终docx路径>"
+  ]
+}

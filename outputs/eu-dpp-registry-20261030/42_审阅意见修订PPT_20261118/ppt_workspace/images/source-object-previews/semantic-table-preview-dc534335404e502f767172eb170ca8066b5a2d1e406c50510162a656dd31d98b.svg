@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="1280" height="720" viewBox="0 0 1280 720"><g id="shape-9" data-pptx-object="graphic-frame" data-pptx-frame="38.93 190 1204 432.4" data-pptx-import-source="pptx" data-pptx-replace-with="table" data-pptx-native-authority="json" data-pptx-semantic-object="table">
+<rect x="38.93" y="190" width="282" height="41.27" fill="#2D638D" />
+<rect x="320.93" y="190" width="442" height="41.27" fill="#2D638D" />
+<rect x="762.93" y="190" width="480" height="41.27" fill="#2D638D" />
+<rect x="38.93" y="231.27" width="282" height="67.53" fill="#F1F6FB" />
+<rect x="320.93" y="231.27" width="442" height="67.53" fill="#FFFFFF" />
+<rect x="762.93" y="231.27" width="480" height="67.53" fill="#FFF6E6" />
+<rect x="38.93" y="298.8" width="282" height="54.33" fill="#F1F6FB" />
+<rect x="320.93" y="298.8" width="442" height="54.33" fill="#FFFFFF" />
+<rect x="762.93" y="298.8" width="480" height="54.33" fill="#EEF7F0" />
+<rect x="38.93" y="353.13" width="282" height="54.4" fill="#F1F6FB" />
+<rect x="320.93" y="353.13" width="442" height="54.4" fill="#FFFFFF" />
+<rect x="762.93" y="353.13" width="480" height="54.4" fill="#EEF7F0" />
+<rect x="38.93" y="407.53" width="282" height="66.53" fill="#F1F6FB" />
+<rect x="320.93" y="407.53" width="442" height="66.53" fill="#FFFFFF" />
+<rect x="762.93" y="407.53" width="480" height="66.53" fill="#FFF6E6" />
+<rect x="38.93" y="474.07" width="282" height="74.2" fill="#F1F6FB" />
+<rect x="320.93" y="474.07" width="442" height="74.2" fill="#FFFFFF" />
+<rect x="762.93" y="474.07" width="480" height="74.2" fill="#FFF6E6" />
+<rect x="38.93" y="548.27" width="282" height="74.13" fill="#F1F6FB" />
+<rect x="320.93" y="548.27" width="442" height="74.13" fill="#FFFFFF" />
+<rect x="762.93" y="548.27" width="480" height="74.13" fill="#FFF6E6" />
+<text x="52.93" y="218" text-anchor="start" xml:space="preserve" font-family="&quot;微软雅黑&quot;, sans-serif" font-size="21.07" fill="#FFFFFF" font-weight="bold" data-pptx-text-baseline="metrics-v1">功能项</text>
+<text x="334.93" y="218" text-anchor="start" xml:space="preserve" font-family="&quot;微软雅黑&quot;, sans-serif" font-size="21.07" fill="#FFFFFF" font-weight="bold" data-pptx-text-baseline="metrics-v1">系统侧处理</text>
+<text x="776.93" y="218" text-anchor="start" xml:space="preserve" font-family="&quot;微软雅黑&quot;, sans-serif" font-size="21.07" fill="#FFFFFF" font-weight="bold" data-pptx-text-baseline="metrics-v1">客户侧动作</text>
+<text x="52.93" y="259.26666667" text-anchor="start" xml:space="preserve" font-family="&quot;微软雅黑&quot;, sans-serif" font-size="21.07" fill="#234C6D" font-weight="bold" data-pptx-text-baseline="metrics-v1">动态数据推送API</text>
+<text x="334.93" y="259.26666667" text-anchor="start" xml:space="preserve" font-family="&quot;微软雅黑&quot;, sans-serif" font-size="21.07" fill="#243447" data-pptx-text-baseline="metrics-v1"><tspan>调整动态数据结构</tspan><tspan x="334.93" dy="25.28">例如：SOC采用直方图分布数据</tspan></text>
+<text x="776.93" y="259.26666667" text-anchor="start" xml:space="preserve" font-family="&quot;微软雅黑&quot;, sans-serif" font-size="21.07" fill="#8A5912" font-weight="bold" data-pptx-text-baseline="metrics-v1">客户IT配合调整数据结构</text>
+<text x="52.93" y="326.8" text-anchor="start" xml:space="preserve" font-family="&quot;微软雅黑&quot;, sans-serif" font-size="21.07" fill="#234C6D" font-weight="bold" data-pptx-text-baseline="metrics-v1">物料数据推送API</text>
+<text x="334.93" y="326.8" text-anchor="start" xml:space="preserve" font-family="&quot;微软雅黑&quot;, sans-serif" font-size="21.07" fill="#243447" data-pptx-text-baseline="metrics-v1">无改动</text>
+<text x="776.93" y="326.8" text-anchor="start" xml:space="preserve" font-family="&quot;微软雅黑&quot;, sans-serif" font-size="21.07" fill="#257149" font-weight="bold" data-pptx-text-baseline="metrics-v1">无需处理</text>
+<text x="52.93" y="381.13333333" text-anchor="start" xml:space="preserve" font-family="&quot;微软雅黑&quot;, sans-serif" font-size="21.07" fill="#234C6D" font-weight="bold" data-pptx-text-baseline="metrics-v1">客户实体推送API</text>
+<text x="334.93" y="381.13333333" text-anchor="start" xml:space="preserve" font-family="&quot;微软雅黑&quot;, sans-serif" font-size="21.07" fill="#243447" data-pptx-text-baseline="metrics-v1">无改动</text>
+<text x="776.93" y="381.13333333" text-anchor="start" xml:space="preserve" font-family="&quot;微软雅黑&quot;, sans-serif" font-size="21.07" fill="#257149" font-weight="bold" data-pptx-text-baseline="metrics-v1">无需处理</text>
+<text x="52.93" y="435.53333333" text-anchor="start" xml:space="preserve" font-family="&quot;微软雅黑&quot;, sans-serif" font-size="21.07" fill="#234C6D" font-weight="bold" data-pptx-text-baseline="metrics-v1">SN数据推送API</text>
+<text x="334.93" y="435.53333333" text-anchor="start" xml:space="preserve" font-family="&quot;微软雅黑&quot;, sans-serif" font-size="21.07" fill="#243447" data-pptx-text-baseline="metrics-v1">涉及生产地址推送时调整对应数据结构</text>
+<text x="776.93" y="435.53333333" text-anchor="start" xml:space="preserve" font-family="&quot;微软雅黑&quot;, sans-serif" font-size="21.07" fill="#8A5912" font-weight="bold" data-pptx-text-baseline="metrics-v1"><tspan>涉及时：客户IT配合修改</tspan><tspan x="776.93" dy="25.28">未涉及：无需处理</tspan></text>
+<text x="52.93" y="502.06666667" text-anchor="start" xml:space="preserve" font-family="&quot;微软雅黑&quot;, sans-serif" font-size="21.07" fill="#234C6D" font-weight="bold" data-pptx-text-baseline="metrics-v1">供应商SN数据推送API</text>
+<text x="334.93" y="502.06666667" text-anchor="start" xml:space="preserve" font-family="&quot;微软雅黑&quot;, sans-serif" font-size="21.07" fill="#243447" data-pptx-text-baseline="metrics-v1">涉及生产地址推送时调整对应数据结构</text>
+<text x="776.93" y="502.06666667" text-anchor="start" xml:space="preserve" font-family="&quot;微软雅黑&quot;, sans-serif" font-size="21.07" fill="#8A5912" font-weight="bold" data-pptx-text-baseline="metrics-v1"><tspan>涉及时：客户推动相关供应商配合修改</tspan><tspan x="776.93" dy="25.28">未涉及：无需处理</tspan></text>
+<text x="52.93" y="576.26666667" text-anchor="start" xml:space="preserve" font-family="&quot;微软雅黑&quot;, sans-serif" font-size="21.07" fill="#234C6D" font-weight="bold" data-pptx-text-baseline="metrics-v1"><tspan>WMS</tspan><tspan>激活数据推送</tspan><tspan>API</tspan></text>
+<text x="334.93" y="576.26666667" text-anchor="start" xml:space="preserve" font-family="&quot;微软雅黑&quot;, sans-serif" font-size="21.07" fill="#243447" data-pptx-text-baseline="metrics-v1">无改动</text>
+<text x="776.93" y="576.26666667" text-anchor="start" xml:space="preserve" font-family="&quot;微软雅黑&quot;, sans-serif" font-size="21.07" fill="#257149" font-weight="bold" data-pptx-text-baseline="metrics-v1">无需处理</text>
+<line x1="38.93" y1="190" x2="320.93" y2="190" stroke-width="1" stroke="#D5E0EC" />
+<line x1="320.93" y1="190" x2="320.93" y2="231.27" stroke-width="1" stroke="#D5E0EC" />
+<line x1="38.93" y1="231.27" x2="320.93" y2="231.27" stroke-width="1" stroke="#D5E0EC" />
+<line x1="38.93" y1="190" x2="38.93" y2="231.27" stroke-width="1" stroke="#D5E0EC" />
+<line x1="320.93" y1="190" x2="762.93" y2="190" stroke-width="1" stroke="#D5E0EC" />
+<line x1="762.93" y1="190" x2="762.93" y2="231.27" stroke-width="1" stroke="#D5E0EC" />
+<line x1="320.93" y1="231.27" x2="762.93" y2="231.27" stroke-width="1" stroke="#D5E0EC" />
+<line x1="320.93" y1="190" x2="320.93" y2="231.27" stroke-width="1" stroke="#D5E0EC" />
+<line x1="762.93" y1="190" x2="1242.93" y2="190" stroke-width="1" stroke="#D5E0EC" />
+<line x1="1242.93" y1="190" x2="1242.93" y2="231.27" stroke-width="1" stroke="#D5E0EC" />
+<line x1="762.93" y1="231.27" x2="1242.93" y2="231.27" stroke-width="1" stroke="#D5E0EC" />
+<line x1="762.93" y1="190" x2="762.93" y2="231.27" stroke-width="1" stroke="#D5E0EC" />
+<line x1="38.93" y1="231.27" x2="320.93" y2="231.27" stroke-width="1" stroke="#D5E0EC" />
+<line x1="320.93" y1="231.27" x2="320.93" y2="298.8" stroke-width="1" stroke="#D5E0EC" />
+<line x1="38.93" y1="298.8" x2="320.93" y2="298.8" stroke-width="1" stroke="#D5E0EC" />
+<line x1="38.93" y1="231.27" x2="38.93" y2="298.8" stroke-width="1" stroke="#D5E0EC" />
+<line x1="320.93" y1="231.27" x2="762.93" y2="231.27" stroke-width="1" stroke="#D5E0EC" />
+<line x1="762.93" y1="231.27" x2="762.93" y2="298.8" stroke-width="1" stroke="#D5E0EC" />
+<line x1="320.93" y1="298.8" x2="762.93" y2="298.8" stroke-width="1" stroke="#D5E0EC" />
+<line x1="320.93" y1="231.27" x2="320.93" y2="298.8" stroke-width="1" stroke="#D5E0EC" />
+<line x1="762.93" y1="231.27" x2="1242.93" y2="231.27" stroke-width="1" stroke="#D5E0EC" />
+<line x1="1242.93" y1="231.27" x2="1242.93" y2="298.8" stroke-width="1" stroke="#D5E0EC" />
+<line x1="762.93" y1="298.8" x2="1242.93" y2="298.8" stroke-width="1" stroke="#D5E0EC" />
+<line x1="762.93" y1="231.27" x2="762.93" y2="298.8" stroke-width="1" stroke="#D5E0EC" />
+<line x1="38.93" y1="298.8" x2="320.93" y2="298.8" stroke-width="1" stroke="#D5E0EC" />
+<line x1="320.93" y1="298.8" x2="320.93" y2="353.13" stroke-width="1" stroke="#D5E0EC" />
+<line x1="38.93" y1="353.13" x2="320.93" y2="353.13" stroke-width="1" stroke="#D5E0EC" />
+<line x1="38.93" y1="298.8" x2="38.93" y2="353.13" stroke-width="1" stroke="#D5E0EC" />
+<line x1="320.93" y1="298.8" x2="762.93" y2="298.8" stroke-width="1" stroke="#D5E0EC" />
+<line x1="762.93" y1="298.8" x2="762.93" y2="353.13" stroke-width="1" stroke="#D5E0EC" />
+<line x1="320.93" y1="353.13" x2="762.93" y2="353.13" stroke-width="1" stroke="#D5E0EC" />
+<line x1="320.93" y1="298.8" x2="320.93" y2="353.13" stroke-width="1" stroke="#D5E0EC" />
+<line x1="762.93" y1="298.8" x2="1242.93" y2="298.8" stroke-width="1" stroke="#D5E0EC" />
+<line x1="1242.93" y1="298.8" x2="1242.93" y2="353.13" stroke-width="1" stroke="#D5E0EC" />
+<line x1="762.93" y1="353.13" x2="1242.93" y2="353.13" stroke-width="1" stroke="#D5E0EC" />
+<line x1="762.93" y1="298.8" x2="762.93" y2="353.13" stroke-width="1" stroke="#D5E0EC" />
+<line x1="38.93" y1="353.13" x2="320.93" y2="353.13" stroke-width="1" stroke="#D5E0EC" />
+<line x1="320.93" y1="353.13" x2="320.93" y2="407.53" stroke-width="1" stroke="#D5E0EC" />
+<line x1="38.93" y1="407.53" x2="320.93" y2="407.53" stroke-width="1" stroke="#D5E0EC" />
+<line x1="38.93" y1="353.13" x2="38.93" y2="407.53" stroke-width="1" stroke="#D5E0EC" />
+<line x1="320.93" y1="353.13" x2="762.93" y2="353.13" stroke-width="1" stroke="#D5E0EC" />
+<line x1="762.93" y1="353.13" x2="762.93" y2="407.53" stroke-width="1" stroke="#D5E0EC" />
+<line x1="320.93" y1="407.53" x2="762.93" y2="407.53" stroke-width="1" stroke="#D5E0EC" />
+<line x1="320.93" y1="353.13" x2="320.93" y2="407.53" stroke-width="1" stroke="#D5E0EC" />
+<line x1="762.93" y1="353.13" x2="1242.93" y2="353.13" stroke-width="1" stroke="#D5E0EC" />
+<line x1="1242.93" y1="353.13" x2="1242.93" y2="407.53" stroke-width="1" stroke="#D5E0EC" />
+<line x1="762.93" y1="407.53" x2="1242.93" y2="407.53" stroke-width="1" stroke="#D5E0EC" />
+<line x1="762.93" y1="353.13" x2="762.93" y2="407.53" stroke-width="1" stroke="#D5E0EC" />
+<line x1="38.93" y1="407.53" x2="320.93" y2="407.53" stroke-width="1" stroke="#D5E0EC" />
+<line x1="320.93" y1="407.53" x2="320.93" y2="474.07" stroke-width="1" stroke="#D5E0EC" />
+<line x1="38.93" y1="474.07" x2="320.93" y2="474.07" stroke-width="1" stroke="#D5E0EC" />
+<line x1="38.93" y1="407.53" x2="38.93" y2="474.07" stroke-width="1" stroke="#D5E0EC" />
+<line x1="320.93" y1="407.53" x2="762.93" y2="407.53" stroke-width="1" stroke="#D5E0EC" />
+<line x1="762.93" y1="407.53" x2="762.93" y2="474.07" stroke-width="1" stroke="#D5E0EC" />
+<line x1="320.93" y1="474.07" x2="762.93" y2="474.07" stroke-width="1" stroke="#D5E0EC" />
+<line x1="320.93" y1="407.53" x2="320.93" y2="474.07" stroke-width="1" stroke="#D5E0EC" />
+<line x1="762.93" y1="407.53" x2="1242.93" y2="407.53" stroke-width="1" stroke="#D5E0EC" />
+<line x1="1242.93" y1="407.53" x2="1242.93" y2="474.07" stroke-width="1" stroke="#D5E0EC" />
+<line x1="762.93" y1="474.07" x2="1242.93" y2="474.07" stroke-width="1" stroke="#D5E0EC" />
+<line x1="762.93" y1="407.53" x2="762.93" y2="474.07" stroke-width="1" stroke="#D5E0EC" />
+<line x1="38.93" y1="474.07" x2="320.93" y2="474.07" stroke-width="1" stroke="#D5E0EC" />
+<line x1="320.93" y1="474.07" x2="320.93" y2="548.27" stroke-width="1" stroke="#D5E0EC" />
+<line x1="38.93" y1="548.27" x2="320.93" y2="548.27" stroke-width="1" stroke="#D5E0EC" />
+<line x1="38.93" y1="474.07" x2="38.93" y2="548.27" stroke-width="1" stroke="#D5E0EC" />
+<line x1="320.93" y1="474.07" x2="762.93" y2="474.07" stroke-width="1" stroke="#D5E0EC" />
+<line x1="762.93" y1="474.07" x2="762.93" y2="548.27" stroke-width="1" stroke="#D5E0EC" />
+<line x1="320.93" y1="548.27" x2="762.93" y2="548.27" stroke-width="1" stroke="#D5E0EC" />
+<line x1="320.93" y1="474.07" x2="320.93" y2="548.27" stroke-width="1" stroke="#D5E0EC" />
+<line x1="762.93" y1="474.07" x2="1242.93" y2="474.07" stroke-width="1" stroke="#D5E0EC" />
+<line x1="1242.93" y1="474.07" x2="1242.93" y2="548.27" stroke-width="1" stroke="#D5E0EC" />
+<line x1="762.93" y1="548.27" x2="1242.93" y2="548.27" stroke-width="1" stroke="#D5E0EC" />
+<line x1="762.93" y1="474.07" x2="762.93" y2="548.27" stroke-width="1" stroke="#D5E0EC" />
+<line x1="38.93" y1="548.27" x2="320.93" y2="548.27" stroke-width="1" stroke="#D5E0EC" />
+<line x1="320.93" y1="548.27" x2="320.93" y2="622.4" stroke-width="1" stroke="#D5E0EC" />
+<line x1="38.93" y1="622.4" x2="320.93" y2="622.4" stroke-width="1" stroke="#D5E0EC" />
+<line x1="38.93" y1="548.27" x2="38.93" y2="622.4" stroke-width="1" stroke="#D5E0EC" />
+<line x1="320.93" y1="548.27" x2="762.93" y2="548.27" stroke-width="1" stroke="#D5E0EC" />
+<line x1="762.93" y1="548.27" x2="762.93" y2="622.4" stroke-width="1" stroke="#D5E0EC" />
+<line x1="320.93" y1="622.4" x2="762.93" y2="622.4" stroke-width="1" stroke="#D5E0EC" />
+<line x1="320.93" y1="548.27" x2="320.93" y2="622.4" stroke-width="1" stroke="#D5E0EC" />
+<line x1="762.93" y1="548.27" x2="1242.93" y2="548.27" stroke-width="1" stroke="#D5E0EC" />
+<line x1="1242.93" y1="548.27" x2="1242.93" y2="622.4" stroke-width="1" stroke="#D5E0EC" />
+<line x1="762.93" y1="622.4" x2="1242.93" y2="622.4" stroke-width="1" stroke="#D5E0EC" />
+<line x1="762.93" y1="548.27" x2="762.93" y2="622.4" stroke-width="1" stroke="#D5E0EC" />
+</g>
+</svg>

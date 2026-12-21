@@ -1,0 +1,769 @@
+{
+  "source_fields": 72,
+  "assessment_counts": {
+    "可对应": 19,
+    "无直接对应": 19,
+    "部分对应": 34
+  },
+  "sample_fields": 51,
+  "source_fields_absent_from_sample": [
+    "euDeclarationOfConformityId",
+    "euDeclarationOfConformity",
+    "technicalDocumentation",
+    "testReports",
+    "hazardousSubstances",
+    "substanceImpact",
+    "batteryCarbonFootprint",
+    "cfRawMaterialAcquisition",
+    "cfManufacturing",
+    "cfDistribution",
+    "cfEndOfLife",
+    "carbonFootprintPerformanceClass",
+    "carbonFootprintStudyLink",
+    "dueDiligencePolicy",
+    "riskManagementPlan",
+    "thirdPartyAssurances",
+    "recycledNickelShare",
+    "recycledCobaltShare",
+    "recycledLithiumShare",
+    "recycledLeadShare",
+    "renewableContentShare"
+  ],
+  "official_inventory_rows": 195,
+  "official_path_checks": [
+    {
+      "source_no": 1,
+      "path": "PUB:$.batteryIdentification.serialNumber",
+      "valid_categories": [
+        "EVB：顶层Schema必填",
+        "IND：顶层Schema必填",
+        "LMT：顶层Schema必填"
+      ]
+    },
+    {
+      "source_no": 3,
+      "path": "PUB:$.manufacturerIdentification.manufacturerName",
+      "valid_categories": [
+        "EVB：顶层Schema必填",
+        "IND：顶层Schema必填",
+        "LMT：顶层Schema必填"
+      ]
+    },
+    {
+      "source_no": 4,
+      "path": "PUB:$.manufacturerIdentification.manufacturerTrademark",
+      "valid_categories": [
+        "EVB：顶层Schema必填",
+        "IND：顶层Schema必填",
+        "LMT：顶层Schema必填"
+      ]
+    },
+    {
+      "source_no": 5,
+      "path": "PUB:$.manufacturerPostalAddress",
+      "valid_categories": [
+        "EVB：顶层Schema必填",
+        "IND：顶层Schema必填",
+        "LMT：顶层Schema必填"
+      ]
+    },
+    {
+      "source_no": 6,
+      "path": "PUB:$.manufacturerContactDetails.manufacturerWebsite",
+      "valid_categories": [
+        "EVB：非顶层无条件必填",
+        "IND：非顶层无条件必填",
+        "LMT：非顶层无条件必填"
+      ]
+    },
+    {
+      "source_no": 7,
+      "path": "PUB:$.manufacturerContactDetails.manufacturerEmail",
+      "valid_categories": [
+        "EVB：非顶层无条件必填",
+        "IND：非顶层无条件必填",
+        "LMT：非顶层无条件必填"
+      ]
+    },
+    {
+      "source_no": 8,
+      "path": "PUB:$.manufacturingDate",
+      "valid_categories": [
+        "EVB：顶层Schema必填",
+        "IND：顶层Schema必填",
+        "LMT：顶层Schema必填"
+      ]
+    },
+    {
+      "source_no": 9,
+      "path": "PUB:$.manufacturingPlace.manufacturingCity",
+      "valid_categories": [
+        "EVB：顶层Schema必填",
+        "IND：顶层Schema必填",
+        "LMT：顶层Schema必填"
+      ]
+    },
+    {
+      "source_no": 9,
+      "path": "PUB:$.manufacturingPlace.manufacturingRegion",
+      "valid_categories": [
+        "EVB：顶层Schema必填",
+        "IND：顶层Schema必填",
+        "LMT：顶层Schema必填"
+      ]
+    },
+    {
+      "source_no": 9,
+      "path": "PUB:$.manufacturingPlace.manufacturingCountry",
+      "valid_categories": [
+        "EVB：顶层Schema必填",
+        "IND：顶层Schema必填",
+        "LMT：顶层Schema必填"
+      ]
+    },
+    {
+      "source_no": 10,
+      "path": "PUB:$.batteryCategory",
+      "valid_categories": [
+        "EVB：顶层Schema必填",
+        "IND：顶层Schema必填",
+        "LMT：顶层Schema必填"
+      ]
+    },
+    {
+      "source_no": 11,
+      "path": "PUB:$.batteryWeight",
+      "valid_categories": [
+        "EVB：顶层Schema必填",
+        "IND：顶层Schema必填",
+        "LMT：顶层Schema必填"
+      ]
+    },
+    {
+      "source_no": 12,
+      "path": "RES3:$.batteryStatus",
+      "valid_categories": [
+        "EVB：顶层Schema必填",
+        "IND：顶层Schema必填",
+        "LMT：顶层Schema必填"
+      ]
+    },
+    {
+      "source_no": 14,
+      "path": "PUB:$.euDeclarationOfConformity",
+      "valid_categories": [
+        "EVB：顶层Schema必填",
+        "IND：顶层Schema必填",
+        "LMT：顶层Schema必填"
+      ]
+    },
+    {
+      "source_no": 16,
+      "path": "RES2:$.complianceTestReportResults",
+      "valid_categories": [
+        "EVB：顶层Schema必填",
+        "IND：顶层Schema必填",
+        "LMT：顶层Schema必填"
+      ]
+    },
+    {
+      "source_no": 17,
+      "path": "PUB:$.separateCollectionSymbol",
+      "valid_categories": [
+        "EVB：顶层Schema必填",
+        "IND：顶层Schema必填",
+        "LMT：顶层Schema必填"
+      ]
+    },
+    {
+      "source_no": 18,
+      "path": "PUB:$.wasteBatteryPreventionManagementInfo.batteryLabelSymbolMeaning",
+      "valid_categories": [
+        "EVB：顶层Schema必填",
+        "IND：顶层Schema必填",
+        "LMT：顶层Schema必填"
+      ]
+    },
+    {
+      "source_no": 19,
+      "path": "PUB:$.chemicalSymbol",
+      "valid_categories": [
+        "EVB：非顶层无条件必填",
+        "IND：非顶层无条件必填",
+        "LMT：非顶层无条件必填"
+      ]
+    },
+    {
+      "source_no": 20,
+      "path": "PUB:$.criticalRawMaterials",
+      "valid_categories": [
+        "EVB：顶层Schema必填",
+        "IND：顶层Schema必填",
+        "LMT：顶层Schema必填"
+      ]
+    },
+    {
+      "source_no": 21,
+      "path": "PUB:$.batteryChemistry",
+      "valid_categories": [
+        "EVB：顶层Schema必填",
+        "IND：顶层Schema必填",
+        "LMT：顶层Schema必填"
+      ]
+    },
+    {
+      "source_no": 22,
+      "path": "RES1:$.detailedComposition",
+      "valid_categories": [
+        "EVB：顶层Schema必填",
+        "IND：顶层Schema必填",
+        "LMT：顶层Schema必填"
+      ]
+    },
+    {
+      "source_no": 23,
+      "path": "PUB:$.hazardousSubstances",
+      "valid_categories": [
+        "EVB：顶层Schema必填",
+        "IND：顶层Schema必填",
+        "LMT：顶层Schema必填"
+      ]
+    },
+    {
+      "source_no": 24,
+      "path": "PUB:$.wasteBatteryPreventionManagementInfo.batterySubstancesImpact",
+      "valid_categories": [
+        "EVB：顶层Schema必填",
+        "IND：顶层Schema必填",
+        "LMT：顶层Schema必填"
+      ]
+    },
+    {
+      "source_no": 36,
+      "path": "RES1:$.dismantlingInformation",
+      "valid_categories": [
+        "EVB：顶层Schema必填",
+        "IND：顶层Schema必填",
+        "LMT：顶层Schema必填"
+      ]
+    },
+    {
+      "source_no": 37,
+      "path": "RES1:$.sparePartReplacementDetails",
+      "valid_categories": [
+        "EVB：顶层Schema必填",
+        "IND：顶层Schema必填",
+        "LMT：顶层Schema必填"
+      ]
+    },
+    {
+      "source_no": 38,
+      "path": "RES1:$.sparePartReplacementDetails",
+      "valid_categories": [
+        "EVB：顶层Schema必填",
+        "IND：顶层Schema必填",
+        "LMT：顶层Schema必填"
+      ]
+    },
+    {
+      "source_no": 39,
+      "path": "RES1:$.sparePartReplacementDetails",
+      "valid_categories": [
+        "EVB：顶层Schema必填",
+        "IND：顶层Schema必填",
+        "LMT：顶层Schema必填"
+      ]
+    },
+    {
+      "source_no": 40,
+      "path": "RES1:$.sparePartReplacementDetails",
+      "valid_categories": [
+        "EVB：顶层Schema必填",
+        "IND：顶层Schema必填",
+        "LMT：顶层Schema必填"
+      ]
+    },
+    {
+      "source_no": 41,
+      "path": "PUB:$.extinguishingAgent",
+      "valid_categories": [
+        "EVB：顶层Schema必填",
+        "IND：顶层Schema必填",
+        "LMT：顶层Schema必填"
+      ]
+    },
+    {
+      "source_no": 42,
+      "path": "RES1:$.safetyMeasures",
+      "valid_categories": [
+        "EVB：顶层Schema必填",
+        "IND：顶层Schema必填",
+        "LMT：顶层Schema必填"
+      ]
+    },
+    {
+      "source_no": 42,
+      "path": "PUB:$.wasteBatteryPreventionManagementInfo.wasteBatterySafetyInstructions",
+      "valid_categories": [
+        "EVB：顶层Schema必填",
+        "IND：顶层Schema必填",
+        "LMT：顶层Schema必填"
+      ]
+    },
+    {
+      "source_no": 47,
+      "path": "PUB:$.renewableContentShare",
+      "valid_categories": [
+        "EVB：顶层Schema必填",
+        "IND：顶层Schema必填",
+        "LMT：顶层Schema必填"
+      ]
+    },
+    {
+      "source_no": 48,
+      "path": "PUB:$.wasteBatteryPreventionManagementInfo.endUserRoleInWastePrevention",
+      "valid_categories": [
+        "EVB：顶层Schema必填",
+        "IND：顶层Schema必填",
+        "LMT：顶层Schema必填"
+      ]
+    },
+    {
+      "source_no": 49,
+      "path": "PUB:$.wasteBatteryPreventionManagementInfo.endUserRoleInSeparateCollection",
+      "valid_categories": [
+        "EVB：顶层Schema必填",
+        "IND：顶层Schema必填",
+        "LMT：顶层Schema必填"
+      ]
+    },
+    {
+      "source_no": 49,
+      "path": "PUB:$.wasteBatteryPreventionManagementInfo.separateCollectionPoints",
+      "valid_categories": [
+        "EVB：顶层Schema必填",
+        "IND：顶层Schema必填",
+        "LMT：顶层Schema必填"
+      ]
+    },
+    {
+      "source_no": 49,
+      "path": "PUB:$.wasteBatteryPreventionManagementInfo.takeBackCollectionPoints",
+      "valid_categories": [
+        "EVB：顶层Schema必填",
+        "IND：顶层Schema必填",
+        "LMT：顶层Schema必填"
+      ]
+    },
+    {
+      "source_no": 50,
+      "path": "PUB:$.wasteBatteryPreventionManagementInfo.preparationForReuseFacilities",
+      "valid_categories": [
+        "EVB：顶层Schema必填",
+        "IND：顶层Schema必填",
+        "LMT：顶层Schema必填"
+      ]
+    },
+    {
+      "source_no": 50,
+      "path": "PUB:$.wasteBatteryPreventionManagementInfo.preparationForRepurposingFacilities",
+      "valid_categories": [
+        "EVB：顶层Schema必填",
+        "IND：顶层Schema必填",
+        "LMT：顶层Schema必填"
+      ]
+    },
+    {
+      "source_no": 50,
+      "path": "PUB:$.wasteBatteryPreventionManagementInfo.wasteBatteryTreatmentFacilities",
+      "valid_categories": [
+        "EVB：顶层Schema必填",
+        "IND：顶层Schema必填",
+        "LMT：顶层Schema必填"
+      ]
+    },
+    {
+      "source_no": 50,
+      "path": "PUB:$.wasteBatteryPreventionManagementInfo.wasteBatterySafetyInstructions",
+      "valid_categories": [
+        "EVB：顶层Schema必填",
+        "IND：顶层Schema必填",
+        "LMT：顶层Schema必填"
+      ]
+    },
+    {
+      "source_no": 51,
+      "path": "PUB.batteryCapacity",
+      "valid_categories": [
+        "EVB：顶层Schema必填",
+        "IND：顶层Schema必填",
+        "LMT：顶层Schema必填"
+      ]
+    },
+    {
+      "source_no": 51,
+      "path": "RES3.ratedCapacity",
+      "valid_categories": [
+        "EVB：顶层Schema必填",
+        "IND：非顶层无条件必填",
+        "LMT：顶层Schema必填"
+      ]
+    },
+    {
+      "source_no": 52,
+      "path": "RES3.capacityFade",
+      "valid_categories": [
+        "EVB：顶层Schema必填",
+        "IND：非顶层无条件必填",
+        "LMT：顶层Schema必填"
+      ]
+    },
+    {
+      "source_no": 53,
+      "path": "PUB.nominalVoltage",
+      "valid_categories": [
+        "EVB：顶层Schema必填",
+        "IND：顶层Schema必填",
+        "LMT：顶层Schema必填"
+      ]
+    },
+    {
+      "source_no": 54,
+      "path": "PUB.minimalVoltage",
+      "valid_categories": [
+        "EVB：顶层Schema必填",
+        "IND：顶层Schema必填",
+        "LMT：顶层Schema必填"
+      ]
+    },
+    {
+      "source_no": 55,
+      "path": "PUB.maximumVoltage",
+      "valid_categories": [
+        "EVB：顶层Schema必填",
+        "IND：顶层Schema必填",
+        "LMT：顶层Schema必填"
+      ]
+    },
+    {
+      "source_no": 56,
+      "path": "PUB.originalPowerCapability",
+      "valid_categories": [
+        "EVB：顶层Schema必填",
+        "IND：顶层Schema必填",
+        "LMT：顶层Schema必填"
+      ]
+    },
+    {
+      "source_no": 57,
+      "path": "RES3.powerFade",
+      "valid_categories": [
+        "EVB：顶层Schema必填",
+        "IND：非顶层无条件必填",
+        "LMT：顶层Schema必填"
+      ]
+    },
+    {
+      "source_no": 58,
+      "path": "PUB.powerLimit[]",
+      "valid_categories": [
+        "EVB：顶层Schema必填",
+        "IND：顶层Schema必填",
+        "LMT：顶层Schema必填"
+      ]
+    },
+    {
+      "source_no": 60,
+      "path": "PUB.initialRoundTripEnergyEfficiency",
+      "valid_categories": [
+        "EVB：顶层Schema必填",
+        "IND：非顶层无条件必填",
+        "LMT：顶层Schema必填"
+      ]
+    },
+    {
+      "source_no": 61,
+      "path": "PUB.roundTripEfficiencyAtHalfCycleLife",
+      "valid_categories": [
+        "EVB：顶层Schema必填",
+        "IND：非顶层无条件必填",
+        "LMT：顶层Schema必填"
+      ]
+    },
+    {
+      "source_no": 62,
+      "path": "RES3.roundTripEnergyEfficiencyFade",
+      "valid_categories": [
+        "EVB：非顶层无条件必填",
+        "IND：非顶层无条件必填",
+        "LMT：非顶层无条件必填"
+      ]
+    },
+    {
+      "source_no": 63,
+      "path": "PUB.internalCellResistance",
+      "valid_categories": [
+        "EVB：顶层Schema必填",
+        "IND：顶层Schema必填",
+        "LMT：顶层Schema必填"
+      ]
+    },
+    {
+      "source_no": 64,
+      "path": "PUB.internalPackResistance",
+      "valid_categories": [
+        "EVB：顶层Schema必填",
+        "IND：顶层Schema必填",
+        "LMT：顶层Schema必填"
+      ]
+    },
+    {
+      "source_no": 65,
+      "path": "RES3.internalResistanceIncrease",
+      "valid_categories": [
+        "EVB：顶层Schema必填",
+        "IND：非顶层无条件必填",
+        "LMT：顶层Schema必填"
+      ]
+    },
+    {
+      "source_no": 66,
+      "path": "PUB.expectedLifetimeCycles",
+      "valid_categories": [
+        "EVB：顶层Schema必填",
+        "IND：非顶层无条件必填",
+        "LMT：顶层Schema必填"
+      ]
+    },
+    {
+      "source_no": 66,
+      "path": "RES3.expectedLifetimeCyclesRest",
+      "valid_categories": [
+        "EVB：顶层Schema必填",
+        "IND：非顶层无条件必填",
+        "LMT：顶层Schema必填"
+      ]
+    },
+    {
+      "source_no": 66,
+      "path": "RES3.expectedLifetimeYears",
+      "valid_categories": [
+        "EVB：顶层Schema必填",
+        "IND：非顶层无条件必填",
+        "LMT：顶层Schema必填"
+      ]
+    },
+    {
+      "source_no": 67,
+      "path": "PUB.cycleLifeReferenceTest",
+      "valid_categories": [
+        "EVB：顶层Schema必填",
+        "IND：非顶层无条件必填",
+        "LMT：顶层Schema必填"
+      ]
+    },
+    {
+      "source_no": 68,
+      "path": "PUB.cycleLifeChargeCRate",
+      "valid_categories": [
+        "EVB：顶层Schema必填",
+        "IND：非顶层无条件必填",
+        "LMT：顶层Schema必填"
+      ]
+    },
+    {
+      "source_no": 69,
+      "path": "PUB.capacityExhaustionThreshold",
+      "valid_categories": [
+        "EVB：顶层Schema必填"
+      ]
+    },
+    {
+      "source_no": 70,
+      "path": "PUB.commercialWarrantyPeriod",
+      "valid_categories": [
+        "EVB：非顶层无条件必填",
+        "IND：非顶层无条件必填",
+        "LMT：非顶层无条件必填"
+      ]
+    },
+    {
+      "source_no": 71,
+      "path": "PUB.notInUseTemperatureRange.valueRange.lowerBound",
+      "valid_categories": [
+        "EVB：顶层Schema必填",
+        "IND：顶层Schema必填",
+        "LMT：顶层Schema必填"
+      ]
+    },
+    {
+      "source_no": 72,
+      "path": "PUB.notInUseTemperatureRange.valueRange.upperBound",
+      "valid_categories": [
+        "EVB：顶层Schema必填",
+        "IND：顶层Schema必填",
+        "LMT：顶层Schema必填"
+      ]
+    }
+  ],
+  "unmapped_schema_required_top_level": [
+    {
+      "category": "EVB",
+      "view": "PUB",
+      "field": "digitalProductPassportId"
+    },
+    {
+      "category": "EVB",
+      "view": "PUB",
+      "field": "uniqueProductIdentifier"
+    },
+    {
+      "category": "EVB",
+      "view": "PUB",
+      "field": "granularity"
+    },
+    {
+      "category": "EVB",
+      "view": "PUB",
+      "field": "dppStatus"
+    },
+    {
+      "category": "EVB",
+      "view": "PUB",
+      "field": "lastUpdate"
+    },
+    {
+      "category": "EVB",
+      "view": "PUB",
+      "field": "contentSpecificationIds"
+    },
+    {
+      "category": "EVB",
+      "view": "PUB",
+      "field": "registrantIdentity"
+    },
+    {
+      "category": "EVB",
+      "view": "RES3",
+      "field": "powerCapability"
+    },
+    {
+      "category": "EVB",
+      "view": "RES3",
+      "field": "internalResistance"
+    },
+    {
+      "category": "EVB",
+      "view": "RES3",
+      "field": "stateOfCertifiedEnergy"
+    },
+    {
+      "category": "IND",
+      "view": "PUB",
+      "field": "digitalProductPassportId"
+    },
+    {
+      "category": "IND",
+      "view": "PUB",
+      "field": "uniqueProductIdentifier"
+    },
+    {
+      "category": "IND",
+      "view": "PUB",
+      "field": "granularity"
+    },
+    {
+      "category": "IND",
+      "view": "PUB",
+      "field": "dppStatus"
+    },
+    {
+      "category": "IND",
+      "view": "PUB",
+      "field": "lastUpdate"
+    },
+    {
+      "category": "IND",
+      "view": "PUB",
+      "field": "contentSpecificationIds"
+    },
+    {
+      "category": "IND",
+      "view": "PUB",
+      "field": "registrantIdentity"
+    },
+    {
+      "category": "LMT",
+      "view": "PUB",
+      "field": "digitalProductPassportId"
+    },
+    {
+      "category": "LMT",
+      "view": "PUB",
+      "field": "uniqueProductIdentifier"
+    },
+    {
+      "category": "LMT",
+      "view": "PUB",
+      "field": "granularity"
+    },
+    {
+      "category": "LMT",
+      "view": "PUB",
+      "field": "dppStatus"
+    },
+    {
+      "category": "LMT",
+      "view": "PUB",
+      "field": "lastUpdate"
+    },
+    {
+      "category": "LMT",
+      "view": "PUB",
+      "field": "contentSpecificationIds"
+    },
+    {
+      "category": "LMT",
+      "view": "PUB",
+      "field": "registrantIdentity"
+    },
+    {
+      "category": "LMT",
+      "view": "RES3",
+      "field": "powerCapability"
+    },
+    {
+      "category": "LMT",
+      "view": "RES3",
+      "field": "internalResistance"
+    },
+    {
+      "category": "LMT",
+      "view": "RES3",
+      "field": "remainingCapacity"
+    },
+    {
+      "category": "LMT",
+      "view": "RES3",
+      "field": "remainingPowerCapability"
+    },
+    {
+      "category": "LMT",
+      "view": "RES3",
+      "field": "remainingRoundTripEfficiency"
+    },
+    {
+      "category": "LMT",
+      "view": "RES3",
+      "field": "selfDischargingRateSet"
+    },
+    {
+      "category": "LMT",
+      "view": "RES3",
+      "field": "ohmicResistance"
+    }
+  ],
+  "workbook": "/home/ningmengchang/Desktop/注册中心/outputs/eu-dpp-registry-20261030/34_徐工V3.3与官方语义1.0.0字段比对_20261116/徐工V3.3接口与官方语义1.0.0_72字段对应与缺口.xlsx",
+  "workbook_roundtrip": "passed",
+  "note": "只读分析原文件；未调用欧盟线上接口；未生成数据转换程序或完整护照。"
+}

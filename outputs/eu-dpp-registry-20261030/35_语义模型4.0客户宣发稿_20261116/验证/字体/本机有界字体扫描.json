@@ -1,0 +1,440 @@
+{
+  "roots": [
+    "/home/ningmengchang/Desktop",
+    "/home/ningmengchang/Downloads",
+    "/home/ningmengchang/Documents",
+    "/home/ningmengchang/ideaProjects",
+    "/home/ningmengchang/.fonts",
+    "/opt/kingsoft",
+    "/home/ningmengchang/.config/Kingsoft"
+  ],
+  "max_depth": 8,
+  "files": [
+    {
+      "path": "/home/ningmengchang/Desktop/注册中心/outputs/eu-dpp-registry-20261030/35_语义模型4.0客户宣发稿_20261116/验证/字体/font6.ttf",
+      "size": 410820,
+      "scan": "Liberation Sans\tRegular\tLiberationSans",
+      "exit_code": 0
+    },
+    {
+      "path": "/home/ningmengchang/Desktop/注册中心/outputs/eu-dpp-registry-20261030/35_语义模型4.0客户宣发稿_20261116/验证/字体/font1.ttf",
+      "size": 70128,
+      "scan": "Symbol\tRegular,Normal,obyčejné,Standard,Κανονικά,Normaali,Normál,Normale,Standaard,Normalny,Обычный,Normálne,Navadno,Arrunta\tSymbolMT",
+      "exit_code": 0
+    },
+    {
+      "path": "/home/ningmengchang/Desktop/注册中心/outputs/eu-dpp-registry-20261030/35_语义模型4.0客户宣发稿_20261116/验证/字体/font7.ttf",
+      "size": 414568,
+      "scan": "Liberation Sans\tBold\tLiberationSans-Bold",
+      "exit_code": 0
+    },
+    {
+      "path": "/home/ningmengchang/Desktop/注册中心/outputs/eu-dpp-registry-20261030/35_语义模型4.0客户宣发稿_20261116/验证/字体/font2.ttf",
+      "size": 393692,
+      "scan": "Liberation Serif\tRegular\tLiberationSerif",
+      "exit_code": 0
+    },
+    {
+      "path": "/home/ningmengchang/Desktop/注册中心/outputs/eu-dpp-registry-20261030/35_语义模型4.0客户宣发稿_20261116/验证/字体/font8.ttf",
+      "size": 415920,
+      "scan": "Liberation Sans\tItalic\tLiberationSans-Italic",
+      "exit_code": 0
+    },
+    {
+      "path": "/home/ningmengchang/Desktop/注册中心/outputs/eu-dpp-registry-20261030/35_语义模型4.0客户宣发稿_20261116/验证/字体/font10.ttf",
+      "size": 193284,
+      "scan": "FangSong_GB2312,仿宋_GB2312\tRegular\tFangSong_GB2312",
+      "exit_code": 0
+    },
+    {
+      "path": "/home/ningmengchang/Desktop/注册中心/outputs/eu-dpp-registry-20261030/35_语义模型4.0客户宣发稿_20261116/验证/字体/font5.ttf",
+      "size": 376892,
+      "scan": "Liberation Serif\tBold Italic\tLiberationSerif-BoldItalic",
+      "exit_code": 0
+    },
+    {
+      "path": "/home/ningmengchang/Desktop/注册中心/outputs/eu-dpp-registry-20261030/35_语义模型4.0客户宣发稿_20261116/验证/字体/font9.ttf",
+      "size": 409108,
+      "scan": "Liberation Sans\tBold Italic\tLiberationSans-BoldItalic",
+      "exit_code": 0
+    },
+    {
+      "path": "/home/ningmengchang/Desktop/注册中心/outputs/eu-dpp-registry-20261030/35_语义模型4.0客户宣发稿_20261116/验证/字体/font4.ttf",
+      "size": 375760,
+      "scan": "Liberation Serif\tItalic\tLiberationSerif-Italic",
+      "exit_code": 0
+    },
+    {
+      "path": "/home/ningmengchang/Desktop/注册中心/outputs/eu-dpp-registry-20261030/35_语义模型4.0客户宣发稿_20261116/验证/字体/font3.ttf",
+      "size": 370196,
+      "scan": "Liberation Serif\tBold\tLiberationSerif-Bold",
+      "exit_code": 0
+    },
+    {
+      "path": "/home/ningmengchang/ideaProjects/dpp-xingheng/auto-test-resource/cai_ct_gao_complete_20261112/document-render-fonts/311fe7e4ef2c480c9c09d9a475f6d63905ea7fcc6ef87c6b50af0fb852156cd3.ttf",
+      "size": 288744,
+      "scan": "SimSun,宋体\tRegular,常规\tSimSun",
+      "exit_code": 0
+    },
+    {
+      "path": "/home/ningmengchang/ideaProjects/dpp-xingheng/auto-test-resource/cai_ct_gao_complete_20261112/document-render-fonts/0f6494011935d98e49fec0a5acb872541cc7d1f7d91f3ab2cf46474cfb0b40bf.ttf",
+      "size": 270296,
+      "scan": "SimHei,黑体\tRegular,Normal,obyčejné,Standard,Κανονικά,Normaali,Normál,Normale,Standaard,Normalny,Обычный,Normálne,Navadno,Arrunta\tSimHei",
+      "exit_code": 0
+    },
+    {
+      "path": "/home/ningmengchang/ideaProjects/dpp-xingheng/auto-test-resource/cai_ct_gao_complete_20261112/document-render-fonts/d90deba49eb5e7578f19aebcf125c53ebfecee6c5c5b7d52f10eee5fcaf897e6.ttf",
+      "size": 289564,
+      "scan": "SimSun,宋体\tRegular,常规\tSimSun",
+      "exit_code": 0
+    },
+    {
+      "path": "/home/ningmengchang/ideaProjects/dpp-xingheng/auto-test-resource/cai_ct_gao_complete_20261112/document-render-fonts/55c5c0a4467d7e2488701c8ce0486118f3861c8d07c4ae68e39498496925f020.ttf",
+      "size": 289700,
+      "scan": "SimSun,宋体\tRegular,常规\tSimSun",
+      "exit_code": 0
+    },
+    {
+      "path": "/home/ningmengchang/ideaProjects/dpp-xingheng/auto-test-resource/cai_ct_gao_complete_20261112/document-render-fonts/80831008fdaa59a868f5a3f3fffd8587425ceddce13e19dbc20a470721eb6e97.ttf",
+      "size": 413668,
+      "scan": "WPSEMBED53,Liberation Sans\tRegular\tWPSEMBED53",
+      "exit_code": 0
+    },
+    {
+      "path": "/home/ningmengchang/ideaProjects/dpp-xingheng/auto-test-resource/cai_ct_gao_complete_20261112/document-render-fonts/5f909789a6784414e3ed2544396ade8e5d4abdedf72a2f0fa8922889f709be87.ttf",
+      "size": 289524,
+      "scan": "SimSun,宋体\tRegular,常规\tSimSun",
+      "exit_code": 0
+    },
+    {
+      "path": "/home/ningmengchang/ideaProjects/dpp-xingheng/auto-test-resource/cai_ct_gao_complete_20261112/document-render-fonts/d7a88d8038b85842d84f1801293e8a9bfc48ab1eb915680c7e6bed8b9d61ab9a.ttf",
+      "size": 416576,
+      "scan": "Liberation Sans\tRegular\tLiberationSans",
+      "exit_code": 0
+    },
+    {
+      "path": "/home/ningmengchang/ideaProjects/dpp-xingheng/auto-test-resource/cai_ct_gao_complete_20261112/document-render-fonts/79e53130797907dabc5842745d937ff6ed0655f80fe639029689aab9d9dd2088.ttf",
+      "size": 416568,
+      "scan": "Liberation Sans\tRegular\tLiberationSans",
+      "exit_code": 0
+    },
+    {
+      "path": "/home/ningmengchang/ideaProjects/dpp-xingheng/auto-test-resource/cai_ct_gao_complete_20261112/document-render-fonts/c9b76220a5be42ead4733611e417cd65c5fd8aeaa33eb56576ac378a37d130a1.ttf",
+      "size": 1036584,
+      "scan": "Arial\tRegular,Normal,obyčejné,Standard,Κανονικά,Normaali,Normál,Normale,Standaard,Normalny,Обычный,Normálne,Navadno,thường,Arrunta\tArialMT",
+      "exit_code": 0
+    },
+    {
+      "path": "/home/ningmengchang/ideaProjects/dpp-xingheng/auto-test-resource/cai_ct_gao_complete_20261112/document-render-fonts/198e8dac512206f27c9bdbfeb3d5b3e55a33de9dcf58d801823ef8c5ef5a76dc.ttf",
+      "size": 1648120,
+      "scan": "Calibri\tRegular\tCalibri",
+      "exit_code": 0
+    },
+    {
+      "path": "/home/ningmengchang/ideaProjects/dpp-xingheng/auto-test-resource/cai_ct_gao_complete_20261112/document-render-fonts/9a32be4e573ed6afdd2fbdd2a6da4e93b861ce64eaf16f5996b3ff248d9a9cd0.ttf",
+      "size": 413668,
+      "scan": "WPSEMBED69,Liberation Sans\tRegular\tWPSEMBED69",
+      "exit_code": 0
+    },
+    {
+      "path": "/home/ningmengchang/ideaProjects/dpp-xingheng/auto-test-resource/cai_ct_gao_complete_20261112/document-render-fonts/0c689d9dd5aa47d437df6d1f1b8f0ce568565372768f6c1eadcdeacc2bbae67c.ttf",
+      "size": 369388,
+      "scan": "SimHei,黑体\tRegular,Normal,obyčejné,Standard,Κανονικά,Normaali,Normál,Normale,Standaard,Normalny,Обычный,Normálne,Navadno,Arrunta\tSimHei",
+      "exit_code": 0
+    },
+    {
+      "path": "/home/ningmengchang/ideaProjects/dpp-xingheng/auto-test-resource/cai_ct_gao_complete_20261112/document-render-fonts/0235fecd76f713f8791126807942279e95ce8785e516eed93083e4f848116682.ttf",
+      "size": 413668,
+      "scan": "WPSEMBED77,Liberation Sans\tRegular\tWPSEMBED77",
+      "exit_code": 0
+    },
+    {
+      "path": "/home/ningmengchang/ideaProjects/dpp-xingheng/auto-test-resource/cai_ct_gao_complete_20261112/document-render-fonts/f2ec8f229a4d032125e65ae20f27b36bf62747329636c93e3d1aeef2c6b4e902.ttf",
+      "size": 416576,
+      "scan": "Liberation Sans\tRegular\tLiberationSans",
+      "exit_code": 0
+    },
+    {
+      "path": "/home/ningmengchang/ideaProjects/dpp-xingheng/auto-test-resource/cai_ct_gao_complete_20261112/document-render-fonts/23da3f549356957c4988b0cdb2771fbb69b30c176f81bd103ba63d7434880409.ttf",
+      "size": 416576,
+      "scan": "Liberation Sans\tRegular\tLiberationSans",
+      "exit_code": 0
+    },
+    {
+      "path": "/home/ningmengchang/ideaProjects/dpp-xingheng/auto-test-resource/cai_ct_gao_complete_20261112/document-render-fonts/d8327c1a6531c1c5693f50c1b552f951f82ba37dbe1062bbb11b3bb76b927f62.ttf",
+      "size": 416576,
+      "scan": "Liberation Sans\tRegular\tLiberationSans",
+      "exit_code": 0
+    },
+    {
+      "path": "/home/ningmengchang/ideaProjects/dpp-xingheng/auto-test-resource/cai_ct_gao_complete_20261112/document-render-fonts/1cfaa6ca8414ca53822e27559cea055690fe20553ed7d473a82b7388d7037b0b.ttf",
+      "size": 416576,
+      "scan": "Liberation Sans\tRegular\tLiberationSans",
+      "exit_code": 0
+    },
+    {
+      "path": "/home/ningmengchang/ideaProjects/dpp-xingheng/auto-test-resource/cai_ct_gao_complete_20261112/document-render-fonts/0529d4d27c79fade571d1a53b13c72636675cebaff8787a4855c71e47d8f00bb.ttf",
+      "size": 416576,
+      "scan": "Liberation Sans\tRegular\tLiberationSans",
+      "exit_code": 0
+    },
+    {
+      "path": "/home/ningmengchang/ideaProjects/dpp-xingheng/auto-test-resource/cai_ct_gao_complete_20261112/document-render-fonts/c73e7cf4dd4de1c853be370ddbf9ad18a03d93e6db6e24444138879712fbd300.ttf",
+      "size": 290228,
+      "scan": "SimSun,宋体\tRegular,常规\tSimSun",
+      "exit_code": 0
+    },
+    {
+      "path": "/home/ningmengchang/ideaProjects/dpp-xingheng/auto-test-resource/cai_ct_gao_complete_20261112/document-render-fonts/2df40ed1f2008630606ba437d9f1f199cf7d778f1c799eb0d2fd138c40c0730c.ttf",
+      "size": 416576,
+      "scan": "Liberation Sans\tRegular\tLiberationSans",
+      "exit_code": 0
+    },
+    {
+      "path": "/home/ningmengchang/ideaProjects/dpp-xingheng/auto-test-resource/cai_ct_gao_complete_20261112/document-render-fonts/955bfb7d486448f3d94ed3a74fa616e4f504c533b16c8648709cbaad8b873842.ttf",
+      "size": 291184,
+      "scan": "SimHei,黑体\tRegular,Normal,obyčejné,Standard,Κανονικά,Normaali,Normál,Normale,Standaard,Normalny,Обычный,Normálne,Navadno,Arrunta\tSimHei",
+      "exit_code": 0
+    },
+    {
+      "path": "/home/ningmengchang/ideaProjects/dpp-xingheng/auto-test-resource/cai_ct_gao_complete_20261112/document-render-fonts/59db6cce71da158442aa760d8efda7d2afac520f9b699b74cbf1667b8706f23b.ttf",
+      "size": 302800,
+      "scan": "SimHei,黑体\tRegular,Normal,obyčejné,Standard,Κανονικά,Normaali,Normál,Normale,Standaard,Normalny,Обычный,Normálne,Navadno,Arrunta\tSimHei",
+      "exit_code": 0
+    },
+    {
+      "path": "/home/ningmengchang/ideaProjects/dpp-xingheng/auto-test-resource/cai_ct_gao_complete_20261112/document-render-fonts/9049c2d949c3d2336ce472e033d9b75249a0a4406196631bd2303419fa61d78f.ttf",
+      "size": 413660,
+      "scan": "WPSEMBED5,Liberation Sans\tRegular\tWPSEMBED5",
+      "exit_code": 0
+    },
+    {
+      "path": "/home/ningmengchang/ideaProjects/dpp-xingheng/auto-test-resource/cai_ct_gao_complete_20261112/document-render-fonts/9bcd6064e3b52fa30a347edd6e82506e2ec8b1602930b423c629a82c10468a5b.ttf",
+      "size": 82180,
+      "scan": "Wingdings\tRegular,normal,Standard,Normaali,Normale,Standaard,Normálne,Navadno\tWingdings-Regular",
+      "exit_code": 0
+    },
+    {
+      "path": "/home/ningmengchang/ideaProjects/dpp-xingheng/auto-test-resource/cai_ct_gao_complete_20261112/document-render-fonts/26c20a4ed41cac39061d4e18e0c11ce899cbd21558de413d68261b8ff442894c.ttf",
+      "size": 413668,
+      "scan": "WPSEMBED45,Liberation Sans\tRegular\tWPSEMBED45",
+      "exit_code": 0
+    },
+    {
+      "path": "/home/ningmengchang/ideaProjects/dpp-xingheng/auto-test-resource/cai_ct_gao_complete_20261112/document-render-fonts/a9940418bd53c56131b1ed4c4b00aeeff7a54f9feb34d4f7f2390ebb23c48169.ttf",
+      "size": 269124,
+      "scan": "SimHei,黑体\tRegular,Normal,obyčejné,Standard,Κανονικά,Normaali,Normál,Normale,Standaard,Normalny,Обычный,Normálne,Navadno,Arrunta\tSimHei",
+      "exit_code": 0
+    },
+    {
+      "path": "/home/ningmengchang/ideaProjects/dpp-xingheng/auto-test-resource/cai_ct_gao_complete_20261112/document-render-fonts/5289195a7b23e8ce0bc34fb3c2603aa5acf09d939668107ecb343fa1e7439b1f.ttf",
+      "size": 289052,
+      "scan": "SimSun,宋体\tRegular,常规\tSimSun",
+      "exit_code": 0
+    },
+    {
+      "path": "/home/ningmengchang/ideaProjects/dpp-xingheng/auto-test-resource/cai_ct_gao_complete_20261112/document-render-fonts/4b48134fc6cb839c3b5050913a91057399f386fcbddbc5f63c9999f20ea080b6.ttf",
+      "size": 413668,
+      "scan": "WPSEMBED37,Liberation Sans\tRegular\tWPSEMBED37",
+      "exit_code": 0
+    },
+    {
+      "path": "/home/ningmengchang/ideaProjects/dpp-xingheng/auto-test-resource/cai_ct_gao_complete_20261112/document-render-fonts/9c1463226c2ecc19e360498a903d5466c1638ecd74090ee45de118d38895919f.ttf",
+      "size": 372176,
+      "scan": "SimHei,黑体\tRegular,Normal,obyčejné,Standard,Κανονικά,Normaali,Normál,Normale,Standaard,Normalny,Обычный,Normálne,Navadno,Arrunta\tSimHei",
+      "exit_code": 0
+    },
+    {
+      "path": "/home/ningmengchang/ideaProjects/dpp-xingheng/auto-test-resource/cai_ct_gao_complete_20261112/document-render-fonts/a188a77452d0211f347012bbd9133dae2b70578d95008aa623cb8652ff0625e3.ttf",
+      "size": 413668,
+      "scan": "WPSEMBED13,Liberation Sans\tRegular\tWPSEMBED13",
+      "exit_code": 0
+    },
+    {
+      "path": "/home/ningmengchang/ideaProjects/dpp-xingheng/auto-test-resource/cai_ct_gao_complete_20261112/document-render-fonts/c928e5197794f81fe0f6251c87fbd0e25d5dbc4cacaadc5aa3f466f681e41712.ttf",
+      "size": 289192,
+      "scan": "SimSun,宋体\tRegular,常规\tSimSun",
+      "exit_code": 0
+    },
+    {
+      "path": "/home/ningmengchang/ideaProjects/dpp-xingheng/auto-test-resource/cai_ct_gao_complete_20261112/document-render-fonts/26453651c77aed0d5b67e363d84aaebbb472809d678368eb8b9e0fb0bc9cdb50.ttf",
+      "size": 294128,
+      "scan": "SimHei,黑体\tRegular,Normal,obyčejné,Standard,Κανονικά,Normaali,Normál,Normale,Standaard,Normalny,Обычный,Normálne,Navadno,Arrunta\tSimHei",
+      "exit_code": 0
+    },
+    {
+      "path": "/home/ningmengchang/ideaProjects/dpp-xingheng/auto-test-resource/cai_ct_gao_complete_20261112/document-render-fonts/52ee11cf3703a6cb68a53717c8755819f6561db7c0e393c0c51a4734de202af3.ttf",
+      "size": 413668,
+      "scan": "WPSEMBED29,Liberation Sans\tRegular\tWPSEMBED29",
+      "exit_code": 0
+    },
+    {
+      "path": "/home/ningmengchang/ideaProjects/dpp-xingheng/auto-test-resource/cai_ct_gao_complete_20261112/document-render-fonts/4b1e1ed2ec8e4e37fb1712e58102aa2bec8f093639f23c04dcf1db57c2d61ef4.ttf",
+      "size": 290172,
+      "scan": "SimSun,宋体\tRegular,常规\tSimSun",
+      "exit_code": 0
+    },
+    {
+      "path": "/home/ningmengchang/ideaProjects/dpp-xingheng/auto-test-resource/cai_ct_gao_complete_20261112/document-render-fonts/6fa411086c8abae074e286aaaa608254a4241d5d3543c9daf7c8492224c17d5b.ttf",
+      "size": 416576,
+      "scan": "Liberation Sans\tRegular\tLiberationSans",
+      "exit_code": 0
+    },
+    {
+      "path": "/home/ningmengchang/ideaProjects/dpp-xingheng/auto-test-resource/cai_ct_gao_complete_20261112/document-render-fonts/ee33a4e3155329abd53bf23ea81df7155e1add107da4e79d0f2b2312e6e4c455.ttf",
+      "size": 288540,
+      "scan": "SimSun,宋体\tRegular,常规\tSimSun",
+      "exit_code": 0
+    },
+    {
+      "path": "/home/ningmengchang/ideaProjects/dpp-xingheng/auto-test-resource/cai_ct_gao_complete_20261112/document-render-fonts/7b820876b5f08ec9eb0d0838a5578e5f67eb6a7383952b75ca602b46c03b86cd.ttf",
+      "size": 262456,
+      "scan": "SimHei,黑体\tRegular,Normal,obyčejné,Standard,Κανονικά,Normaali,Normál,Normale,Standaard,Normalny,Обычный,Normálne,Navadno,Arrunta\tSimHei",
+      "exit_code": 0
+    },
+    {
+      "path": "/home/ningmengchang/ideaProjects/dpp-xingheng/auto-test-resource/cai_ct_gao_complete_20261112/document-render-fonts/59a18f5d3f2c5d55dd9e0967df22ab160b646cd4bfcab1aa8a65a2411f8ea5c5.ttf",
+      "size": 413668,
+      "scan": "WPSEMBED61,Liberation Sans\tRegular\tWPSEMBED61",
+      "exit_code": 0
+    },
+    {
+      "path": "/home/ningmengchang/ideaProjects/dpp-xingheng/auto-test-resource/cai_ct_gao_complete_20261112/document-render-fonts/91046862e08fbade0bdd648e81c4efbe6a963947f8b6e32b64a28fe39073c468.ttf",
+      "size": 168404,
+      "scan": "Segoe Print\tRegular\tSegoePrint",
+      "exit_code": 0
+    },
+    {
+      "path": "/home/ningmengchang/ideaProjects/dpp-xingheng/auto-test-resource/cai_ct_gao_complete_20261112/document-render-fonts/aedb8d4e4e4dd32784c5d79ea53ef7d910eb53c86f02e85116bd5a723eeb807f.ttf",
+      "size": 270676,
+      "scan": "SimHei,黑体\tRegular,Normal,obyčejné,Standard,Κανονικά,Normaali,Normál,Normale,Standaard,Normalny,Обычный,Normálne,Navadno,Arrunta\tSimHei",
+      "exit_code": 0
+    },
+    {
+      "path": "/home/ningmengchang/ideaProjects/dpp-xingheng/auto-test-resource/cai_ct_gao_complete_20261112/document-render-fonts/93c3ff526c19d03496c01c6a1bfd1031f97af021a13e859a89dfc717a0b6b6ec.ttf",
+      "size": 806504,
+      "scan": "Courier New\tRegular,Normal,obyčejné,Standard,Κανονικά,Normaali,Normál,Normale,Standaard,Normalny,Обычный,Normálne,Navadno,thường,Arrunta\tCourierNewPSMT",
+      "exit_code": 0
+    },
+    {
+      "path": "/home/ningmengchang/ideaProjects/dpp-xingheng/auto-test-resource/cai_ct_gao_complete_20261112/document-render-fonts/810f43a3f0523fce2b554e6b34f8617cf5175252a857704c473b97f5f4d11325.ttf",
+      "size": 288864,
+      "scan": "SimSun,宋体\tRegular,常规\tSimSun",
+      "exit_code": 0
+    },
+    {
+      "path": "/home/ningmengchang/ideaProjects/dpp-xingheng/auto-test-resource/cai_ct_gao_complete_20261112/document-render-fonts/50d88bd7c2ed5f1b3aa9400ba01ecfba82a2d8b6461f271a1ac5abfcefc85109.ttf",
+      "size": 288840,
+      "scan": "SimSun,宋体\tRegular,常规\tSimSun",
+      "exit_code": 0
+    },
+    {
+      "path": "/home/ningmengchang/ideaProjects/dpp-xingheng/auto-test-resource/cai_ct_gao_complete_20261112/document-render-fonts/ae96eafd37adbcf5a43c4dc1c39dba436e65984229a3f13ffa89bff810e8334f.ttf",
+      "size": 294464,
+      "scan": "SimHei,黑体\tRegular,Normal,obyčejné,Standard,Κανονικά,Normaali,Normál,Normale,Standaard,Normalny,Обычный,Normálne,Navadno,Arrunta\tSimHei",
+      "exit_code": 0
+    },
+    {
+      "path": "/home/ningmengchang/ideaProjects/dpp-xingheng/auto-test-resource/cai_ct_gao_complete_20261112/document-render-fonts/2301c29ce9d0eb94417cf5d3c6090538ba37b3b533d76f008606bf8b2d8fc2e5.ttf",
+      "size": 413668,
+      "scan": "WPSEMBED21,Liberation Sans\tRegular\tWPSEMBED21",
+      "exit_code": 0
+    },
+    {
+      "path": "/home/ningmengchang/ideaProjects/dpp-xingheng/auto-test-resource/cai_ct_gao_complete_20261112/document-render-fonts/1d7021acdcd3a76f307892691c6680abc8d8914697a8b0afe98d00b0c4783b64.ttf",
+      "size": 288896,
+      "scan": "SimSun,宋体\tRegular,常规\tSimSun",
+      "exit_code": 0
+    },
+    {
+      "path": "/home/ningmengchang/ideaProjects/dpp-xingheng/auto-test-resource/cai_ct_gao_complete_20261112/document-render-fonts/bbf1192965e5266fbf23370416337d2861fc1e8bd349def93f2994ba67382fc3.ttf",
+      "size": 69036,
+      "scan": "Symbol\tRegular,Normal,obyčejné,Standard,Κανονικά,Normaali,Normál,Normale,Standaard,Normalny,Обычный,Normálne,Navadno,Arrunta\tSymbolMT",
+      "exit_code": 0
+    },
+    {
+      "path": "/home/ningmengchang/ideaProjects/dpp-xingheng/auto-test-resource/cai_ct_gao_complete_20261112/document-render-fonts/b61a6325e51b27283dd1fdc634951291bed21ad0e122f999ec6eeb296aba347c.ttf",
+      "size": 416576,
+      "scan": "Liberation Sans\tRegular\tLiberationSans",
+      "exit_code": 0
+    },
+    {
+      "path": "/home/ningmengchang/ideaProjects/dpp-xingheng/auto-test-resource/cai_ct_gao_complete_20261112/document-render-fonts/5a8a870531f0f4c532f51464ea604c3b075eb9b95136d0c3b7a1c1759ee5bfec.ttf",
+      "size": 370076,
+      "scan": "SimHei,黑体\tRegular,Normal,obyčejné,Standard,Κανονικά,Normaali,Normál,Normale,Standaard,Normalny,Обычный,Normálne,Navadno,Arrunta\tSimHei",
+      "exit_code": 0
+    },
+    {
+      "path": "/home/ningmengchang/ideaProjects/dpp-xingheng/auto-test-resource/cai_ct_gao_complete_20261112/document-render-fonts/1526ac24375f51f6eb73bc2d3f8072dbe4a80a3a65217677c9d9a84f67dab2ab.ttc",
+      "size": 18316748,
+      "scan": "SimSun,宋体\tRegular,常规\tSimSun\nNSimSun,新宋体\tRegular,常规\tNSimSun",
+      "exit_code": 0
+    },
+    {
+      "path": "/home/ningmengchang/ideaProjects/dpp-xingheng/auto-test-resource/cai_ct_gao_complete_20261112/document-render-fonts/a968ca5d8a885c76eb464c2696a755377809a4622aec4f6653c57f3c244b7910.ttf",
+      "size": 291504,
+      "scan": "SimHei,黑体\tRegular,Normal,obyčejné,Standard,Κανονικά,Normaali,Normál,Normale,Standaard,Normalny,Обычный,Normálne,Navadno,Arrunta\tSimHei",
+      "exit_code": 0
+    },
+    {
+      "path": "/home/ningmengchang/ideaProjects/battery_digital_id_card/yudao-ui/dpp-yudao-web/public/pdfjs/standard_fonts/LiberationSans-Italic.ttf",
+      "size": 162036,
+      "scan": "Liberation Sans\tItalic\tLiberationSans-Italic",
+      "exit_code": 0
+    },
+    {
+      "path": "/home/ningmengchang/ideaProjects/battery_digital_id_card/yudao-ui/dpp-yudao-web/public/pdfjs/standard_fonts/LiberationSans-Regular.ttf",
+      "size": 139512,
+      "scan": "Liberation Sans\tRegular\tLiberationSans",
+      "exit_code": 0
+    },
+    {
+      "path": "/home/ningmengchang/ideaProjects/battery_digital_id_card/yudao-ui/dpp-yudao-web/public/pdfjs/standard_fonts/LiberationSans-Bold.ttf",
+      "size": 137052,
+      "scan": "Liberation Sans\tBold\tLiberationSans-Bold",
+      "exit_code": 0
+    },
+    {
+      "path": "/home/ningmengchang/ideaProjects/battery_digital_id_card/yudao-ui/dpp-yudao-web/public/pdfjs/standard_fonts/LiberationSans-BoldItalic.ttf",
+      "size": 135124,
+      "scan": "Liberation Sans\tBold Italic\tLiberationSans-BoldItalic",
+      "exit_code": 0
+    },
+    {
+      "path": "/home/ningmengchang/.fonts/wps-fonts/symbol.ttf",
+      "size": 70128,
+      "scan": "Symbol\tRegular,Normal,obyčejné,Standard,Κανονικά,Normaali,Normál,Normale,Standaard,Normalny,Обычный,Normálne,Navadno,Arrunta\tSymbolMT",
+      "exit_code": 0
+    },
+    {
+      "path": "/opt/kingsoft/wps-office/office6/addons/ksearchpanel/mui/default/html/font/element-icons.ttf",
+      "size": 13248,
+      "scan": "el-icon\ticon\tel-icon",
+      "exit_code": 0
+    },
+    {
+      "path": "/opt/kingsoft/wps-office/office6/addons/knewdocs/res/enterpriseOld/fonts/element-icons.ttf",
+      "size": 11040,
+      "scan": "element-icons\tRegular\telement-icons",
+      "exit_code": 0
+    },
+    {
+      "path": "/opt/kingsoft/wps-office/office6/addons/ketaidataanalysis/webview/font/Inconsolata.ttf",
+      "size": 343368,
+      "scan": "Inconsolata\tRegular\tInconsolata-Regular\nInconsolata\tUltraCondensed ExtraLight\tInconsolata_200wght_50wdth\nInconsolata\tUltraCondensed Light\tInconsolata_300wght_50wdth\nInconsolata\tUltraCondensed Regular\tInconsolata_50wdth\nInconsolata\tUltraCondensed Medium\tInconsolata_500wght_50wdth\nInconsolata\tUltraCondensed SemiBold\tInconsolata_600wght_50wdth\nInconsolata\tUltraCondensed Bold\tInconsolata_700wght_50wdth\nInconsolata\tUltraCondensed ExtraBold\tInconsolata_800wght_50wdth\nInconsolata\tUltraCondensed Black\tInconsolata_900wght_50wdth\nInconsolata\tExtraCondensed ExtraLight\tInconsolata_200wght_62.5wdth\nInconsolata\tExtraCondensed Light\tInconsolata_300wght_62.5wdth\nInconsolata\tExtraCondensed Regular\tInconsolata_62.5wdth\nInconsolata\tExtraCondensed Medium\tInconsolata_500wght_62.5wdth\nInconsolata\tExtraCondensed SemiBold\tInconsolata_600wght_62.5wdth\nInconsolata\tExtraCondensed Bold\tInconsolata_700wght_62.5wdth\nInconsolata\tExtraCondensed ExtraBold\tInconsolata_800wght_62.5wdth\nInconsolata\tExtraCondensed Black\tInconsolata_900wght_62.5wdth\nInconsolata\tCondensed ExtraLight\tInconsolata_200wght_75wdth\nInconsolata\tCondensed Light\tInconsolata_300wght_75wdth\nInconsolata\tCondensed Regular\tInconsolata_75wdth\nInconsolata\tCondensed Medium\tInconsolata_500wght_75wdth\nInconsolata\tCondensed SemiBold\tInconsolata_600wght_75wdth\nInconsolata\tCondensed Bold\tInconsolata_700wght_75wdth\nInconsolata\tCondensed ExtraBold\tInconsolata_800wght_75wdth\nInconsolata\tCondensed Black\tInconsolata_900wght_75wdth\nInconsolata\tSemiCondensed ExtraLight\tInconsolata_200wght_87.5wdth\nInconsolata\tSemiCondensed Light\tInconsolata_300wght_87.5wdth\nInconsolata\tSemiCondensed Regular\tInconsolata_87.5wdth\nInconsolata\tSemiCondensed Medium\tInconsolata_500wght_87.5wdth\nInconsolata\tSemiCondensed SemiBold\tInconsolata_600wght_87.5wdth\nInconsolata\tSemiCondensed Bold\tInconsolata_700wght_87.5wdth\nInconsolata\tSemiCondensed ExtraBold\tInconsolata_800wght_87.5wdth\nInconsolata\tSemiCondensed Black\tInconsolata_900wght_87.5wdth\nInconsolata\tExtraLight\tInconsolata_200wght\nInconsolata\tLight\tInconsolata_300wght\nInconsolata\tMedium\tInconsolata_500wght\nInconsolata\tSemiBold\tInconsolata_600wght\nInconsolata\tBold\tInconsolata_700wght\nInconsolata\tExtraBold\tInconsolata_800wght\nInconsolata\tBlack\tInconsolata_900wght\nInconsolata\tSemiExpanded ExtraLight\tInconsolata_200wght_112.5wdth\nInconsolata\tSemiExpanded Light\tInconsolata_300wght_112.5wdth\nInconsolata\tSemiExpanded Regular\tInconsolata_112.5wdth\nInconsolata\tSemiExpanded Medium\tInconsolata_500wght_112.5wdth\nInconsolata\tSemiExpanded SemiBold\tInconsolata_600wght_112.5wdth\nInconsolata\tSemiExpanded Bold\tInconsolata_700wght_112.5wdth\nInconsolata\tSemiExpanded ExtraBold\tInconsolata_800wght_112.5wdth\nInconsolata\tSemiExpanded Black\tInconsolata_900wght_112.5wdth\nInconsolata\tExpanded ExtraLight\tInconsolata_200wght_125wdth\nInconsolata\tExpanded Light\tInconsolata_300wght_125wdth\nInconsolata\tExpanded Regular\tInconsolata_125wdth\nInconsolata\tExpanded Medium\tInconsolata_500wght_125wdth\nInconsolata\tExpanded SemiBold\tInconsolata_600wght_125wdth\nInconsolata\tExpanded Bold\tInconsolata_700wght_125wdth\nInconsolata\tExpanded ExtraBold\tInconsolata_800wght_125wdth\nInconsolata\tExpanded Black\tInconsolata_900wght_125wdth\nInconsolata\tExtraExpanded ExtraLight\tInconsolata_200wght_150wdth\nInconsolata\tExtraExpanded Light\tInconsolata_300wght_150wdth\nInconsolata\tExtraExpanded Regular\tInconsolata_150wdth\nInconsolata\tExtraExpanded Medium\tInconsolata_500wght_150wdth\nInconsolata\tExtraExpanded SemiBold\tInconsolata_600wght_150wdth\nInconsolata\tExtraExpanded Bold\tInconsolata_700wght_150wdth\nInconsolata\tExtraExpanded ExtraBold\tInconsolata_800wght_150wdth\nInconsolata\tExtraExpanded Black\tInconsolata_900wght_150wdth\nInconsolata\tUltraExpanded ExtraLight\tInconsolata_200wght_200wdth\nInconsolata\tUltraExpanded Light\tInconsolata_300wght_200wdth\nInconsolata\tUltraExpanded Regular\tInconsolata_200wdth\nInconsolata\tUltraExpanded Medium\tInconsolata_500wght_200wdth\nInconsolata\tUltraExpanded SemiBold\tInconsolata_600wght_200wdth\nInconsolata\tUltraExpanded Bold\tInconsolata_700wght_200wdth\nInconsolata\tUltraExpanded ExtraBold\tInconsolata_800wght_200wdth\nInconsolata\tUltraExpanded Black\tInconsolata_900wght_200wdth\nInconsolata\tBold\tInconsolata_700wght\nInconsolata",
+      "exit_code": 0
+    },
+    {
+      "path": "/opt/kingsoft/wps-office/office6/mui/default/linux_fonts/Kingsoft Extra.ttf",
+      "size": 25152,
+      "scan": "Kingsoft Extra\tRegular\tKingsoftExtra",
+      "exit_code": 0
+    },
+    {
+      "path": "/opt/kingsoft/wps-office/office6/mui/default/linux_fonts/KingsoftUE.ttf",
+      "size": 3396,
+      "scan": "Kingsoft UE\tRegular\tKingsoftUE",
+      "exit_code": 0
+    }
+  ]
+}
